@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Anthropic" />
+    <PackageReference Include="MediatR" />
+    <PackageReference Include="Nullref.Analyzers.CommandQueryGenerator" />
+    <PackageReference Include="Nullref.Common.DependencyInjection" />
+    <PackageReference Include="Nullref.Common.EFFunctional" />
+    <PackageReference Include="Nullref.Common.Logging" />
+    <PackageReference Include="Nullref.Common.ModelBases" />
+    <PackageReference Include="Nullref.Common.TextToQuery" />
+    <PackageReference Include="NodaTime" />
+    <PackageReference Include="SkiaSharp" />
+    <!-- The server runs Linux, and SkiaSharp alone carries no native library for it. -->
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Nullref.Inflation.DataStorage\Nullref.Inflation.DataStorage.csproj" />
+    <ProjectReference Include="..\Nullref.Inflation.Infrastructure\Nullref.Inflation.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>$(AssemblyName).Tests</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+</Project>

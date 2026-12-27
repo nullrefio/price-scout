@@ -1,0 +1,14 @@
+global using System.ComponentModel.DataAnnotations;
+global using MediatR;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.EntityFrameworkCore;
+global using Nullref.Common.DependencyInjection;
+global using Nullref.Common.Logging;
+global using Nullref.Common.ModelBases;
+global using Nullref.Common.ModelBases.Exceptions;
+global using Nullref.Common.ModelBases.Models;
+global using Nullref.EFCore.Extensions;
+global using Nullref.Inflation.DataStorage;
+global using Nullref.Inflation.DataStorage.Services.Core;
+global using Nullref.Inflation.Domain.Types;
+global using Nullref.Inflation.Infrastructure;

@@ -1,0 +1,53 @@
+<h1>Pipeline</h1>
+<p class="subtitle">What happens to a capture after the phone sends it.</p>
+
+@if (pipeline.hasValue()) {
+  @let m = pipeline.value().metadata;
+  @let r = pipeline.value().reading;
+  <section class="grid grid-halves">
+    <app-stack-bar heading="Captures sent in the period, by status" [parts]="statusParts()" />
+    <app-bar-list heading="How captures in the period were read" [items]="reading()" />
+  </section>
+  <h2>How the phone sent them</h2>
+  <section class="grid grid-tiles" aria-label="Capture metadata">
+    <app-stat-tile
+      label="Auto verify was on"
+      [value]="count(m.autoVerify)"
+      [note]="count(m.verifiedAutomatically) + ' accepted without Verify'"
+    />
+    <app-stat-tile
+      label="Barcodes disagreed"
+      [value]="count(m.barcodesDiffered)"
+      note="Phone scan differed from the photo"
+    />
+    <app-stat-tile
+      label="Barcodes found in photo"
+      [value]="count(m.withDetectedBarcodes)"
+      [note]="share(m.withDetectedBarcodes, r.readByClaude + r.photoNotRead) + ' of photos'"
+    />
+    <app-stat-tile label="With a deposit" [value]="count(m.withDeposit)" />
+    <app-stat-tile label="Matched to a known product" [value]="count(m.withMatchedProduct)" />
+    <app-stat-tile
+      label="Average upload"
+      [value]="m.withUploadSize ? bytes(m.averageUploadedBytes) : '—'"
+      [note]="m.withUploadSize ? 'Stored ' + bytes(m.averageStoredBytes) : 'No sizes reported'"
+    />
+  </section>
+  <section class="grid grid-halves">
+    <app-bar-list
+      heading="Photos by upload mode"
+      [items]="uploadModes()"
+      [showShare]="true"
+      emptyText="No photos in the period."
+    />
+    <app-bar-list heading="All captures, by status" [items]="allTime()" [showShare]="true" />
+    <app-bar-list heading="Review queue, by age (now)" [items]="ages()" />
+    <app-bar-list
+      heading="Why captures went to review or failed"
+      [items]="reasons()"
+      emptyText="No captures in the period were held or failed."
+    />
+  </section>
+} @else {
+  <app-load-state [error]="pipeline.error()" (retry)="pipeline.reload()" />
+}

@@ -1,0 +1,14 @@
+- Price tag: prislapp
+- Shelf code: hyllkod
+- Product barcode: produktstreckkod
+- Check (the prices): kontrollera (kontrollera priser)
+- Verify: bekräfta
+- Accept all: Godkänn alla (accepted: godkänd)
+- Deposit: pant
+- Store: butik
+- Take photo: Ta foto
+- History: Historik
+- History/Sent: Historik / Skickat (Sent captures: Skickade registreringar)
+- Upload: Ladda upp (noun: uppladdning)
+- Price: Pris
+- Size: Storlek

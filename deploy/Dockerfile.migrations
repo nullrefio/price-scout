@@ -1,0 +1,6 @@
+# Creates the database if it is missing and applies pending changes, then exits. Built from the published folder, like Dockerfile.api.
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+COPY . .
+USER $APP_UID
+ENTRYPOINT ["dotnet", "Nullref.Inflation.DataStorage.Migrations.dll"]

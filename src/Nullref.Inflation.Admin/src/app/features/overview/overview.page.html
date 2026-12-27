@@ -1,0 +1,113 @@
+<h1>Overview</h1>
+<p class="subtitle">Totals are all time. The other figures follow the period above.</p>
+
+@if (summary.hasValue()) {
+  @let s = summary.value();
+  @let ranged = s.captures.previous !== null && s.captures.previous !== undefined;
+  @if (s.registrations.total === 0 && s.captures.total === 0) {
+    <p class="notice" role="status">
+      No activity recorded yet. Figures appear once someone registers and scans.
+    </p>
+  }
+  <section class="grid grid-tiles" aria-label="Users">
+    <app-stat-tile
+      label="Users"
+      [value]="count(s.registrations.total)"
+      [note]="count(s.registrations.blocked) + ' blocked'"
+    />
+    <app-stat-tile
+      label="Registrations today"
+      [value]="count(s.registrations.today)"
+      [change]="change(s.registrations.today, s.registrations.yesterday)"
+      against="vs yesterday"
+    />
+    <app-stat-tile
+      label="Registrations, 7 days"
+      [value]="count(s.registrations.last7Days)"
+      [change]="change(s.registrations.last7Days, s.registrations.previous7Days)"
+      against="vs 7 days before"
+    />
+    <app-stat-tile
+      label="Registrations, 30 days"
+      [value]="count(s.registrations.last30Days)"
+      [change]="change(s.registrations.last30Days, s.registrations.previous30Days)"
+      against="vs 30 days before"
+    />
+    <app-stat-tile
+      label="Active users in period"
+      [value]="count(s.activeContributors)"
+      [change]="change(s.activeContributors, s.previousActiveContributors)"
+      note="Sent at least one capture"
+    />
+  </section>
+  <section class="grid grid-tiles" aria-label="Scanning">
+    <app-stat-tile
+      [label]="ranged ? 'Captures in period' : 'Captures'"
+      [value]="count(s.captures.current)"
+      [change]="change(s.captures.current, s.captures.previous)"
+      [note]="count(s.captures.total) + ' all time'"
+    />
+    <app-stat-tile
+      [label]="ranged ? 'Scan sessions in period' : 'Scan sessions'"
+      [value]="count(s.sessions.current)"
+      [change]="change(s.sessions.current, s.sessions.previous)"
+      [note]="count(s.sessions.total) + ' all time'"
+    />
+    <app-stat-tile
+      [label]="ranged ? 'New products in period' : 'Products'"
+      [value]="count(s.products.current)"
+      [change]="change(s.products.current, s.products.previous)"
+      [note]="count(s.products.total) + ' all time'"
+    />
+    <app-stat-tile
+      [label]="ranged ? 'New price data points' : 'Price data points'"
+      [value]="count(s.observations.current)"
+      [change]="change(s.observations.current, s.observations.previous)"
+      [note]="count(s.observations.total) + ' all time'"
+    />
+    <app-stat-tile
+      label="Stores"
+      [value]="count(s.stores.total)"
+      [note]="count(s.userStores.total) + ' added by users'"
+    />
+    <app-stat-tile
+      label="Awaiting review"
+      [value]="count(s.awaitingReview)"
+      [note]="
+        s.oldestAwaitingReview ? 'Oldest ' + age(s.oldestAwaitingReview, s.asOf) : 'Queue is empty'
+      "
+    />
+    <app-stat-tile
+      label="Waiting to be read"
+      [value]="count(s.pending)"
+      [note]="s.oldestPending ? 'Oldest ' + age(s.oldestPending, s.asOf) : 'Nothing waiting'"
+    />
+  </section>
+} @else {
+  <app-load-state [error]="summary.error()" (retry)="summary.reload()" />
+}
+
+@if (activity.hasValue()) {
+  <section class="grid grid-halves" aria-label="Activity over time">
+    <app-column-chart heading="Captures by status" [series]="statuses" [rows]="captures()" />
+    <app-column-chart
+      heading="Registrations"
+      [series]="single['registrations']"
+      [rows]="registrations()"
+    />
+    <app-column-chart heading="Scan sessions" [series]="single['sessions']" [rows]="sessions()" />
+    <app-column-chart
+      heading="Price data points, by day observed"
+      [series]="single['observations']"
+      [rows]="observations()"
+    />
+    <app-column-chart heading="New products" [series]="single['products']" [rows]="products()" />
+    <app-column-chart
+      heading="Stores added by users"
+      [series]="single['userStores']"
+      [rows]="userStores()"
+    />
+  </section>
+} @else {
+  <app-load-state [error]="activity.error()" (retry)="activity.reload()" />
+}

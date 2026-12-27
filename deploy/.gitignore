@@ -1,0 +1,5 @@
+# Your own settings and build output. Never commit these.
+config.ps1
+.env
+out/
+logs/

@@ -1,0 +1,63 @@
+/* Shared by every page: the marketing page, the download page, and the API's privacy and goal pages.
+   Colours are the app's dark theme ("Night Shelf"), lib/theme/app_theme.dart. */
+:root { --canvas: #0D1411; --card: #17211C; --line: #25332C; --text: #EEF3EE; --muted: #9DB0A5; --amber: #F5B73D; --on-amber: #1A1305; --green: #12352A; --on-green: #8EE6B8; --radius: 1.1rem; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--canvas); color: var(--text); font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1rem; }
+a { color: var(--amber); }
+a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.25rem; padding-top: 1.25rem; }
+nav .brand { display: flex; align-items: center; gap: .6rem; margin-right: auto; color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+nav img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
+nav a:not(.brand) { color: var(--muted); text-decoration: none; }
+nav a:not(.brand):hover { color: var(--amber); }
+.hero { text-align: center; padding: 3.5rem 0 2.5rem; }
+h1 { margin: 0 0 .75rem; font-size: 1.9rem; line-height: 1.2; }
+.hero h1 { margin: 0 auto .75rem; max-width: 18ch; font-size: clamp(2rem, 7vw, 3.25rem); line-height: 1.1; }
+.hero p { margin: 0 auto 1.75rem; max-width: 36rem; color: var(--muted); font-size: 1.15rem; }
+.button { display: inline-block; background: var(--amber); color: var(--on-amber); font-size: 1.15rem; font-weight: 700; text-decoration: none; padding: .9rem 2rem; border-radius: .9rem; }
+.button:hover { background: #FFC85C; }
+.hero small { display: block; margin-top: .75rem; color: var(--muted); }
+h2 { margin: 2.5rem 0 1rem; font-size: 1.5rem; }
+h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+.card { background: var(--card); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 1.25rem; }
+.card p { margin: 0; color: var(--muted); }
+.grid { display: grid; gap: .75rem; }
+.number { display: inline-grid; place-items: center; width: 2rem; height: 2rem; margin-bottom: .75rem; border-radius: 50%; background: var(--amber); color: var(--on-amber); font-weight: 700; }
+.help { display: grid; gap: 1.25rem; align-items: center; margin-top: .75rem; }
+.help img { display: block; width: 100%; height: auto; border-radius: .9rem; border: 1.5px solid var(--line); }
+.tip { background: var(--green); border-color: var(--green); }
+.tip p { color: var(--on-green); }
+/* Pre-release alpha notice: the badge in the hero and the "why it is not in the store" card. */
+.badge { display: inline-block; margin-bottom: 1rem; padding: .25rem .8rem; border: 1.5px solid var(--amber); border-radius: 2rem; color: var(--amber); font-size: .85rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.notice { border-color: var(--amber); }
+.notice h2, .notice h3 { margin: 0 0 .5rem; color: var(--text); }
+.notice p + p { margin-top: .6rem; }
+.hero .notice { max-width: 36rem; margin: 1.75rem auto 0; text-align: left; }
+.hero .notice p { margin: 0; max-width: none; font-size: 1rem; }
+.hero .notice p + p { margin-top: .6rem; }
+.shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border: 1.5px solid var(--line); border-radius: .9rem; }
+figcaption { color: var(--muted); font-size: .9rem; text-align: center; margin-top: .35rem; }
+footer { margin-top: 3rem; padding: 1.5rem 0 2rem; border-top: 1.5px solid var(--line); color: var(--muted); display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+footer span { margin-right: auto; }
+/* Text pages: privacy and terms, our goal, download. */
+.page { max-width: 44rem; margin: 0 auto; padding-top: 2rem; }
+.page h2 { margin: 2rem 0 .5rem; font-size: 1.2rem; }
+.page p, .page li { color: var(--muted); }
+.page li { margin-bottom: .4rem; }
+.page .card { margin-bottom: 1rem; }
+.page .card h2 { margin: 0 0 .75rem; color: var(--text); }
+.page .card ol { margin: 0; padding-left: 1.25rem; }
+.download { display: block; margin-bottom: .75rem; text-align: center; }
+.page .shots figcaption { margin-top: .35rem; }
+@media (min-width: 40rem) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+  .shots { grid-template-columns: repeat(3, 1fr); }
+  .help { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 26rem) { nav a[href="#start"] { display: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (max-width: 26rem) { nav { gap: .5rem .9rem; } nav a:not(.brand) { font-size: .9rem; } }

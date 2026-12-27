@@ -1,0 +1,38 @@
+<a class="skip visually-hidden" href="#content">Skip to content</a>
+<header class="bar">
+  <strong class="brand">Price Scout admin</strong>
+  <nav aria-label="Sections">
+    @for (link of links; track link.path) {
+      <a
+        [routerLink]="link.path"
+        routerLinkActive="active"
+        ariaCurrentWhenActive="page"
+        [routerLinkActiveOptions]="{ exact: true }"
+        >{{ link.label }}</a
+      >
+    }
+  </nav>
+  <div class="actions">
+    <button type="button" class="btn" (click)="theme.toggle()">
+      {{ theme.theme() === 'dark' ? 'Light theme' : 'Dark theme' }}
+    </button>
+    <button type="button" class="btn" (click)="signOut()">Sign out</button>
+  </div>
+</header>
+<main id="content">
+  @if (ranged()) {
+    <div class="range" role="group" aria-label="Period">
+      @for (option of ranges; track option.label) {
+        <button
+          type="button"
+          class="btn"
+          [attr.aria-pressed]="range.days() === option.days"
+          (click)="range.days.set(option.days)"
+        >
+          {{ option.label }}
+        </button>
+      }
+    </div>
+  }
+  <router-outlet />
+</main>

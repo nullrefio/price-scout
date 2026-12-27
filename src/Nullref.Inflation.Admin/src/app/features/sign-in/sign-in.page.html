@@ -1,0 +1,25 @@
+<main class="card">
+  <h1>Price Scout admin</h1>
+  <p class="subtitle">Platform statistics, for the platform administrator only.</p>
+  @if (reason() === 'expired') {
+    <p class="notice" role="status">Your sign-in has ended. Sign in again.</p>
+  }
+  <form (submit)="submit($event)">
+    <label for="password">Administrator password</label>
+    <input
+      id="password"
+      class="field"
+      type="password"
+      autocomplete="current-password"
+      required
+      [value]="password()"
+      (input)="password.set($any($event.target).value)"
+    />
+    @if (error(); as message) {
+      <p class="error" role="alert">{{ message }}</p>
+    }
+    <button type="submit" class="btn btn-primary" [disabled]="busy() || !password()">
+      {{ busy() ? 'Signing in…' : 'Sign in' }}
+    </button>
+  </form>
+</main>

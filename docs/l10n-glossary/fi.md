@@ -1,0 +1,14 @@
+- Price tag: hintalappu
+- Shelf code: hyllykoodi
+- Product barcode: tuotteen viivakoodi
+- Check (the prices): Tarkista (hinnat)
+- Verify: Vahvista
+- Accept all: Hyväksy kaikki
+- Deposit: pantti
+- Store: kauppa
+- Take photo: Ota kuva
+- History: Historia
+- History/Sent: Historia / Lähetetyt
+- Upload: Lähetä
+- Price: Hinta
+- Size: Koko

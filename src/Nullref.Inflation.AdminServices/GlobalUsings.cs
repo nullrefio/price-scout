@@ -1,0 +1,18 @@
+global using System.ComponentModel;
+global using System.ComponentModel.DataAnnotations;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Logging;
+global using NodaTime;
+global using Nullref.Analyzers.CommandQueryGenerator;
+global using Nullref.Common.DependencyInjection;
+global using Nullref.Common.EFFunctional;
+global using Nullref.Common.Logging;
+global using Nullref.Common.ModelBases;
+global using Nullref.Common.ModelBases.Attributes;
+global using Nullref.Common.ModelBases.Exceptions;
+global using Nullref.Common.ModelBases.Models;
+global using Nullref.Inflation.DataStorage;
+global using Nullref.Inflation.DataStorage.Services.Core;
+global using Nullref.Inflation.Domain.Types;
+global using Nullref.Inflation.Infrastructure;
+global using DbEntity = Nullref.Inflation.DataStorage.Entity;

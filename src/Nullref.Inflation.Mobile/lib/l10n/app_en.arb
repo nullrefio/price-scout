@@ -1,0 +1,2472 @@
+{
+  "@@locale": "en",
+  "commonCancel": "Cancel",
+  "commonDiscard": "Discard",
+  "commonKeep": "Keep",
+  "commonDone": "Done",
+  "commonTryAgain": "Try again",
+  "commonVerify": "Verify",
+  "commonEdit": "Edit",
+  "commonChange": "Change",
+  "commonGotIt": "Got it",
+  "commonTakePhoto": "Scan price",
+  "fixNoTagNumber": "No barcode number was read from the tag.",
+  "@fixNoTagNumber": {
+    "description": "Why the shelf tag gave no product barcode: nothing was read"
+  },
+  "fixShelfCodeBadCheckDigit": "The number {code} on the tag is not a complete barcode, so it is not used.",
+  "@fixShelfCodeBadCheckDigit": {
+    "description": "Why the shelf tag code is ignored: invalid check digit",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "fixShelfCodeShopNumber": "The number {code} on the tag is the shop’s own, not a product barcode.",
+  "@fixShelfCodeShopNumber": {
+    "description": "Why the shelf tag code is ignored: it is an in-store number",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "fixCouldNotDiscard": "Could not discard it.",
+  "@fixCouldNotDiscard": {
+    "description": "Error when deleting a captured price fails"
+  },
+  "fixCouldNotRead": "Could not load this price.",
+  "@fixCouldNotRead": {
+    "description": "Error when a captured price cannot be loaded"
+  },
+  "fixScanTitle": "Scan the product barcode",
+  "@fixScanTitle": {
+    "description": "Title of the barcode scanner screen"
+  },
+  "fixUseShelfCode": "Same as on the tag: {code}",
+  "@fixUseShelfCode": {
+    "description": "Link that copies the shelf tag code into the product barcode field",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "fixBarcodesDiffer": "The barcodes on the tag and on the product are different. Which is right?",
+  "@fixBarcodesDiffer": {
+    "description": "Title of a card when the two barcodes disagree"
+  },
+  "fixBothCodes": "Tag: {tag}\nProduct: {product}",
+  "@fixBothCodes": {
+    "description": "Two lines showing the shelf tag barcode and the product barcode",
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "fixUseTagCode": "Use the tag's code",
+  "@fixUseTagCode": {
+    "description": "Button choosing the shelf tag barcode"
+  },
+  "fixUseProductCode": "Use the product's code",
+  "@fixUseProductCode": {
+    "description": "Button choosing the product barcode"
+  },
+  "fixDecodedFromPhoto": "Read from the photo",
+  "@fixDecodedFromPhoto": {
+    "description": "Note: the barcode was decoded from its bars in the photo"
+  },
+  "fixReadFromDigits": "Read from the printed digits",
+  "@fixReadFromDigits": {
+    "description": "Note: the barcode was read from the digits printed under it"
+  },
+  "fixFromTag": "From the price tag",
+  "@fixFromTag": {
+    "description": "Note on where the product barcode came from"
+  },
+  "fixCopiedFromShelf": "Copied from the price tag",
+  "@fixCopiedFromShelf": {
+    "description": "Note on where the product barcode came from"
+  },
+  "fixScannedFromProduct": "Scanned from the product",
+  "@fixScannedFromProduct": {
+    "description": "Note on where the product barcode came from"
+  },
+  "fixScanToVerify": "Scan the product's barcode to verify this price.",
+  "@fixScanToVerify": {
+    "description": "Error when verifying without a product barcode"
+  },
+  "fixAlreadySent": "This price has already been sent.",
+  "@fixAlreadySent": {
+    "description": "Error when editing a price that has already uploaded"
+  },
+  "fixCouldNotSave": "Could not save.",
+  "@fixCouldNotSave": {
+    "description": "Error when saving fails"
+  },
+  "fixTitleVerify": "Verify price",
+  "@fixTitleVerify": {
+    "description": "Screen title when checking a price"
+  },
+  "fixTitleEditBarcodes": "Edit barcodes",
+  "@fixTitleEditBarcodes": {
+    "description": "Screen title when editing a price not yet uploaded"
+  },
+  "fixNextOf": "Next of {total}: {position}",
+  "@fixNextOf": {
+    "description": "Subtitle: position in the queue of prices to verify",
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "fixSaveChanges": "Save changes",
+  "@fixSaveChanges": {
+    "description": "Button that saves edits"
+  },
+  "fixPhotoLabel": "Shelf tag photo",
+  "@fixPhotoLabel": {
+    "description": "Screen reader label of the shelf tag photo"
+  },
+  "fixPhotoError": "The photo cannot be shown.",
+  "@fixPhotoError": {
+    "description": "Shown when the photo cannot be displayed"
+  },
+  "fixFieldsToCheck": "{count, plural, one{1 field to check} other{{count} fields to check}}",
+  "@fixFieldsToCheck": {
+    "description": "Number of fields the person should look at",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fixNotEditable": "This price can no longer be changed.",
+  "@fixNotEditable": {
+    "description": "Shown when a price is locked"
+  },
+  "fixPhotoTaken": "Photo taken {time}",
+  "@fixPhotoTaken": {
+    "description": "When the photo was taken; time is already formatted",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "fixShelfCodeLabel": "Barcode on the tag",
+  "@fixShelfCodeLabel": {
+    "description": "Field label: barcode on the shelf tag"
+  },
+  "fixProductBarcodeLabel": "Barcode on the product",
+  "@fixProductBarcodeLabel": {
+    "description": "Field label: barcode on the package"
+  },
+  "fixBarcodesMatch": "Tag and package barcodes match",
+  "@fixBarcodesMatch": {
+    "description": "Confirmation that the two barcodes are the same"
+  },
+  "fixNoProductCode": "No product barcode was read. Scan the one on the product.",
+  "@fixNoProductCode": {
+    "description": "Prompt to scan the barcode on the package"
+  },
+  "fixScanProductButton": "Scan product barcode",
+  "@fixScanProductButton": {
+    "description": "Button that opens the barcode scanner"
+  },
+  "fixCardLabelPhoto": "Label photo",
+  "@fixCardLabelPhoto": {
+    "description": "Title of a list item that has no product name or barcode"
+  },
+  "chipWaiting": "Waiting to upload",
+  "@chipWaiting": {
+    "description": "Status of a price still on the phone"
+  },
+  "chipUploading": "Uploading",
+  "@chipUploading": {
+    "description": "Status of a price being sent"
+  },
+  "chipUploadRefused": "Upload refused",
+  "@chipUploadRefused": {
+    "description": "Status of a price the server rejected on upload"
+  },
+  "modelStatusUnknown": "Unknown",
+  "@modelStatusUnknown": {
+    "description": "Status of a captured price: unknown"
+  },
+  "modelStatusPending": "Processing",
+  "@modelStatusPending": {
+    "description": "Status of a captured price: pending"
+  },
+  "modelStatusAccepted": "Accepted",
+  "@modelStatusAccepted": {
+    "description": "Status of a captured price: accepted"
+  },
+  "modelStatusNeedsReview": "Needs details",
+  "@modelStatusNeedsReview": {
+    "description": "Status of a captured price: needsReview"
+  },
+  "modelStatusRejected": "Rejected",
+  "@modelStatusRejected": {
+    "description": "Status of a captured price: rejected"
+  },
+  "modelStatusAwaitingVerification": "Ready to verify",
+  "@modelStatusAwaitingVerification": {
+    "description": "Status of a captured price: awaitingVerification"
+  },
+  "modelPriceTypeUnknown": "Unknown",
+  "@modelPriceTypeUnknown": {
+    "description": "Kind of price: unknown"
+  },
+  "modelPriceTypeRegular": "Regular",
+  "@modelPriceTypeRegular": {
+    "description": "Kind of price: regular"
+  },
+  "modelPriceTypePromotion": "Promotion",
+  "@modelPriceTypePromotion": {
+    "description": "Kind of price: promotion"
+  },
+  "modelPriceTypeLoyalty": "Loyalty card",
+  "@modelPriceTypeLoyalty": {
+    "description": "Kind of price: loyalty"
+  },
+  "tagSale": "Sale: {now} (regular {regular})",
+  "@tagSale": {
+    "description": "Sale price and the usual price, both formatted with currency",
+    "placeholders": {
+      "now": {
+        "type": "String"
+      },
+      "regular": {
+        "type": "String"
+      }
+    }
+  },
+  "tagDate": "Date on tag: {date}",
+  "@tagDate": {
+    "description": "A date printed on the shelf tag",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tagDeal": "Deal: {count} for {total} ({each} each). The price of one on its own may be higher.",
+  "@tagDeal": {
+    "description": "Multi-buy offer: number of items, total price, price each",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "String"
+      },
+      "each": {
+        "type": "String"
+      }
+    }
+  },
+  "tagValidUntil": "Price valid until {date}.",
+  "@tagValidUntil": {
+    "description": "Last day of the price, as printed",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tagSays": "Tag says: {badge}",
+  "@tagSays": {
+    "description": "Extra wording printed on the shelf tag",
+    "placeholders": {
+      "badge": {
+        "type": "String"
+      }
+    }
+  },
+  "tagDerived": "Possibly this barcode: {code}",
+  "@tagDerived": {
+    "description": "A barcode guessed from the tag",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "tagUseThisCode": "Use this barcode",
+  "@tagUseThisCode": {
+    "description": "Button that accepts the guessed barcode"
+  },
+  "tagDiffers": "This barcode differs from the number on the tag.",
+  "@tagDiffers": {
+    "description": "Warning under the barcode"
+  },
+  "tagProbably": "Probably: {name}",
+  "@tagProbably": {
+    "description": "Suggested product for this price",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tagUseThis": "Use this",
+  "@tagUseThis": {
+    "description": "Button that accepts the suggested product"
+  },
+  "entryMarkConfident": "Read from the photo",
+  "@entryMarkConfident": {
+    "description": "Screen reader label of the tick beside a value"
+  },
+  "entryMarkCheck": "Check",
+  "@entryMarkCheck": {
+    "description": "Note under a field whose value needs checking"
+  },
+  "entryMarkNotRead": "Not read",
+  "@entryMarkNotRead": {
+    "description": "Note under a field that could not be read"
+  },
+  "entryMarkCheckWithNote": "Check. {note}",
+  "@entryMarkCheckWithNote": {
+    "description": "Needs checking, followed by another note about the field",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "entryMarkNotReadWithNote": "Not read. {note}",
+  "@entryMarkNotReadWithNote": {
+    "description": "Could not be read, followed by another note about the field",
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "entryAddDeposit": "Add deposit",
+  "@entryAddDeposit": {
+    "description": "Button that shows the container deposit field"
+  },
+  "entryDeposit": "Deposit",
+  "@entryDeposit": {
+    "description": "Field label: container deposit"
+  },
+  "entryAtCheckout": "At the checkout: {total} {currency}",
+  "@entryAtCheckout": {
+    "description": "Price plus deposit as paid at the till",
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "entryPrice": "Price",
+  "@entryPrice": {
+    "description": "Field label"
+  },
+  "entryCurrency": "Currency",
+  "@entryCurrency": {
+    "description": "Field label"
+  },
+  "entryUnitPrice": "Unit price on the label (optional)",
+  "@entryUnitPrice": {
+    "description": "Field label: price per kilogram or litre as printed"
+  },
+  "entryProductName": "Product name",
+  "@entryProductName": {
+    "description": "Field label"
+  },
+  "entryRequired": "Required",
+  "@entryRequired": {
+    "description": "Error: the field must be filled in"
+  },
+  "entryEnglishName": "English name",
+  "@entryEnglishName": {
+    "description": "Field label"
+  },
+  "entryEnglishNameOptional": "English name (optional)",
+  "@entryEnglishNameOptional": {
+    "description": "Field label"
+  },
+  "entryBrand": "Brand (optional)",
+  "@entryBrand": {
+    "description": "Field label"
+  },
+  "entrySize": "Size",
+  "@entrySize": {
+    "description": "Field label: package size"
+  },
+  "entryUnit": "Unit",
+  "@entryUnit": {
+    "description": "Field label: unit of the package size"
+  },
+  "entryBadBarcode": "This is not a valid UPC or EAN barcode: the length or the check digit is wrong. Check the digits, or clear the field.",
+  "@entryBadBarcode": {
+    "description": "Error: barcode check digit is wrong"
+  },
+  "entryShopCode": "This is a shop's own number, definitely not a UPC or EAN product barcode. Scan the one on the product.",
+  "@entryShopCode": {
+    "description": "Error: an in-store number was entered as product barcode"
+  },
+  "entryUnknownCurrency": "Unknown code",
+  "@entryUnknownCurrency": {
+    "description": "Error: not a known currency code"
+  },
+  "entryEnterPrice": "Enter the price",
+  "@entryEnterPrice": {
+    "description": "Error: price missing"
+  },
+  "entryNoDecimals": "{currency} has no decimals. Type digits only.",
+  "@entryNoDecimals": {
+    "description": "Error: this currency has no decimal places",
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "entryTooManyDecimals": "{decimals, plural, one{Type a price with up to 1 decimal} other{Type a price with up to {decimals} decimals}}",
+  "@entryTooManyDecimals": {
+    "description": "Error: price has too many decimal places",
+    "placeholders": {
+      "decimals": {
+        "type": "int"
+      }
+    }
+  },
+  "entryDepositAsPrinted": "Type the deposit as printed",
+  "@entryDepositAsPrinted": {
+    "description": "Error: deposit is not a number"
+  },
+  "entryEnterSize": "Enter the size",
+  "@entryEnterSize": {
+    "description": "Error: package size missing"
+  },
+  "entryDigitsOnly": "Type digits only, without thousands marks",
+  "@entryDigitsOnly": {
+    "description": "Error: package size is not a plain number"
+  },
+  "entryPickUnit": "Pick a unit",
+  "@entryPickUnit": {
+    "description": "Error: unit missing"
+  },
+  "entryUnitPriceAsPrinted": "Type the unit price as printed",
+  "@entryUnitPriceAsPrinted": {
+    "description": "Error: unit price is not a number"
+  },
+  "camStepStore": "Choose your store",
+  "@camStepStore": {
+    "description": "First of three numbered steps."
+  },
+  "camStepPhotograph": "Scan price tags",
+  "@camStepPhotograph": {
+    "description": "Button of step 2: opens the camera."
+  },
+  "camStepCheck": "Check the prices",
+  "@camStepCheck": {
+    "description": "Third of three numbered steps."
+  },
+  "camChooseFromGallery": "Choose from gallery",
+  "@camChooseFromGallery": {
+    "description": "Button: pick a picture already on the phone."
+  },
+  "camCheckLink": "Check →",
+  "@camCheckLink": {
+    "description": "Link on the card of prices waiting to be checked."
+  },
+  "camNotSent": "{count, plural, one{{count} could not be sent} other{{count} could not be sent}}",
+  "@camNotSent": {
+    "description": "Button: how many prices could not be uploaded.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "camGalleryFailed": "Could not open the gallery.",
+  "@camGalleryFailed": {
+    "description": "Error message."
+  },
+  "camNotAPicture": "That file could not be read as a picture.",
+  "@camNotAPicture": {
+    "description": "Error: the chosen file is not an image."
+  },
+  "camCameraUnavailable": "Could not use the camera. Check its permission in the settings.",
+  "@camCameraUnavailable": {
+    "description": "Error: the camera could not be opened."
+  },
+  "camPhotoFailed": "Could not take the photo.",
+  "@camPhotoFailed": {
+    "description": "Error message."
+  },
+  "camSaveFailed": "Could not save on this phone. Check free space.",
+  "@camSaveFailed": {
+    "description": "Error: the photo could not be stored."
+  },
+  "camAlreadySent": "That one has already been sent.",
+  "@camAlreadySent": {
+    "description": "Shown when Undo comes too late."
+  },
+  "camHintPoint": "Point at the price tags and tap Scan price.",
+  "@camHintPoint": {
+    "description": "Instruction. 'Take photo' is the button label."
+  },
+  "camHintShelf": "One tag or a whole shelf, it works either way.",
+  "@camHintShelf": {
+    "description": "Instruction."
+  },
+  "camHintDone": "Tap Done when finished, then check the prices.",
+  "@camHintDone": {
+    "description": "Instruction. 'Done' is the button label."
+  },
+  "camPhotoCount": "{count, plural, one{1 photo} other{{count} photos}}",
+  "@camPhotoCount": {
+    "description": "How many photos have been taken.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "camGallery": "Gallery",
+  "@camGallery": {
+    "description": "Button: pick from the phone's gallery."
+  },
+  "camUndoLast": "Undo last",
+  "@camUndoLast": {
+    "description": "Button: remove the last photo. Keep short."
+  },
+  "checkTitle": "Check prices",
+  "@checkTitle": {
+    "description": "Title of the screen where read prices are verified."
+  },
+  "checkPricesToCheck": "{count, plural, one{1 price to check} other{{count} prices to check}}",
+  "@checkPricesToCheck": {
+    "description": "Card: how many prices wait to be checked.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkStillSending": "{count, plural, one{{count} still sending.} other{{count} still sending.}}",
+  "@checkStillSending": {
+    "description": "How many photos are still being uploaded.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkVerifyFailedRetry": "Could not verify, pull down and try again:\n{names}",
+  "@checkVerifyFailedRetry": {
+    "description": "Error, followed by one line per item.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "checkVerifyFailed": "Could not verify:\n{names}",
+  "@checkVerifyFailed": {
+    "description": "Error, followed by one line per item.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "checkNoPrice": "No price",
+  "@checkNoPrice": {
+    "description": "Shown when no price was read."
+  },
+  "checkNeedsBarcode": "Needs product barcode",
+  "@checkNeedsBarcode": {
+    "description": "Note under a price to check."
+  },
+  "checkBarcodesDiffer": "Barcodes differ",
+  "@checkBarcodesDiffer": {
+    "description": "Note under a price to check."
+  },
+  "checkNeedsLook": "Needs a look",
+  "@checkNeedsLook": {
+    "description": "Note under a price to check."
+  },
+  "checkProcessingHeading": "Not ready yet ({count})",
+  "@checkProcessingHeading": {
+    "description": "Heading over photos whose price cannot be checked yet.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkPhotoTaken": "Photo taken at {time}",
+  "@checkPhotoTaken": {
+    "description": "A photo not yet read.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "checkPhotoSending": "Sending. You can check the price later.",
+  "@checkPhotoSending": {
+    "description": "Under a photo still being uploaded."
+  },
+  "checkPhotoProcessing": "Processing. You can check the price later.",
+  "@checkPhotoProcessing": {
+    "description": "Under a photo the server is reading."
+  },
+  "checkNothing": "Nothing to check yet. Photos are read after they are sent; pull down to look again.",
+  "@checkNothing": {
+    "description": "Empty state."
+  },
+  "checkNeedHeading": "Need a look ({count})",
+  "@checkNeedHeading": {
+    "description": "Heading over prices that need attention.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkDiscrepancyHeading": "Price discrepancy ({count})",
+  "@checkDiscrepancyHeading": {
+    "description": "Heading over prices whose calculated unit price differs from the tag's.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkNeedsDiscrepancy": "Does not match the tag's unit price",
+  "@checkNeedsDiscrepancy": {
+    "description": "Under a price whose calculated unit price differs from the tag's."
+  },
+  "checkDismissAll": "Dismiss all",
+  "@checkDismissAll": {
+    "description": "Button: discard every price in one list."
+  },
+  "checkDismissTitle": "Dismiss all ({count})?",
+  "@checkDismissTitle": {
+    "description": "Question before discarding a whole list.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkDismissMessage": "Nothing here has been recorded. Dismissing removes these prices and their photos for good.",
+  "@checkDismissMessage": {
+    "description": "Said before discarding a whole list."
+  },
+  "checkDismissFailed": "Could not dismiss:\n{names}",
+  "@checkDismissFailed": {
+    "description": "Shown when some prices could not be discarded.",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "checkReadyHeading": "Ready ({count})",
+  "@checkReadyHeading": {
+    "description": "Heading over prices ready to accept.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkLookAt": "Look at {count}",
+  "@checkLookAt": {
+    "description": "Button: open the prices that need attention.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkAcceptAll": "Accept all",
+  "@checkAcceptAll": {
+    "description": "Button: verify every price without doubts."
+  },
+  "checkAcceptAllCount": "Accept all ({count})",
+  "@checkAcceptAllCount": {
+    "description": "Button: verify every price without doubts, with their number.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkEachNeedsLook": "Each needs a look first: {flags}.",
+  "@checkEachNeedsLook": {
+    "description": "Snackbar: nothing can be accepted; flags is a comma-separated list of reasons.",
+    "placeholders": {
+      "flags": {
+        "type": "String"
+      }
+    }
+  },
+  "checkSummaryAccepted": "Accepted {count}",
+  "@checkSummaryAccepted": {
+    "description": "Part of a comma-separated summary after accepting.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkSummaryNeedLook": "{count, plural, one{{count} needs a look} other{{count} need a look}}",
+  "@checkSummaryNeedLook": {
+    "description": "Part of a comma-separated summary after accepting.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkSummaryFailed": "{count, plural, one{{count} failed} other{{count} failed}}",
+  "@checkSummaryFailed": {
+    "description": "Part of a comma-separated summary after accepting.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkConfirmAccept": "{count, plural, one{Accept 1 price?} other{Accept {count} prices?}}",
+  "@checkConfirmAccept": {
+    "description": "Question before accepting.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkStayInList": "{count, plural, one{{count} stay in the list: {why}.} other{{count} stay in the list: {why}.}}",
+  "@checkStayInList": {
+    "description": "How many are not accepted; why is a list of reasons with counts.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "why": {
+        "type": "String"
+      }
+    }
+  },
+  "checkAcceptCount": "Accept {count}",
+  "@checkAcceptCount": {
+    "description": "Button: confirm accepting this many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkDiscardTitle": "Discard this price?",
+  "@checkDiscardTitle": {
+    "description": "Title of a confirmation dialog."
+  },
+  "checkDiscardMessage": "It has not been recorded. Discarding removes it and its photo for good.",
+  "@checkDiscardMessage": {
+    "description": "Text of a confirmation dialog."
+  },
+  "checkFlagNotReady": "not ready",
+  "@checkFlagNotReady": {
+    "description": "Reason a price needs a look; used in a comma-separated list."
+  },
+  "checkFlagProductBarcode": "product barcode needed",
+  "@checkFlagProductBarcode": {
+    "description": "Reason a price needs a look."
+  },
+  "checkFlagBarcodesDiffer": "barcodes differ",
+  "@checkFlagBarcodesDiffer": {
+    "description": "Reason a price needs a look."
+  },
+  "checkFlagNoPrice": "no price",
+  "@checkFlagNoPrice": {
+    "description": "Reason a price needs a look."
+  },
+  "checkFlagNoCurrency": "no currency",
+  "@checkFlagNoCurrency": {
+    "description": "Reason a price needs a look."
+  },
+  "checkFlagNoName": "no name",
+  "@checkFlagNoName": {
+    "description": "Reason a price needs a look."
+  },
+  "checkFlagNoSize": "no size",
+  "@checkFlagNoSize": {
+    "description": "Reason a price needs a look."
+  },
+  "checkFlagPrice": "price to check",
+  "@checkFlagPrice": {
+    "description": "Reason: the price is doubtful."
+  },
+  "checkFlagCurrency": "currency to check",
+  "@checkFlagCurrency": {
+    "description": "Reason: the currency is doubtful."
+  },
+  "checkFlagDeposit": "deposit to check",
+  "@checkFlagDeposit": {
+    "description": "Reason: the bottle deposit is doubtful."
+  },
+  "checkFlagSize": "size to check",
+  "@checkFlagSize": {
+    "description": "Reason: the package size is doubtful."
+  },
+  "checkFlagUnit": "unit to check",
+  "@checkFlagUnit": {
+    "description": "Reason: the unit is doubtful."
+  },
+  "checkFlagName": "name to check",
+  "@checkFlagName": {
+    "description": "Reason: the product name is doubtful."
+  },
+  "checkFlagSaleDate": "sale date to check",
+  "@checkFlagSaleDate": {
+    "description": "Reason: the sale date is doubtful."
+  },
+  "checkFlagReview": "please check",
+  "@checkFlagReview": {
+    "description": "Reason: the server marked it for review."
+  },
+  "historyTitle": "History",
+  "@historyTitle": {
+    "description": "Screen title."
+  },
+  "historyFilterToCheck": "To check",
+  "@historyFilterToCheck": {
+    "description": "Filter choice."
+  },
+  "historyFilterInProgress": "In progress",
+  "@historyFilterInProgress": {
+    "description": "Filter choice."
+  },
+  "historyFilterProblems": "Problems",
+  "@historyFilterProblems": {
+    "description": "Filter choice."
+  },
+  "historyFilterAll": "All",
+  "@historyFilterAll": {
+    "description": "Filter choice."
+  },
+  "historyReadFailed": "Could not read your prices.",
+  "@historyReadFailed": {
+    "description": "Error message."
+  },
+  "historyDiscardMessage": "It has not been sent yet. Discarding removes it and its photo from this phone for good.",
+  "@historyDiscardMessage": {
+    "description": "Text of a confirmation dialog."
+  },
+  "historyUnreadable": "{count, plural, one{{count} saved price(s) on this phone could not be read.} other{{count} saved price(s) on this phone could not be read.}}",
+  "@historyUnreadable": {
+    "description": "Warning about damaged saved prices.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyToCheckHeading": "To check ({count})",
+  "@historyToCheckHeading": {
+    "description": "Heading with the number of prices to check.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyYourPrices": "Your prices",
+  "@historyYourPrices": {
+    "description": "Heading over the list."
+  },
+  "historyProblemCount": "{count, plural, one{1 problem} other{{count} problems}}",
+  "@historyProblemCount": {
+    "description": "Button: how many have problems.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyInProgressCount": "{count, plural, one{{count} in progress} other{{count} in progress}}",
+  "@historyInProgressCount": {
+    "description": "Button: how many are in progress.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "historyEmpty": "Nothing here yet.",
+  "@historyEmpty": {
+    "description": "Empty state."
+  },
+  "historyLoadMore": "Load more",
+  "@historyLoadMore": {
+    "description": "Button."
+  },
+  "historyFilterTooltip": "Filter by status",
+  "@historyFilterTooltip": {
+    "description": "Tooltip of the filter menu."
+  },
+  "historyLabelPhoto": "Label photo",
+  "@historyLabelPhoto": {
+    "description": "Name of a saved item that is only a photo."
+  },
+  "historyRetryNow": "Retry now",
+  "@historyRetryNow": {
+    "description": "Button: upload again now."
+  },
+  "netBadSignIn": "Could not sign in. Try again in a minute.",
+  "@netBadSignIn": {
+    "description": "Error message."
+  },
+  "netUnexpectedReply": "Something went wrong. Try again in a minute.",
+  "@netUnexpectedReply": {
+    "description": "Error message."
+  },
+  "netTimeout": "This took too long. Try again.",
+  "@netTimeout": {
+    "description": "Error message."
+  },
+  "netUnreachable": "Could not connect. Check your signal and try again.",
+  "@netUnreachable": {
+    "description": "Error message."
+  },
+  "netRequestFailed": "Something went wrong. Try again in a minute.",
+  "@netRequestFailed": {
+    "description": "Error message with the HTTP status."
+  },
+  "netServerProblem": "Something went wrong. Try again in a minute.",
+  "@netServerProblem": {
+    "description": "Error message with the HTTP status."
+  },
+  "netPhotoMissing": "The photo for this price is missing.",
+  "@netPhotoMissing": {
+    "description": "Why an upload was refused."
+  },
+  "netUploadFailed": "The upload failed.",
+  "@netUploadFailed": {
+    "description": "Why an upload is waiting."
+  },
+  "netCatalogFailed": "Could not update the product list.",
+  "@netCatalogFailed": {
+    "description": "Error message."
+  },
+  "netLocationOff": "Location is turned off.",
+  "@netLocationOff": {
+    "description": "Error message."
+  },
+  "netLocationNeeded": "Location permission is needed to find the store you are in.",
+  "@netLocationNeeded": {
+    "description": "Error message."
+  },
+  "netLocationBlocked": "Location permission is blocked. Allow it in the app settings.",
+  "@netLocationBlocked": {
+    "description": "Error message."
+  },
+  "netLocationApproximate": "Only approximate location is allowed. Turn on precise location in the app settings.",
+  "@netLocationApproximate": {
+    "description": "Error message."
+  },
+  "netLocationNoFix": "Could not get your position. Move near a window and try again.",
+  "@netLocationNoFix": {
+    "description": "Error message."
+  },
+  "listUnnamedItem": "Unnamed item",
+  "@listUnnamedItem": {
+    "description": "Shown for an item with no name."
+  },
+  "listLoading": "Loading",
+  "@listLoading": {
+    "description": "Spoken label of a progress spinner."
+  },
+  "listRetry": "Retry",
+  "@listRetry": {
+    "description": "Button on an error card."
+  },
+  "listNavAdd": "Scan",
+  "@listNavAdd": {
+    "description": "Bottom bar tab: add prices. Keep short."
+  },
+  "listNavProducts": "Products",
+  "@listNavProducts": {
+    "description": "Bottom bar tab. Keep short."
+  },
+  "listNavMe": "Profile",
+  "@listNavMe": {
+    "description": "Bottom bar tab: profile and settings. Keep short."
+  },
+  "listNavInfo": "Info",
+  "@listNavInfo": {
+    "description": "Bottom bar tab: how to use the app. Keep short."
+  },
+  "infoTitle": "How it works",
+  "@infoTitle": {
+    "description": "Title of the instructions page."
+  },
+  "infoStepsHeading": "Scanning prices, step by step",
+  "@infoStepsHeading": {
+    "description": "Heading of the numbered steps."
+  },
+  "infoStep1": "Open the {scanTab} tab and choose the store you are in. Always choose the store, so prices are filed under the right shop.",
+  "@infoStep1": {
+    "description": "Step 1. {scanTab} is the bottom tab name for scanning.",
+    "placeholders": {
+      "scanTab": {
+        "type": "String"
+      }
+    }
+  },
+  "infoStep2": "Tap “{scanTags}” and photograph the price tags. Take as many photos as you like, then tap “{done}”.",
+  "@infoStep2": {
+    "description": "Step 2. {scanTags} is the button that opens the camera; {done} is the button that ends scanning.",
+    "placeholders": {
+      "scanTags": {
+        "type": "String"
+      },
+      "done": {
+        "type": "String"
+      }
+    }
+  },
+  "infoStep3": "Check the prices. Tap “{verify}” to look at one price, or “{acceptAll}” when every price reads clearly.",
+  "@infoStep3": {
+    "description": "Step 3. {verify} and {acceptAll} are button names on the check page.",
+    "placeholders": {
+      "verify": {
+        "type": "String"
+      },
+      "acceptAll": {
+        "type": "String"
+      }
+    }
+  },
+  "infoTagHeading": "One price tag",
+  "@infoTagHeading": {
+    "description": "Heading above the picture of one price tag."
+  },
+  "infoTagBody": "Fill the frame with the tag so the price and barcode are sharp. Stores shown with the barcode symbol in the store list print the product's barcode (UPC) on the price tag. For those stores the tag alone has everything needed, so you do not need to include the product. For other stores, include the product so its barcode shows too.",
+  "@infoTagBody": {
+    "description": "Advice for photographing one price tag."
+  },
+  "infoShelfHeading": "Several price tags",
+  "@infoShelfHeading": {
+    "description": "Heading above the picture of several tags."
+  },
+  "infoShelfBody": "Photograph a whole shelf at once. Every tag becomes its own price. Step back until all the tags fit, and hold the phone steady.",
+  "@infoShelfBody": {
+    "description": "Advice for photographing a shelf of tags."
+  },
+  "infoBarcodeHeading": "Scanning a barcode",
+  "@infoBarcodeHeading": {
+    "description": "Heading above the picture of scanning a product barcode."
+  },
+  "infoBarcodeBody": "Only needed in stores without the barcode symbol, where the price tag has no product barcode. Scan the barcode on the package and hold it inside the frame.",
+  "@infoBarcodeBody": {
+    "description": "Advice for scanning a barcode."
+  },
+  "infoTipsHeading": "Good to know",
+  "@infoTipsHeading": {
+    "description": "Heading of the short tips."
+  },
+  "infoTip1": "Photos are kept on your phone and sent when there is a connection.",
+  "@infoTip1": {
+    "description": "Tip about photos being kept on the phone and sent later."
+  },
+  "infoTip2": "Prices that are unclear are left for you to look at.",
+  "@infoTip2": {
+    "description": "Tip about unclear prices."
+  },
+  "utilUnderMinute": "under 1 min",
+  "@utilUnderMinute": {
+    "description": "A length of time below one minute."
+  },
+  "utilMinutes": "{minutes} min",
+  "@utilMinutes": {
+    "description": "A length of time in minutes.",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "utilHours": "{hours} h",
+  "@utilHours": {
+    "description": "A length of time in whole hours.",
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "utilHoursMinutes": "{hours} h {minutes} min",
+  "@utilHoursMinutes": {
+    "description": "A length of time in hours and minutes.",
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "privacyTitle": "Privacy and terms",
+  "@privacyTitle": {
+    "description": "Title of the privacy and terms screen, and the link to it"
+  },
+  "privacyWhoHeading": "Who you are",
+  "@privacyWhoHeading": {
+    "description": "Privacy screen: section heading \"Who you are\""
+  },
+  "privacyWhoBody": "We do not ask for your name, email or phone number, and there is no account to sign into. The app gives each install a random ID so the server knows which scans came from the same app. Reinstalling makes a new one.",
+  "@privacyWhoBody": {
+    "description": "Privacy screen: text of the section \"Who you are\". Legal wording, translate faithfully"
+  },
+  "privacyKeepHeading": "What we keep",
+  "@privacyKeepHeading": {
+    "description": "Privacy screen: section heading \"What we keep\""
+  },
+  "privacyKeepBody": "For each scan: the barcodes, price and product details, the store, the time and your random ID. From these the server also groups your scans into sessions, so it holds which stores that ID scanned in, and when. Technical logs record the ID with each request. When a phone first registers, the server also records its internet address, to spot mass sign-ups. The address is deleted after 30 days, or at once when you delete your data.",
+  "@privacyKeepBody": {
+    "description": "Privacy screen: text of the section \"What we keep\". Legal wording, translate faithfully"
+  },
+  "privacyNoAdsHeading": "No ads, no tracking",
+  "@privacyNoAdsHeading": {
+    "description": "Privacy screen: section heading \"No ads, no tracking\""
+  },
+  "privacyNoAdsBody": "There is no advertising, and we add no analytics or tracking of our own. The app never reads your location in the background, and it stops sending scans while it is out of sight.",
+  "@privacyNoAdsBody": {
+    "description": "Privacy screen: text of the section \"No ads, no tracking\". Legal wording, translate faithfully"
+  },
+  "privacyLocationHeading": "Location",
+  "@privacyLocationHeading": {
+    "description": "Privacy screen: section heading \"Location\""
+  },
+  "privacyLocationBody": "Location is read only while you use the app: when you open the Scan prices screen, start a scan, or choose or add a store. It is used to find the store you are in. The server gets your position to list nearby stores, and when you add a store it is saved as that store's location. Scans are saved with the store, not with your position. The phone remembers nearby stores, where you looked for them, and the store you last chose with your position at the time.",
+  "@privacyLocationBody": {
+    "description": "Privacy screen: text of the section \"Location\". Legal wording, translate faithfully"
+  },
+  "privacyPhotosHeading": "Photos",
+  "@privacyPhotosHeading": {
+    "description": "Privacy screen: section heading \"Photos\""
+  },
+  "privacyPhotosBody": "A photo is sent only when the product is not already known or you have not confirmed a price. The server strips its hidden details, such as where and when it was taken, and deletes it once the label has been dealt with. An hourly clean-up deletes any photo older than an hour. A photo waiting to be sent stays on your phone until it is sent or you discard it. So that you can check a price against it, your phone also keeps a copy until the price is verified, discarded or recorded, and no longer than 7 days. To get the label information, the server may send the photo to an outside AI service, which has its own rules for how long it keeps it. Photograph shelf tags and products, not people.",
+  "@privacyPhotosBody": {
+    "description": "Privacy screen: text of the section \"Photos\". Legal wording, translate faithfully"
+  },
+  "privacyCompaniesHeading": "Other companies",
+  "@privacyCompaniesHeading": {
+    "description": "Privacy screen: section heading \"Other companies\""
+  },
+  "privacyCompaniesBody": "Barcodes and text are read on your phone with Google's ML Kit. Google collects diagnostic and usage data from it, such as your phone model and how well it performed, and may send it when the app is closed. Your phone's own address lookup, run by its maker or Google, is used when you add a store. At a Walmart or Target in the US, your phone may open the shop's own website to find a product's barcode from the number on its price tag. The shop then sees your phone's internet address and what your phone says it is, as when you browse its site.",
+  "@privacyCompaniesBody": {
+    "description": "Privacy screen: text of the section \"Other companies\". Legal wording, translate faithfully"
+  },
+  "privacyDeletingHeading": "Deleting your data",
+  "@privacyDeletingHeading": {
+    "description": "Privacy screen: section heading \"Deleting your data\""
+  },
+  "privacyDeletingBody": "'Delete my data' on the profile screen removes your scans, sessions and random ID from the server and this phone. Stores and product names you added stay, with nothing that says who added them.",
+  "@privacyDeletingBody": {
+    "description": "Privacy screen: text of the section \"Deleting your data\". Legal wording, translate faithfully"
+  },
+  "privacyContactHeading": "Contact",
+  "@privacyContactHeading": {
+    "description": "Privacy screen: section heading \"Contact\""
+  },
+  "privacyContactBody": "Questions about this text, or about data held on the server: cdavis@nullref.io. We cannot look up your scans by name, because the server does not know your name. Use 'Delete my data' to remove them.",
+  "@privacyContactBody": {
+    "description": "Privacy screen: text of the section \"Contact\". Legal wording, translate faithfully"
+  },
+  "privacyTermsHeading": "Terms of use",
+  "@privacyTermsHeading": {
+    "description": "Privacy screen: section heading \"Terms of use\""
+  },
+  "privacyTermsBody": "Prices you send may be shown to others and used in price statistics, without your ID. Send only what you saw yourself, and follow the rules of the store you are in. We may refuse entries or block an app that sends false or abusive ones. Prices come from shoppers and may be wrong or out of date, so do not rely on them.",
+  "@privacyTermsBody": {
+    "description": "Privacy screen: text of the section \"Terms of use\". Legal wording, translate faithfully"
+  },
+  "privacyStoreDataHeading": "Store data",
+  "@privacyStoreDataHeading": {
+    "description": "Privacy screen: section heading \"Store data\""
+  },
+  "privacyStoreDataBody": "Store names and locations include data from OpenStreetMap, © OpenStreetMap contributors, and from Overture Maps.",
+  "@privacyStoreDataBody": {
+    "description": "Privacy screen: text of the section \"Store data\". Legal wording, translate faithfully"
+  },
+  "meDeleteTitle": "Delete your data?",
+  "@meDeleteTitle": {
+    "description": "Title of the confirmation dialog for deleting all data"
+  },
+  "meDeleteMessage": "Your scans, sessions, levels and ID are removed from the server, and scans waiting on this phone are dropped. This cannot be undone.",
+  "@meDeleteMessage": {
+    "description": "Message of the delete-data confirmation dialog"
+  },
+  "meDeleteConfirm": "Delete",
+  "@meDeleteConfirm": {
+    "description": "Button that confirms deleting all data"
+  },
+  "meDeleted": "Your data has been deleted.",
+  "@meDeleted": {
+    "description": "Snackbar after the data was deleted"
+  },
+  "meChangeIdTitle": "Change your device ID?",
+  "@meChangeIdTitle": {
+    "description": "Title of the confirmation dialog for changing the device ID"
+  },
+  "meChangeIdMessage": "This is the same as creating a new account. You get a new ID, and your scans, sessions and levels stay with the old ID, which you cannot get back. You can do this once a day.",
+  "@meChangeIdMessage": {
+    "description": "Message of that dialog: changing the ID is the same as a new account, old data stays with the old ID, once a day"
+  },
+  "meChangeIdConfirm": "Change ID",
+  "@meChangeIdConfirm": {
+    "description": "Button that confirms changing the device ID"
+  },
+  "meIdChanged": "You now have a new device ID.",
+  "@meIdChanged": {
+    "description": "Snackbar after the device ID was changed"
+  },
+  "meIdChangeLimited": "You can change your ID once a day. Try again later.",
+  "@meIdChangeLimited": {
+    "description": "Snackbar when the ID was changed less than a day ago"
+  },
+  "meNothingDeleted": "Nothing was deleted. {reason}",
+  "@meNothingDeleted": {
+    "description": "Snackbar when deleting failed; reason is the server message",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "meAppBuild": "App build",
+  "@meAppBuild": {
+    "description": "Label of the row showing which build of the app this is"
+  },
+  "meAppBuildCopied": "App build copied.",
+  "@meAppBuildCopied": {
+    "description": "Snackbar after copying the app build"
+  },
+  "meServerBuild": "Server build",
+  "@meServerBuild": {
+    "description": "Label of the row showing which server version is running"
+  },
+  "meServerBuildUnknown": "unknown",
+  "@meServerBuildUnknown": {
+    "description": "Shown as the server or app build when it is not known"
+  },
+  "meServerBuildCopied": "Server build copied.",
+  "@meServerBuildCopied": {
+    "description": "Snackbar after copying the server build"
+  },
+  "meScansSent": "Scans sent",
+  "@meScansSent": {
+    "description": "Statistic tile label: number of scans sent"
+  },
+  "meToCheck": "To check",
+  "@meToCheck": {
+    "description": "Statistic tile label: scans waiting for the person to check"
+  },
+  "meAccepted": "Accepted",
+  "@meAccepted": {
+    "description": "Statistic tile label: scans accepted"
+  },
+  "meBeingProcessed": "Being processed",
+  "@meBeingProcessed": {
+    "description": "Statistic tile label: scans the server is still processing"
+  },
+  "meDeleteData": "Delete my data",
+  "@meDeleteData": {
+    "description": "Row that deletes all of the person's data"
+  },
+  "meHistory": "History",
+  "@meHistory": {
+    "description": "Link to the history of scans"
+  },
+  "meAllowUploads": "Allow photo uploads",
+  "@meAllowUploads": {
+    "description": "Switch title: allow choosing photos from the gallery"
+  },
+  "meAllowUploadsDetail": "Off: only photos taken with the camera can be sent. On: you can also choose photos from your gallery.",
+  "@meAllowUploadsDetail": {
+    "description": "Explanation under the photo uploads switch"
+  },
+  "meAdvanced": "Advanced",
+  "@meAdvanced": {
+    "description": "Heading of the collapsed advanced section"
+  },
+  "meSentCaptures": "Sent captures",
+  "@meSentCaptures": {
+    "description": "Link to and title of the list of captures sent to the server"
+  },
+  "meDetails": "Details",
+  "@meDetails": {
+    "description": "Heading of the collapsed details section"
+  },
+  "meAnonymous": "Anonymous contributor",
+  "@meAnonymous": {
+    "description": "Row title: the person has an anonymous account"
+  },
+  "meNoName": "No name or email is stored.",
+  "@meNoName": {
+    "description": "Row subtitle under \"Anonymous contributor\""
+  },
+  "meSignedUp": "Signed up",
+  "@meSignedUp": {
+    "description": "Row label: date the account began"
+  },
+  "meDifferentProducts": "Different products",
+  "@meDifferentProducts": {
+    "description": "Row label: number of different products scanned"
+  },
+  "meDifferentStores": "Different stores",
+  "@meDifferentStores": {
+    "description": "Row label: number of different stores scanned in"
+  },
+  "meScansPerSession": "Scans per session",
+  "@meScansPerSession": {
+    "description": "Row label: average scans in one store visit"
+  },
+  "meTimeScanning": "Time scanning",
+  "@meTimeScanning": {
+    "description": "Row label: total time spent scanning"
+  },
+  "meWaiting": "Waiting on this phone",
+  "@meWaiting": {
+    "description": "Row label: number of captures not yet uploaded"
+  },
+  "meDeviceId": "Device ID",
+  "@meDeviceId": {
+    "description": "Row title: the anonymous ID of this install"
+  },
+  "sessionTitle": "Scan sessions",
+  "@sessionTitle": {
+    "description": "Title of the scan sessions screen, and the link and row label for it"
+  },
+  "lookTitle": "Appearance",
+  "@lookTitle": {
+    "description": "Title of the appearance screen, and the link to it"
+  },
+  "lookTheme": "Theme",
+  "@lookTheme": {
+    "description": "Heading above the light/dark theme choice"
+  },
+  "lookLight": "Light",
+  "@lookLight": {
+    "description": "Theme choice: light"
+  },
+  "lookDark": "Dark",
+  "@lookDark": {
+    "description": "Theme choice: dark"
+  },
+  "lookPhone": "Phone",
+  "@lookPhone": {
+    "description": "Theme choice: follow the phone setting"
+  },
+  "lookPhoneNote": "\"Phone\" follows the light or dark setting of the phone.",
+  "@lookPhoneNote": {
+    "description": "Explains the \"Phone\" theme choice; use the same word as lookPhone"
+  },
+  "storeSentLater": "The store will be sent with your first price.",
+  "@storeSentLater": {
+    "description": "Snackbar: a new store could not be saved yet"
+  },
+  "storeRequired": "Required",
+  "@storeRequired": {
+    "description": "Form error: field must be filled in"
+  },
+  "storeAddTitle": "Add a store",
+  "@storeAddTitle": {
+    "description": "Title of the add-store screen and button that opens it"
+  },
+  "storeReadingAddress": "Reading the address",
+  "@storeReadingAddress": {
+    "description": "Loading label while the address of the position is looked up"
+  },
+  "storeName": "Store name",
+  "@storeName": {
+    "description": "Field label: name of the store (also used to search stores)"
+  },
+  "storeChain": "Chain (optional)",
+  "@storeChain": {
+    "description": "Field label: retail chain"
+  },
+  "storeCity": "Town or city",
+  "@storeCity": {
+    "description": "Field label: town or city"
+  },
+  "storeState": "State or county (optional)",
+  "@storeState": {
+    "description": "Field label: state or county"
+  },
+  "storeRegion": "Region (optional)",
+  "@storeRegion": {
+    "description": "Field label: region"
+  },
+  "storeCountry": "Country code",
+  "@storeCountry": {
+    "description": "Field label: two-letter country code"
+  },
+  "storeCountryHelp": "Two letters, such as EE or US",
+  "@storeCountryHelp": {
+    "description": "Helper text under the country code field"
+  },
+  "storeCountryError": "Two letters",
+  "@storeCountryError": {
+    "description": "Form error: country code must be two letters"
+  },
+  "storeAddButton": "Add store",
+  "@storeAddButton": {
+    "description": "Button that saves the new store"
+  },
+  "storePositionFailed": "Could not get your position.",
+  "@storePositionFailed": {
+    "description": "Error when the phone position cannot be read"
+  },
+  "storeLoadFailed": "Could not load stores.",
+  "@storeLoadFailed": {
+    "description": "Error when the store list cannot be loaded"
+  },
+  "storeSeenBefore": "{city} · seen here before",
+  "@storeSeenBefore": {
+    "description": "Detail under a remembered store",
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "storeAddedHere": "{city} · added on this phone",
+  "@storeAddedHere": {
+    "description": "Detail under a store added on this phone",
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "storeWithin": "Within",
+  "@storeWithin": {
+    "description": "Label of the search radius dropdown"
+  },
+  "storeOpenSettings": "Open settings",
+  "@storeOpenSettings": {
+    "description": "Button opening the phone settings for location"
+  },
+  "storeFinding": "Finding stores near you",
+  "@storeFinding": {
+    "description": "Loading label of the store picker"
+  },
+  "storeNoNameMatch": "No store with that name within {distance}.",
+  "@storeNoNameMatch": {
+    "description": "Empty state after a name search",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "storeNoneKnown": "No store is known within {distance}.",
+  "@storeNoneKnown": {
+    "description": "Empty state: no stores in the radius",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "storeNoneRemembered": "No store from earlier visits is near here.",
+  "@storeNoneRemembered": {
+    "description": "Empty state when offline and nothing is remembered"
+  },
+  "productReadFailed": "Could not read the products.",
+  "@productReadFailed": {
+    "description": "Error when the product list cannot be read"
+  },
+  "productScan": "Scan a product",
+  "@productScan": {
+    "description": "Button and scanner title: scan a product barcode"
+  },
+  "productUnknown": "No one has recorded this product yet. Scan its price tag on the Scan tab to add the first price.",
+  "@productUnknown": {
+    "description": "Snackbar for a product nobody has recorded; Capture is the name of a tab"
+  },
+  "productLookupFailed": "Could not look the product up. Check your signal.",
+  "@productLookupFailed": {
+    "description": "Snackbar when the lookup fails"
+  },
+  "productLookingUp": "Looking up...",
+  "@productLookingUp": {
+    "description": "Button label while a product is looked up"
+  },
+  "productTitle": "List",
+  "@productTitle": {
+    "description": "First half of the List / Trends switch on the products screen"
+  },
+  "productTrends": "Trends",
+  "@productTrends": {
+    "description": "Second half of the Products / Trends switch"
+  },
+  "productSearch": "Product name or UPC",
+  "@productSearch": {
+    "description": "Label of the product search field"
+  },
+  "productNoneFound": "No products found.",
+  "@productNoneFound": {
+    "description": "Empty state of the product search"
+  },
+  "productLoadMore": "Load more",
+  "@productLoadMore": {
+    "description": "Button that loads the next page of a list"
+  },
+  "productListUpdating": "Updating the product list on this phone...",
+  "@productListUpdating": {
+    "description": "Status while the offline product list updates"
+  },
+  "productListMissing": "The product list is not on this phone yet.",
+  "@productListMissing": {
+    "description": "Status before the first product list download"
+  },
+  "productListProgress": "Updating the product list",
+  "@productListProgress": {
+    "description": "Screen reader label of the update progress bar"
+  },
+  "productListFailed": "Could not update the product list. {error}",
+  "@productListFailed": {
+    "description": "Error after a failed update; error is the reason",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "trendReadPricesFailed": "Could not read the prices.",
+  "@trendReadPricesFailed": {
+    "description": "Error when a product's prices cannot be read"
+  },
+  "trendReadFailed": "Could not read the price trend.",
+  "@trendReadFailed": {
+    "description": "Error when the price trend cannot be read"
+  },
+  "trendTitle": "Prices",
+  "@trendTitle": {
+    "description": "Title of the price screen when the product name is unknown"
+  },
+  "trendNoPrices": "No prices recorded for this product yet. Scan its shelf tag on the Scan tab to add the first one.",
+  "@trendNoPrices": {
+    "description": "Empty state; Capture is the name of a tab"
+  },
+  "trendTypicalPrice": "{country} · typical price",
+  "@trendTypicalPrice": {
+    "description": "Heading of the typical price card; country is a country code",
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "trendPricePerUnit": "{price} {currency} per {unit}",
+  "@trendPricePerUnit": {
+    "description": "A price per unit, e.g. 1.20 EUR per kg",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "trendRange": "Range {low} to {high}",
+  "@trendRange": {
+    "description": "Lowest to highest price",
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "trendBasis": "{count, plural, one{1 price} other{{count} prices}} from {stores, plural, one{1 store} other{{stores} stores}}, latest {date}",
+  "@trendBasis": {
+    "description": "How much data the typical price rests on",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "stores": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "trendFewPrices": "{count, plural, one{Only one price so far, so it may not be typical.} other{Only {count} prices so far, so treat this with care.}}",
+  "@trendFewPrices": {
+    "description": "Warning that there is little data",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trendOldPrices": "{days, plural, one{These prices are 1 day old.} other{These prices are {days} days old.}}",
+  "@trendOldPrices": {
+    "description": "Warning that the prices are old",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "trendPriceCount": "{count, plural, one{1 price} other{{count} prices}}",
+  "@trendPriceCount": {
+    "description": "Number of prices behind a figure",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trendByRegion": "By region, per {unit}",
+  "@trendByRegion": {
+    "description": "Heading of the regional price list",
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "trendWholeCountry": "Whole country",
+  "@trendWholeCountry": {
+    "description": "Row for the whole country in the regional list"
+  },
+  "trendNoPricesHere": "No prices here yet.",
+  "@trendNoPricesHere": {
+    "description": "The chosen area has no price history"
+  },
+  "trendNeedsTwoMonths": "A trend needs prices from two different months. So far there is only {month}.",
+  "@trendNeedsTwoMonths": {
+    "description": "Only one month of data exists",
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "trendChartLabel": "Median price per {unit} by month, from {first} to {last}",
+  "@trendChartLabel": {
+    "description": "Screen reader description of the price chart",
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "trendMonthDetail": "{count, plural, one{1 price} other{{count} prices}} · pack {size} {unit}",
+  "@trendMonthDetail": {
+    "description": "Under a month: number of prices and typical pack size",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "trendPackSmaller": "The pack got smaller.",
+  "@trendPackSmaller": {
+    "description": "Warning about shrinking pack size"
+  },
+  "trendOverTime": "{area} over time, per {unit}",
+  "@trendOverTime": {
+    "description": "Heading of the trend card; area is a country code or region name",
+    "placeholders": {
+      "area": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "trendMineFailed": "Could not read your prices.",
+  "@trendMineFailed": {
+    "description": "Error when the person's own prices cannot be read"
+  },
+  "trendNothingToCompare": "Nothing to compare yet. A product appears here once it has prices in two different months.",
+  "@trendNothingToCompare": {
+    "description": "Empty state of the trends view"
+  },
+  "trendMedianChange": "{count, plural, one{Change in unit price of the 1 product you scanned} other{Middle change in unit price over {count} products you scanned}}",
+  "@trendMedianChange": {
+    "description": "Caption under the median price change",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trendItemPrices": "{first} to {latest} {currency} per {unit}",
+  "@trendItemPrices": {
+    "description": "First and latest unit price of a product",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "trendItemMonths": "{first} to {latest}",
+  "@trendItemMonths": {
+    "description": "First and latest month compared",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionScans": "{count, plural, one{1 scan} other{{count} scans}}",
+  "@sessionScans": {
+    "description": "Number of scans in a store visit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sessionOnPhone": "{count, plural, one{{count} scan(s) still on this phone are not counted yet.} other{{count} scan(s) still on this phone are not counted yet.}}",
+  "@sessionOnPhone": {
+    "description": "Notice about scans not yet uploaded",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sessionNone": "No scan sessions yet.",
+  "@sessionNone": {
+    "description": "Empty state of the sessions screen"
+  },
+  "sessionLoadMore": "Load more",
+  "@sessionLoadMore": {
+    "description": "Button that loads the next page of sessions"
+  },
+  "sentFilterTooltip": "Filter by status",
+  "@sentFilterTooltip": {
+    "description": "Tooltip of the status filter on sent captures"
+  },
+  "sentFilterAll": "All",
+  "@sentFilterAll": {
+    "description": "Status filter choice showing everything"
+  },
+  "sentLegend": "Legend",
+  "@sentLegend": {
+    "description": "Tooltip of the button on sent captures, and title of the dialog, that explains the status icons"
+  },
+  "sentNothing": "Nothing sent yet.",
+  "@sentNothing": {
+    "description": "Empty state of sent captures"
+  },
+  "sentLoadMore": "Load more",
+  "@sentLoadMore": {
+    "description": "Button that loads the next page of sent captures"
+  },
+  "scanTitle": "Scan the barcode",
+  "@scanTitle": {
+    "description": "Default title of the barcode scanner"
+  },
+  "scanBadRead": "That barcode did not read correctly. Keep trying.",
+  "@scanBadRead": {
+    "description": "Scanner message for a misread barcode"
+  },
+  "scanShopCode": "That is a shop's own code, not the product barcode.",
+  "@scanShopCode": {
+    "description": "Scanner message for a store-internal barcode"
+  },
+  "scanHold": "Hold the barcode inside the frame.",
+  "@scanHold": {
+    "description": "Scanner instruction"
+  },
+  "scanSkip": "Skip",
+  "@scanSkip": {
+    "description": "Button leaving the scanner without scanning an optional code"
+  },
+  "scanNoCamera": "The camera is not available. Allow camera access in the app settings.",
+  "@scanNoCamera": {
+    "description": "Scanner error without camera access"
+  },
+  "scanTorch": "Torch",
+  "@scanTorch": {
+    "description": "Tooltip of the flashlight button"
+  },
+  "awardNoLevel": "No level yet",
+  "@awardNoLevel": {
+    "description": "Shown before the first award level is earned"
+  },
+  "awardProgressLabel": "Progress to the next level",
+  "@awardProgressLabel": {
+    "description": "Screen reader label of the level progress bar"
+  },
+  "awardTop": "You have reached the top level.",
+  "@awardTop": {
+    "description": "Shown at the highest award level"
+  },
+  "awardProgress": "{scans} of {target, plural, one{1 scan} other{{target} scans}}. {remaining} to go to {level}.",
+  "@awardProgress": {
+    "description": "Progress to the next level; level is its name",
+    "placeholders": {
+      "scans": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "awardEarned": "Earned",
+  "@awardEarned": {
+    "description": "Screen reader label: level earned"
+  },
+  "awardNotEarned": "Not yet earned",
+  "@awardNotEarned": {
+    "description": "Screen reader label: level not earned"
+  },
+  "awardScans": "{count, plural, one{1 scan} other{{count} scans}}",
+  "@awardScans": {
+    "description": "Scans needed for a level",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "awardWindowShopper": "Window Shopper",
+  "@awardWindowShopper": {
+    "description": "Name of an award level"
+  },
+  "awardBargainHunter": "Bargain Hunter",
+  "@awardBargainHunter": {
+    "description": "Name of an award level"
+  },
+  "awardPriceSleuth": "Price Sleuth",
+  "@awardPriceSleuth": {
+    "description": "Name of an award level"
+  },
+  "awardMarketWatcher": "Market Watcher",
+  "@awardMarketWatcher": {
+    "description": "Name of an award level"
+  },
+  "awardInflationOracle": "Inflation Oracle",
+  "@awardInflationOracle": {
+    "description": "Name of an award level"
+  },
+  "awardStreak": "{count, plural, one{1 week streak} other{{count} week streak}}",
+  "@awardStreak": {
+    "description": "Number of weeks in a row with a scan",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "awardWeekProgressLabel": "Progress to the weekly goal",
+  "@awardWeekProgressLabel": {
+    "description": "Screen reader label of the weekly progress bar"
+  },
+  "awardGoalMet": "{count, plural, one{Weekly goal met: 1 scan.} other{Weekly goal met: {count} scans.}}",
+  "@awardGoalMet": {
+    "description": "The weekly goal has been reached",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "awardWeekProgress": "{done} of {goal, plural, one{1 scan} other{{goal} scans}} this week.",
+  "@awardWeekProgress": {
+    "description": "Progress toward the weekly goal",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "meDebugBuild": "Debug build: {server} server",
+  "@meDebugBuild": {
+    "description": "Debug builds only; server is Local or Production",
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    }
+  },
+  "meServerLocal": "Local",
+  "@meServerLocal": {
+    "description": "Debug server choice: local machine"
+  },
+  "meServerProduction": "Production",
+  "@meServerProduction": {
+    "description": "Debug server choice: the deployed server"
+  },
+  "meServerAddressInvalid": "The server address in this build is not valid.",
+  "@meServerAddressInvalid": {
+    "description": "Error: the app was built with a bad server address"
+  },
+  "meServerAddressInsecure": "This build needs a secure (https) server address.",
+  "@meServerAddressInsecure": {
+    "description": "Error: the app was built with a non-https server address"
+  },
+  "serverPhotoPurged": "The photo was removed before it could be read. Enter the details and send it again.",
+  "@serverPhotoPurged": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverGaveUp": "This price could not be read. Correct it and send it again.",
+  "@serverGaveUp": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverShelfCodeIsAnotherProduct": "The barcode on the tag belongs to a different product.",
+  "@serverShelfCodeIsAnotherProduct": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverShelfCodeLinkedAtChain": "At this chain, the tag’s barcode is already used for a different product.",
+  "@serverShelfCodeLinkedAtChain": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverShelfCodeLinkedAtStore": "At this store, the tag’s barcode is already used for a different product.",
+  "@serverShelfCodeLinkedAtStore": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverNoBarcode": "No barcode was scanned or read from the photo.",
+  "@serverNoBarcode": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverBarcodesDiffer": "The barcode on the tag ({tag}) and on the product ({product}) are different. Which is right?",
+  "@serverBarcodesDiffer": {
+    "description": "Why the server held a price for checking.",
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "serverInvalidProductBarcode": "{code} is not a valid barcode.",
+  "@serverInvalidProductBarcode": {
+    "description": "Why the server held a price for checking.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "serverUnknownShelfCode": "{code} is not a product barcode. Scan the one on the product.",
+  "@serverUnknownShelfCode": {
+    "description": "Why the server held a price for checking.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "serverNoPrice": "No price was entered or read from the label.",
+  "@serverNoPrice": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverPriceNotPositive": "The price must be above 0.",
+  "@serverPriceNotPositive": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverPriceDiffers": "The typed price {typed} differs from the price on the label, {label}.",
+  "@serverPriceDiffers": {
+    "description": "Why the server held a price for checking.",
+    "placeholders": {
+      "typed": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "serverNoCurrency": "No currency was entered or read from the label.",
+  "@serverNoCurrency": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverUnknownCurrency": "{currency} is not a known currency code.",
+  "@serverUnknownCurrency": {
+    "description": "Why the server held a price for checking.",
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "serverForeignCurrency": "The currency is {currency}, but prices in this store are in {local}.",
+  "@serverForeignCurrency": {
+    "description": "Reason: the price's currency is not the store country's.",
+    "placeholders": {
+      "currency": { "type": "String" },
+      "local": { "type": "String" }
+    }
+  },
+  "serverNeedsName": "A new product needs a name.",
+  "@serverNeedsName": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverNeedsSize": "A new product needs a size.",
+  "@serverNeedsSize": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverSizeNotPositive": "The size must be above 0.",
+  "@serverSizeNotPositive": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverNeedsUnit": "A new product needs a unit.",
+  "@serverNeedsUnit": {
+    "description": "Why the server held a price for checking."
+  },
+  "serverFarFromUsual": "This is far from the usual price of about {median} {currency} {unit, select, kilogram{per kilogram} litre{per litre} piece{per piece} other{per unit}}. Check it, and send it again if it is right.",
+  "@serverFarFromUsual": {
+    "description": "Why the server held a price for checking. Keep the select keys (kilogram, litre, piece, other); translate only the words inside.",
+    "placeholders": {
+      "median": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "serverUnitMismatch": "The label's unit price is {basis, select, kilogram{per kilogram} litre{per litre} piece{per piece} other{per unit}}, but the size is measured {unit, select, kilogram{per kilogram} litre{per litre} piece{per piece} other{per unit}}.",
+  "@serverUnitMismatch": {
+    "description": "Why the server held a price for checking. Keep the select keys (kilogram, litre, piece, other); translate only the words inside.",
+    "placeholders": {
+      "basis": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "serverUnitPriceMismatch": "Price divided by size is {actual} {unit, select, kilogram{per kilogram} litre{per litre} piece{per piece} other{per unit}}, but the label says {printed}.",
+  "@serverUnitPriceMismatch": {
+    "description": "Why the server held a price for checking. Keep the select keys (kilogram, litre, piece, other); translate only the words inside.",
+    "placeholders": {
+      "actual": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      },
+      "printed": {
+        "type": "String"
+      }
+    }
+  },
+  "meLanguage": "Language",
+  "@meLanguage": {
+    "description": "Setting on the Me screen that changes the app's language."
+  },
+  "camWhere": "Where are you?",
+  "@camWhere": {
+    "description": "Heading of step 1 on the Add screen."
+  },
+  "camStripStore": "Store",
+  "@camStripStore": {
+    "description": "Step 1 in the three-step strip. One short word."
+  },
+  "camStripPhoto": "Photo",
+  "@camStripPhoto": {
+    "description": "Step 2 in the three-step strip. One short word."
+  },
+  "camStripCheck": "Check",
+  "@camStripCheck": {
+    "description": "Step 3 in the three-step strip. One short word."
+  },
+  "meAutoVerify": "Auto verify",
+  "meAutoVerifyDetail": "Off: you check every price before it is saved. On: prices that were read clearly are saved without asking; anything unclear still waits for you.",
+  "checkSavedCount": "{count, plural, one{{count} price saved} other{{count} prices saved}}",
+  "@checkSavedCount": {
+    "description": "How many prices were saved without asking",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "updateTitle": "Update required",
+  "updateBody": "This version of the app is too old to work with the latest prices. Please update.",
+  "updateButton": "Update",
+  "updateCheckAgain": "Check again",
+  "updateOffer": "A newer version of the app is available.",
+  "updateLater": "Later",
+  "meSimulateOldApp": "Show the update screen",
+  "trendsFailed": "Couldn't load the trends.",
+  "trendsIndexTitle": "How much have prices risen?",
+  "trendsMonthsCompared": "Months compared: {months}",
+  "@trendsMonthsCompared": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "trendsYear": "12 months",
+  "trendsEverything": "All",
+  "trendsAllProducts": "All products",
+  "trendsMonthValue": "{month}: {value}",
+  "@trendsMonthValue": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "trendsIndexHint": "The first month is 100. Touch the line to see a month.",
+  "trendsMoversTitle": "Biggest changes in a year",
+  "trendsRose": "Rising fastest",
+  "trendsFell": "Falling fastest",
+  "trendsNoFallers": "No price has fallen.",
+  "trendsShrinkTitle": "Smaller packs",
+  "trendsShrinkCount": "Products that got smaller this year: {count}",
+  "@trendsShrinkCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trendsShrinkNone": "No smaller packs found.",
+  "trendsShelfPrice": "Shelf price {before} → {after}",
+  "@trendsShelfPrice": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "trendsPerUnit": "{change} per {unit}",
+  "@trendsPerUnit": {
+    "placeholders": {
+      "change": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "trendsStoreCount": "Stores: {count}",
+  "@trendsStoreCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trendsShowAll": "Show all",
+  "trendsChainsTitle": "Which chains cost less?",
+  "trendsChainsHint": "Compared with the typical price of the same products, last 6 months.",
+  "trendsCheaper": "{size} cheaper",
+  "@trendsCheaper": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "trendsDearer": "{size} dearer",
+  "@trendsDearer": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "trendsTypical": "Typical",
+  "trendsSalesTitle": "How often is it on sale?",
+  "trendsNotEnough": "Not enough prices yet for this chart. Add more prices to help.",
+  "trendsMine": "My scans",
+  "trendsBasedOn": "Prices: {prices} · Products: {products} · Stores: {stores}",
+  "@trendsBasedOn": {
+    "placeholders": {
+      "prices": {
+        "type": "int"
+      },
+      "products": {
+        "type": "int"
+      },
+      "stores": {
+        "type": "int"
+      }
+    }
+  },
+  "catDairy": "Dairy",
+  "catBakery": "Bakery",
+  "catMeat": "Meat and fish",
+  "catPantry": "Pantry",
+  "catFrozen": "Frozen",
+  "catDrinks": "Drinks",
+  "catSnacks": "Snacks",
+  "catHousehold": "Household",
+  "catPersonal": "Personal care",
+  "catBaby": "Baby and pet",
+  "catOther": "Other",
+  "meDistanceUnits": "Distance units",
+  "@meDistanceUnits": {
+    "description": "Profile: distance unit setting"
+  },
+  "meKilometres": "Kilometres",
+  "@meKilometres": {
+    "description": "Profile: distance unit setting"
+  },
+  "meMiles": "Miles",
+  "@meMiles": {
+    "description": "Profile: distance unit setting"
+  },
+  "distanceM": "{value} m",
+  "@distanceM": {
+    "description": "A distance with its unit",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceKm": "{value} km",
+  "@distanceKm": {
+    "description": "A distance with its unit",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceMi": "{value} mi",
+  "@distanceMi": {
+    "description": "A distance with its unit",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceFt": "{value} ft",
+  "@distanceFt": {
+    "description": "A distance with its unit",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "checkAllDone": "All done. {saved}.",
+  "checkBackToScan": "Back to Scan",
+  "@checkAllDone": {
+    "description": "Check screen, everything recorded by itself. {saved} is checkSavedCount.",
+    "placeholders": {
+      "saved": {
+        "type": "String"
+      }
+    }
+  },
+  "@checkBackToScan": {
+    "description": "Button under that line."
+  },
+  "goalTitle": "Our goal",
+  "goalOpenHeading": "An open record of what things really cost",
+  "goalOpenBody": "Price Scout exists to build a crowd-sourced record of real shelf prices, collected by people like you, one price tag at a time. It is independent of any government or company.",
+  "goalIndependentBody": "Official inflation figures come from governments and large organisations, and they can be slow, averaged out or hard to check. We think everyone should be able to see what prices are really doing.",
+  "goalHowHeading": "How it works",
+  "goalHowBody": "Every price you scan adds a small piece to a shared picture. Over time those pieces show how the price of the same product changes, store after store and month after month.",
+  "goalAheadHeading": "Where we are heading",
+  "goalAheadWorld": "Collect prices from all around the world.",
+  "goalAheadCompare": "Compare the same company's products across regions and countries.",
+  "goalAheadMonitor": "Monitor inflation and shrinkflation over time, with tools that anyone can use.",
+  "goalClosing": "We want to collect as little data about you as possible. See Privacy for exactly what we keep.",
+  "storeTagBarcode": "Price tags show the product barcode",
+  "@storeTagBarcode": {
+    "description": "Tooltip of the barcode icon on a store in the list"
+  },
+  "detailTitle": "Product details",
+  "@detailTitle": {"description": "Title of the page about one product"},
+  "detailBrand": "Brand",
+  "@detailBrand": {"description": "Label before the brand"},
+  "detailBarcode": "Barcode",
+  "@detailBarcode": {"description": "Label before the product barcode number"},
+  "detailShopCode": "Shop code",
+  "@detailShopCode": {"description": "Label before a shop's own code for the product"},
+  "detailGrade": "Grade",
+  "@detailGrade": {"description": "Label before the grade, such as egg size M"},
+  "detailLowest": "Lowest",
+  "@detailLowest": {"description": "Lowest unit price"},
+  "detailHighest": "Highest",
+  "@detailHighest": {"description": "Highest unit price"},
+  "detailLatest": "Latest price",
+  "@detailLatest": {"description": "When the newest price was seen"},
+  "detailStores": "Stores",
+  "@detailStores": {"description": "How many stores, above a number"},
+  "detailPerPack": "About {price} {currency} for {size}",
+  "@detailPerPack": {"description": "Worked out price of one pack", "placeholders": {"price": {"type": "String"}, "currency": {"type": "String"}, "size": {"type": "String"}}},
+  "detailRegularOnly": "Regular prices from the last 180 days. Sale and card prices are not counted.",
+  "@detailRegularOnly": {"description": "What the figures cover"},
+  "detailSince": "{change} since {month}",
+  "@detailSince": {"description": "Change of price since a month", "placeholders": {"change": {"type": "String"}, "month": {"type": "String"}}},
+  "detailScansNote": "Looked through your last {count} saved prices.",
+  "@detailScansNote": {"description": "How far back your own prices were searched", "placeholders": {"count": {"type": "int"}}},
+  "detailLabelUnitPrice": "Unit price on the label: {price}",
+  "@detailLabelUnitPrice": {"description": "Unit price printed on the shelf label", "placeholders": {"price": {"type": "String"}}},
+  "storeWhichOne": "Which store are you at?",
+  "@storeWhichOne": {
+    "description": "Title of the list of stores offered on opening the app."
+  },
+  "storeNoneOfThese": "None of these",
+  "@storeNoneOfThese": {
+    "description": "Button under that list: the person is in none of them."
+  },
+  "offlineBanner": "Cannot connect. Scans are saved and sent later.",
+  "offlineWaiting": "Waiting to send: {count}",
+  "@offlineBanner": {
+    "description": "Line at the top while the server cannot be reached."
+  },
+  "@offlineWaiting": {
+    "description": "Added to that line when scans are queued.",
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "meDebugging": "Debugging",
+  "@meDebugging": {
+    "description": "Switch on the profile screen that turns on extra tools for looking into problems"
+  },
+  "meDebuggingDetail": "Extra tools for looking into problems with the app.",
+  "@meDebuggingDetail": {
+    "description": "What the Debugging switch does"
+  },
+  "fixSavePhoto": "Save photo to phone",
+  "@fixSavePhoto": {
+    "description": "Tooltip of the button that saves the photo on Verify to the phone; only with Debugging on"
+  },
+  "fixPhotoSaved": "Photo saved to Pictures/Price Scout.",
+  "@fixPhotoSaved": {
+    "description": "The photo was saved; it appears in the gallery under Pictures/Price Scout"
+  },
+  "fixPhotoNotSaved": "The photo could not be saved.",
+  "@fixPhotoNotSaved": {
+    "description": "The photo could not be saved to the phone"
+  },
+  "detailShelfFor": "{price} {currency} for {size}",
+  "@detailShelfFor": {"description": "The price on the shelf for one pack of a size", "placeholders": {"price": {"type": "String"}, "currency": {"type": "String"}, "size": {"type": "String"}}},
+  "messagesTitle": "Messages",
+  "@messagesTitle": {
+    "description": "Title of the screen, and the profile row, where the person writes to the administrator and reads replies."
+  },
+  "messagesIntro": "Write to us about a problem or an idea. Our replies appear here. The app looks for replies when it starts and once an hour while it is open.",
+  "@messagesIntro": {
+    "description": "Explains what the Messages screen is for and when replies are fetched."
+  },
+  "messagesEmpty": "No messages yet.",
+  "@messagesEmpty": {
+    "description": "Shown when the conversation has no messages."
+  },
+  "messagesHint": "Your message",
+  "@messagesHint": {
+    "description": "Hint in the box where the person types a message."
+  },
+  "messagesSend": "Send",
+  "@messagesSend": {
+    "description": "Tooltip of the send button."
+  },
+  "messagesYou": "You",
+  "@messagesYou": {
+    "description": "Label above a message the person wrote."
+  },
+  "messagesNew": "New",
+  "@messagesNew": {
+    "description": "Badge on the profile row when a reply has not been opened."
+  },
+  "messagesLimited": "You have sent many messages today. Please wait for a reply.",
+  "@messagesLimited": {
+    "description": "Shown when the server refuses a message because too many were sent today."
+  },
+  "messagesSendFailed": "The message was not sent. Check your connection and try again.",
+  "@messagesSendFailed": {
+    "description": "Shown when a message could not be sent."
+  },
+  "privacyMessagesHeading": "Messages to us",
+  "@privacyMessagesHeading": {
+    "description": "Heading of the privacy section about messages sent to the administrator"
+  },
+  "privacyMessagesBody": "If you write to us from the Profile screen, we keep your message and our reply together with your random ID, so that we can answer you. Please do not put your name, contact details or anything private in a message. Only we can read them; they are never shown to other people. We keep them until you delete your data.",
+  "@privacyMessagesBody": {
+    "description": "What is kept when the person writes to the administrator from the Messages screen"
+  }
+}

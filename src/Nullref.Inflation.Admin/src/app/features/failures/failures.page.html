@@ -1,0 +1,158 @@
+<h1>Failures</h1>
+<p class="subtitle">
+  Captures that went to review, with the reason the phone shows. The photo is kept on the server for
+  30 days (<code>Capture:FailedPhotoDays</code>) so you can look at it, download it and have it read
+  again, then it is deleted and the reason stays. People are known only by their device id. Times
+  are UTC.
+</p>
+
+@if (list.hasValue()) {
+  <div class="toolbar">
+    <label>
+      <input
+        type="checkbox"
+        [checked]="onlyWithPhoto()"
+        (change)="onlyWithPhoto.set($any($event.target).checked)"
+      />
+      Only those with a photo
+    </label>
+    <button type="button" class="btn" (click)="refresh()">Refresh</button>
+    <span class="count">{{ rows().length }} listed</span>
+  </div>
+
+  @if (rows().length === 0) {
+    <p class="notice" role="status">No failures.</p>
+  } @else {
+    <div class="layout">
+      <section class="card inbox" aria-label="Failures">
+        <ul>
+          @for (f of rows(); track f.captureId) {
+            <li>
+              <button
+                type="button"
+                class="row"
+                [attr.aria-pressed]="selected() === f.captureId"
+                (click)="open(f)"
+              >
+                <span class="who">
+                  {{ shortId(f) }}
+                  <span class="badge">{{ f.status }}</span>
+                  @if (f.hasPhoto) {
+                    <span class="badge">photo</span>
+                  }
+                </span>
+                <span class="when">{{ time(f.receivedAt) }} · {{ f.storeName }}, {{ f.city }}</span>
+                <span class="preview">{{ f.reasons[0] ?? none }}</span>
+              </button>
+            </li>
+          }
+        </ul>
+      </section>
+
+      <section class="card detail" aria-label="Failure">
+        @if (current(); as f) {
+          <h2>{{ f.productName ?? 'Nothing read' }}</h2>
+          <p class="meta">
+            {{ time(f.receivedAt) }} · {{ f.storeName }}, {{ f.city }} {{ f.countryCode }} ·
+            {{ f.uploadMode ?? none }} · {{ f.attempts }} attempts · device
+            {{ f.contributorId.slice(0, 8) }}
+          </p>
+          <h3>Why the phone said</h3>
+          <ul class="reasons">
+            @for (r of f.reasons; track $index) {
+              <li>{{ r }}</li>
+            }
+          </ul>
+          <div class="actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              [disabled]="busy() || !canRetry(f)"
+              (click)="retry(f)"
+            >
+              {{ busy() ? 'Queuing…' : 'Read again' }}
+            </button>
+            @if (photoUrl(); as url) {
+              <a class="btn" [href]="url" [attr.download]="fileName(f)">Download photo</a>
+            }
+            <button type="button" class="btn" (click)="refresh()">Refresh</button>
+          </div>
+          @if (message(); as text) {
+            <p class="notice" role="status">{{ text }}</p>
+          }
+          @if (error(); as text) {
+            <p class="error" role="alert">{{ text }}</p>
+          }
+          @if (!f.hasPhoto) {
+            <p class="empty">The photo is no longer on the server.</p>
+          } @else if (photoUrl(); as url) {
+            <img class="photo" [src]="url" alt="The photo of capture {{ shortId(f) }}" />
+            <p class="meta">{{ bytes(f.photoBytes) }} as stored</p>
+          } @else {
+            <app-load-state [error]="photo.error()" (retry)="photo.reload()" />
+          }
+
+          <h3>What was read</h3>
+          @if (detail.hasValue()) {
+            @let d = detail.value();
+            @if (d.currentReasons.length) {
+              <p class="meta">Still in review for: {{ d.currentReasons.join(' · ') }}</p>
+            } @else if (f.status !== 'NeedsReview') {
+              <p class="meta">No longer in review (status {{ f.status }}).</p>
+            }
+            @if (d.extractionJson) {
+              <pre>{{ d.extractionJson }}</pre>
+            } @else {
+              <p class="empty">The reader returned nothing.</p>
+            }
+            <h3>Barcodes the phone decoded</h3>
+            @if (d.detectedBarcodes.length) {
+              <p>{{ d.detectedBarcodes.join(', ') }}</p>
+            } @else {
+              <p class="empty">None.</p>
+            }
+            <h3>Model calls</h3>
+            @if (d.calls.length) {
+              <table>
+                <thead>
+                  <tr>
+                    <th>Started (UTC)</th>
+                    <th>Model</th>
+                    <th>Result</th>
+                    <th>Detail</th>
+                    <th>Seconds</th>
+                    <th>Image</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (c of d.calls; track $index) {
+                    <tr>
+                      <td>{{ time(c.startedAt) }}</td>
+                      <td>{{ c.model }}</td>
+                      <td>{{ c.outcome }}</td>
+                      <td>{{ c.errorType ?? c.finishReason ?? none }} {{ c.httpStatus ?? '' }}</td>
+                      <td>{{ (c.durationMs / 1000).toFixed(1) }}</td>
+                      <td>
+                        {{
+                          c.imageWidth && c.imageHeight ? c.imageWidth + '×' + c.imageHeight : none
+                        }}
+                      </td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            } @else {
+              <p class="empty">No model call was recorded for it.</p>
+            }
+          } @else {
+            <app-load-state [error]="detail.error()" (retry)="detail.reload()" />
+          }
+        } @else {
+          <p class="empty">Choose a failure.</p>
+        }
+      </section>
+    </div>
+  }
+} @else {
+  <app-load-state [error]="list.error()" (retry)="list.reload()" />
+}

@@ -1,0 +1,25 @@
+<h1>Places and people</h1>
+<p class="subtitle">
+  Price data points observed in the period. Users are shown by an id only: the platform holds no
+  names.
+</p>
+
+@if (breakdown.hasValue()) {
+  <section class="grid grid-halves">
+    <app-data-table heading="By country" [columns]="countryColumns" [rows]="countries()" />
+    <app-data-table heading="By region" [columns]="regionColumns" [rows]="regions()" />
+    <app-data-table heading="By town" [columns]="townColumns" [rows]="towns()" />
+    <app-bar-list heading="By currency" [items]="currencies()" />
+    <app-bar-list heading="By price type" [items]="priceTypes()" />
+  </section>
+  <section class="grid">
+    <app-data-table heading="Top stores" [columns]="storeColumns" [rows]="stores()" />
+    <app-data-table
+      heading="Top users by captures"
+      [columns]="contributorColumns"
+      [rows]="contributors()"
+    />
+  </section>
+} @else {
+  <app-load-state [error]="breakdown.error()" (retry)="breakdown.reload()" />
+}

@@ -1,0 +1,13 @@
+- Price tag: árcímke
+- Shelf code: vonalkód a címkén
+- Product barcode: termékvonalkód (short: termékkód)
+- Check (the prices): ellenőrizni (az árakat)
+- Verify: jóváhagyás
+- Accept all: mind elfogadása
+- Deposit: betétdíj
+- Store: bolt
+- Scan: beolvasás
+- History: előzmények
+- Upload: feltöltés
+- Price: ár
+- Size: kiszerelés

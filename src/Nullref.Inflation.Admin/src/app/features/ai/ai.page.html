@@ -1,0 +1,92 @@
+<h1>AI model costs</h1>
+<p class="subtitle">
+  Every call to a model that reads a photo, from the log the server keeps. Only OpenRouter reports a
+  cost; for the other providers price the token counts. Calls that started in the period are
+  counted.
+</p>
+
+@if (usage.hasValue()) {
+  @let u = usage.value();
+  @if (u.calls === 0) {
+    <p class="notice" role="status">No model calls were logged in this period.</p>
+  }
+  <section class="grid grid-tiles" aria-label="Model call figures">
+    <app-stat-tile
+      label="Reported cost"
+      [value]="usd(u.reportedCostUsd)"
+      [note]="count(u.callsWithCost) + ' of ' + count(u.calls) + ' calls priced'"
+    />
+    <app-stat-tile
+      label="Cost per priced call"
+      [value]="u.callsWithCost ? usd(u.reportedCostUsd / u.callsWithCost) : '—'"
+    />
+    <app-stat-tile
+      label="Cost per photo"
+      [value]="u.photos && u.callsWithCost ? usd(u.reportedCostUsd / u.photos) : '—'"
+      [note]="count(u.photos) + ' photos or shelf requests, priced calls only'"
+    />
+    <app-stat-tile
+      label="Calls"
+      [value]="count(u.calls)"
+      [note]="count(u.unsuccessful) + ' not succeeded (' + share(u.unsuccessful, u.calls) + ')'"
+    />
+    <app-stat-tile
+      label="Input tokens"
+      [value]="compact(u.inputTokens)"
+      [note]="count(u.cacheReadTokens) + ' read from cache'"
+    />
+    <app-stat-tile
+      label="Output tokens"
+      [value]="compact(u.outputTokens)"
+      [note]="count(u.reasoningTokens) + ' reasoning'"
+    />
+    <app-stat-tile label="Average time per call" [value]="seconds(u.averageDurationMs)" />
+    <app-stat-tile
+      label="Images sent"
+      [value]="bytes(u.imageBytes)"
+      [note]="u.calls ? bytes(u.imageBytes / u.calls) + ' per call' : ''"
+    />
+  </section>
+  <section class="grid grid-halves">
+    <app-stack-bar heading="How the calls ended" [parts]="outcomes()" />
+    <app-bar-list
+      heading="Calls by task"
+      [items]="operations()"
+      [showShare]="true"
+      emptyText="No calls."
+    />
+  </section>
+  <section class="grid grid-halves" aria-label="Model calls over time">
+    <app-column-chart
+      heading="Reported cost per day"
+      [series]="costSeries"
+      [rows]="costRows()"
+      [valueFormat]="usd"
+    />
+    <app-column-chart heading="Calls per day" [series]="callSeries" [rows]="callRows()" />
+    <app-column-chart
+      heading="Tokens per day"
+      [series]="tokenSeries"
+      [rows]="tokenRows()"
+      [valueFormat]="compact"
+    />
+  </section>
+  <app-data-table
+    heading="Top 10 users by photo megabytes uploaded"
+    [columns]="uploaderColumns"
+    [rows]="uploaders()"
+    emptyText="No uploads with a reported size in this period."
+  />
+  <p class="subtitle">
+    Bytes are what each phone reported sending, for captures created in the period. Users are shown
+    by the first 8 characters of their id.
+  </p>
+  <app-data-table
+    heading="By model"
+    [columns]="modelColumns"
+    [rows]="models()"
+    emptyText="No calls."
+  />
+} @else {
+  <app-load-state [error]="usage.error()" (retry)="usage.reload()" />
+}

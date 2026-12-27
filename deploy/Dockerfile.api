@@ -1,0 +1,9 @@
+# The API is built on your PC (deploy.ps1) and copied in here, so the image only needs the .NET runtime.
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+COPY . .
+# The photo volume takes its ownership from this directory when it is first created.
+RUN mkdir -p /data/photos && chown $APP_UID /data/photos
+USER $APP_UID
+EXPOSE 8080
+ENTRYPOINT ["dotnet", "Nullref.Inflation.RestApi.dll"]

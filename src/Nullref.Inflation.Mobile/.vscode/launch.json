@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter (USB phone)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "ZY22FNHB6P",
+      "args": [
+        "--dart-define=API_BASE_URL=http://localhost:47318"
+      ]
+    },
+    {
+      "name": "Flutter (default)",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}

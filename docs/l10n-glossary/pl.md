@@ -1,0 +1,14 @@
+- Price tag: cenówka
+- Shelf code: kod z cenówki
+- Product barcode: kod kreskowy produktu (short: kod produktu)
+- Check (the prices): sprawdź (ceny)
+- Verify: zatwierdź
+- Accept all: przyjmij wszystkie
+- Deposit: kaucja
+- Store: sklep
+- Take photo: zrób zdjęcie
+- History: historia
+- History/Sent: wysłane
+- Upload: wyślij
+- Price: cena
+- Size: wielkość

@@ -1,0 +1,39 @@
+<h1>Scan sessions</h1>
+<p class="subtitle">
+  A session is one user scanning at one store. Sessions that began in the period are counted.
+</p>
+
+@if (sessions.hasValue()) {
+  @let s = sessions.value();
+  <section class="grid grid-tiles" aria-label="Session figures">
+    <app-stat-tile
+      label="Sessions"
+      [value]="count(s.total)"
+      [note]="count(s.contributors) + ' users'"
+    />
+    <app-stat-tile label="Scans in sessions" [value]="count(s.scans)" />
+    <app-stat-tile
+      label="Scans per session"
+      [value]="decimal(s.averageScans)"
+      [note]="'Median ' + decimal(s.medianScans)"
+    />
+    <app-stat-tile
+      label="Average time per session"
+      [value]="duration(s.averageDurationSeconds)"
+      [note]="'Median ' + duration(s.medianDurationSeconds) + '. First to last scan.'"
+    />
+    <app-stat-tile
+      label="Single-scan sessions"
+      [value]="share(s.singleScan, s.total)"
+      [note]="count(s.singleScan) + ' sessions, left out of the times'"
+    />
+    <app-stat-tile label="Captures outside a session" [value]="count(s.capturesWithoutSession)" />
+  </section>
+  <section class="grid grid-halves">
+    <app-bar-list heading="Sessions by number of scans" [items]="byScanCount()" />
+    <app-bar-list heading="Sessions by length" [items]="byDuration()" />
+  </section>
+  <app-data-table heading="Stores with most sessions" [columns]="storeColumns" [rows]="stores()" />
+} @else {
+  <app-load-state [error]="sessions.error()" (retry)="sessions.reload()" />
+}

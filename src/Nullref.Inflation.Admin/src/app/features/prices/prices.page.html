@@ -1,0 +1,57 @@
+<h1>Price trends</h1>
+<p class="subtitle">
+  Monthly median unit price of regular prices, using the same rule as the phone app.
+</p>
+
+<div class="layout">
+  <section class="card" aria-label="Products">
+    <label for="search">Find a product by name, brand or barcode</label>
+    <input
+      id="search"
+      class="field"
+      type="search"
+      maxlength="100"
+      [value]="search()"
+      (input)="search.set($any($event.target).value)"
+    />
+    @if (products.hasValue()) {
+      <ul>
+        @for (product of items(); track product.productId) {
+          <li>
+            <button
+              type="button"
+              class="btn product"
+              [attr.aria-pressed]="selected()?.productId === product.productId"
+              (click)="pick(product.productId)"
+            >
+              <span>{{ product.name }}</span>
+              <small>
+                {{ product.brand }} {{ product.gtin }} · {{ count(product.observations) }} data
+                points
+              </small>
+            </button>
+          </li>
+        } @empty {
+          <li class="empty">{{ search() ? 'No product matches.' : 'No products yet.' }}</li>
+        }
+      </ul>
+    } @else {
+      <app-load-state [error]="products.error()" (retry)="products.reload()" />
+    }
+  </section>
+  <section aria-label="Price trend">
+    @if (selected()) {
+      @if (trend.hasValue()) {
+        <div class="grid">
+          @for (group of groups(); track group.heading) {
+            <app-trend-chart [heading]="group.heading" [points]="group.points" />
+          } @empty {
+            <p class="empty">No regular prices with a comparable unit for this product yet.</p>
+          }
+        </div>
+      } @else {
+        <app-load-state [error]="trend.error()" (retry)="trend.reload()" />
+      }
+    }
+  </section>
+</div>

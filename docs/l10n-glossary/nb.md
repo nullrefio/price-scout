@@ -1,0 +1,14 @@
+- Price tag: prislapp
+- Shelf code: hyllekode
+- Product barcode: produktstrekkode
+- Check (the prices): sjekke (sjekk priser)
+- Verify: bekrefte
+- Accept all: Godta alle (accepted: godtatt)
+- Deposit: pant
+- Store: butikk
+- Take photo: Ta bilde
+- History: Historikk
+- History/Sent: Historikk / Sendt (Sent captures: Sendte registreringer)
+- Upload: Last opp (noun: opplasting)
+- Price: Pris
+- Size: Størrelse

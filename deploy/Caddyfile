@@ -1,0 +1,20 @@
+# One site. Caddy gets and renews the HTTPS certificate itself when SITE_ADDRESS is a domain name.
+# With a bare IP address it serves plain HTTP; the phone app needs HTTPS in release builds, so use a domain.
+{$SITE_ADDRESS} {
+	encode gzip
+
+	handle /api/* {
+		request_body {
+			max_size 80MB
+		}
+		reverse_proxy api:8080
+	}
+
+	handle /privacy.html {
+		reverse_proxy api:8080
+	}
+
+	handle {
+		respond "Price Scout server is running." 200
+	}
+}

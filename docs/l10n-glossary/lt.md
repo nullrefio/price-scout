@@ -1,0 +1,14 @@
+- Price tag: kainos etiketė
+- Shelf code: etiketės kodas
+- Product barcode: prekės brūkšninis kodas (short: prekės kodas)
+- Check (the prices): patikrinti (kainas)
+- Verify: patvirtinti
+- Accept all: priimti visas
+- Deposit: užstatas
+- Store: parduotuvė
+- Take photo: fotografuoti
+- History: istorija
+- History/Sent: išsiųsti įrašai
+- Upload: siųsti
+- Price: kaina
+- Size: dydis

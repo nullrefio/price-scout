@@ -1,0 +1,3002 @@
+[
+  {
+    "state": "Alabama",
+    "city": "Huntsville",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 34.7067,
+    "longitude": -86.5908,
+    "source": 2,
+    "sourceId": "node/8713131695"
+  },
+  {
+    "state": "Alabama",
+    "city": "Huntsville",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 34.744,
+    "longitude": -86.6032,
+    "source": 2,
+    "sourceId": "way/59538505"
+  },
+  {
+    "state": "Alabama",
+    "city": "Huntsville",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 34.6566,
+    "longitude": -86.5713,
+    "source": 2,
+    "sourceId": "node/9862744917"
+  },
+  {
+    "state": "Alabama",
+    "city": "Huntsville",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 34.7234,
+    "longitude": -86.5839,
+    "source": 2,
+    "sourceId": "node/10823042890"
+  },
+  {
+    "state": "Alabama",
+    "city": "Huntsville",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 34.7411,
+    "longitude": -86.6821,
+    "source": 2,
+    "sourceId": "node/493609205"
+  },
+  {
+    "state": "Alabama",
+    "city": "Huntsville",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 34.7401,
+    "longitude": -86.6652,
+    "source": 2,
+    "sourceId": "way/1084529192"
+  },
+  {
+    "state": "Alaska",
+    "city": "Anchorage",
+    "name": "Carrs",
+    "chain": "Carrs",
+    "latitude": 61.3249,
+    "longitude": -149.5729,
+    "source": 2,
+    "sourceId": "way/129383931"
+  },
+  {
+    "state": "Alaska",
+    "city": "Anchorage",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 61.143,
+    "longitude": -149.8842,
+    "source": 2,
+    "sourceId": "way/183107551"
+  },
+  {
+    "state": "Alaska",
+    "city": "Anchorage",
+    "name": "Fred Meyer",
+    "chain": "Fred Meyer",
+    "latitude": 61.136,
+    "longitude": -149.9194,
+    "source": 2,
+    "sourceId": "way/131301749"
+  },
+  {
+    "state": "Alaska",
+    "city": "Anchorage",
+    "name": "Safeway Usa",
+    "chain": "Safeway",
+    "latitude": 61.1364,
+    "longitude": -149.9558,
+    "source": 3,
+    "sourceId": "39f40745-62c2-4573-be4a-e04d436740d8"
+  },
+  {
+    "state": "Alaska",
+    "city": "Anchorage",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 61.2264,
+    "longitude": -149.7469,
+    "source": 2,
+    "sourceId": "way/182788279"
+  },
+  {
+    "state": "Alaska",
+    "city": "Anchorage",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 61.1923,
+    "longitude": -149.8796,
+    "source": 2,
+    "sourceId": "way/28615011"
+  },
+  {
+    "state": "Arizona",
+    "city": "Phoenix",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 33.5988,
+    "longitude": -111.9853,
+    "source": 2,
+    "sourceId": "node/11582507293"
+  },
+  {
+    "state": "Arizona",
+    "city": "Phoenix",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 33.7998,
+    "longitude": -112.127,
+    "source": 2,
+    "sourceId": "node/11876198704"
+  },
+  {
+    "state": "Arizona",
+    "city": "Phoenix",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 33.4736,
+    "longitude": -111.9843,
+    "source": 2,
+    "sourceId": "way/137609309"
+  },
+  {
+    "state": "Arizona",
+    "city": "Phoenix",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 33.4354,
+    "longitude": -112.1744,
+    "source": 3,
+    "sourceId": "e788d6f4-0139-4cee-849b-64e47b1a6a51"
+  },
+  {
+    "state": "Arizona",
+    "city": "Phoenix",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 33.6089,
+    "longitude": -112.067,
+    "source": 2,
+    "sourceId": "node/11876198711"
+  },
+  {
+    "state": "Arizona",
+    "city": "Phoenix",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 33.6092,
+    "longitude": -112.1486,
+    "source": 2,
+    "sourceId": "node/11115551991"
+  },
+  {
+    "state": "Arkansas",
+    "city": "Little Rock",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 34.7516,
+    "longitude": -92.4153,
+    "source": 2,
+    "sourceId": "node/3658882264"
+  },
+  {
+    "state": "Arkansas",
+    "city": "Little Rock",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 34.7569,
+    "longitude": -92.4537,
+    "source": 2,
+    "sourceId": "way/1106658201"
+  },
+  {
+    "state": "Arkansas",
+    "city": "Little Rock",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 34.7568,
+    "longitude": -92.3249,
+    "source": 2,
+    "sourceId": "node/6310949066"
+  },
+  {
+    "state": "Arkansas",
+    "city": "Little Rock",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 34.7493,
+    "longitude": -92.3446,
+    "source": 2,
+    "sourceId": "way/403548764"
+  },
+  {
+    "state": "Arkansas",
+    "city": "Little Rock",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 34.7483,
+    "longitude": -92.4016,
+    "source": 2,
+    "sourceId": "way/520629266"
+  },
+  {
+    "state": "Arkansas",
+    "city": "Little Rock",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 34.7484,
+    "longitude": -92.4105,
+    "source": 2,
+    "sourceId": "way/361402080"
+  },
+  {
+    "state": "California",
+    "city": "San Diego",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 32.9061,
+    "longitude": -117.1726,
+    "source": 2,
+    "sourceId": "node/7712188719"
+  },
+  {
+    "state": "California",
+    "city": "San Diego",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 33.0178,
+    "longitude": -117.0615,
+    "source": 2,
+    "sourceId": "node/365319785"
+  },
+  {
+    "state": "California",
+    "city": "San Diego",
+    "name": "Costco Business Center",
+    "chain": "Costco",
+    "latitude": 32.8165,
+    "longitude": -117.1537,
+    "source": 2,
+    "sourceId": "node/596381197"
+  },
+  {
+    "state": "California",
+    "city": "San Diego",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 32.8243,
+    "longitude": -117.1837,
+    "source": 2,
+    "sourceId": "node/274193121"
+  },
+  {
+    "state": "California",
+    "city": "San Diego",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 32.7679,
+    "longitude": -117.1505,
+    "source": 2,
+    "sourceId": "node/371170407"
+  },
+  {
+    "state": "California",
+    "city": "San Diego",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 32.7498,
+    "longitude": -117.154,
+    "source": 2,
+    "sourceId": "node/1974494879"
+  },
+  {
+    "state": "Colorado",
+    "city": "Denver",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 39.7803,
+    "longitude": -104.797,
+    "source": 2,
+    "sourceId": "way/1110407512"
+  },
+  {
+    "state": "Colorado",
+    "city": "Denver",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 39.6664,
+    "longitude": -104.9149,
+    "source": 2,
+    "sourceId": "node/2424916532"
+  },
+  {
+    "state": "Colorado",
+    "city": "Denver",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 39.6904,
+    "longitude": -105.0419,
+    "source": 2,
+    "sourceId": "node/2039308951"
+  },
+  {
+    "state": "Colorado",
+    "city": "Denver",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 39.6642,
+    "longitude": -104.9394,
+    "source": 2,
+    "sourceId": "node/1329248301"
+  },
+  {
+    "state": "Colorado",
+    "city": "Denver",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 39.6549,
+    "longitude": -104.9007,
+    "source": 2,
+    "sourceId": "node/2424886712"
+  },
+  {
+    "state": "Colorado",
+    "city": "Denver",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 39.7269,
+    "longitude": -104.9827,
+    "source": 2,
+    "sourceId": "way/338758942"
+  },
+  {
+    "state": "Connecticut",
+    "city": "Danbury",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 41.4048,
+    "longitude": -73.4192,
+    "source": 2,
+    "sourceId": "node/8805267763"
+  },
+  {
+    "state": "Connecticut",
+    "city": "Danbury",
+    "name": "ShopRite",
+    "chain": "ShopRite",
+    "latitude": 41.4072,
+    "longitude": -73.4186,
+    "source": 3,
+    "sourceId": "8ce8fbfb-c919-4ad5-816a-5d1cec38157a"
+  },
+  {
+    "state": "Connecticut",
+    "city": "Danbury",
+    "name": "Stop \u0026 Shop",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 41.386,
+    "longitude": -73.4879,
+    "source": 2,
+    "sourceId": "node/7940617460"
+  },
+  {
+    "state": "Connecticut",
+    "city": "Danbury",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 41.3791,
+    "longitude": -73.4831,
+    "source": 2,
+    "sourceId": "node/12035679424"
+  },
+  {
+    "state": "Connecticut",
+    "city": "Danbury",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 41.3932,
+    "longitude": -73.5223,
+    "source": 2,
+    "sourceId": "node/8811254087"
+  },
+  {
+    "state": "Connecticut",
+    "city": "Danbury",
+    "name": "Walmart",
+    "chain": "Walmart",
+    "latitude": 41.4079,
+    "longitude": -73.413,
+    "source": 2,
+    "sourceId": "way/630262792"
+  },
+  {
+    "state": "Delaware",
+    "city": "Wilmington",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 39.7278,
+    "longitude": -75.6478,
+    "source": 2,
+    "sourceId": "node/6448748265"
+  },
+  {
+    "state": "Delaware",
+    "city": "Wilmington",
+    "name": "Food Lion",
+    "chain": "Food Lion",
+    "latitude": 39.7535,
+    "longitude": -75.5104,
+    "source": 2,
+    "sourceId": "node/12769135694"
+  },
+  {
+    "state": "Delaware",
+    "city": "Wilmington",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 39.744,
+    "longitude": -75.5687,
+    "source": 2,
+    "sourceId": "node/6366158396"
+  },
+  {
+    "state": "Delaware",
+    "city": "Wilmington",
+    "name": "ShopRite",
+    "chain": "ShopRite",
+    "latitude": 39.7147,
+    "longitude": -75.6279,
+    "source": 2,
+    "sourceId": "node/11663418630"
+  },
+  {
+    "state": "Delaware",
+    "city": "Wilmington",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 39.8257,
+    "longitude": -75.543,
+    "source": 2,
+    "sourceId": "node/6352978420"
+  },
+  {
+    "state": "Delaware",
+    "city": "Wilmington",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 39.8309,
+    "longitude": -75.5403,
+    "source": 2,
+    "sourceId": "node/5272879510"
+  },
+  {
+    "state": "Florida",
+    "city": "Orlando",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 28.5518,
+    "longitude": -81.3409,
+    "source": 2,
+    "sourceId": "node/10702329905"
+  },
+  {
+    "state": "Florida",
+    "city": "Orlando",
+    "name": "Costco Business Center",
+    "chain": "Costco",
+    "latitude": 28.4045,
+    "longitude": -81.4069,
+    "source": 2,
+    "sourceId": "way/313653174"
+  },
+  {
+    "state": "Florida",
+    "city": "Orlando",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 28.4266,
+    "longitude": -81.224,
+    "source": 2,
+    "sourceId": "node/11873838517"
+  },
+  {
+    "state": "Florida",
+    "city": "Orlando",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 28.5172,
+    "longitude": -81.4267,
+    "source": 2,
+    "sourceId": "way/707081099"
+  },
+  {
+    "state": "Florida",
+    "city": "Orlando",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 28.5505,
+    "longitude": -81.3509,
+    "source": 2,
+    "sourceId": "node/11455494562"
+  },
+  {
+    "state": "Florida",
+    "city": "Orlando",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 28.3682,
+    "longitude": -81.303,
+    "source": 2,
+    "sourceId": "node/14084750601"
+  },
+  {
+    "state": "Georgia",
+    "city": "Atlanta",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 33.8411,
+    "longitude": -84.3733,
+    "source": 2,
+    "sourceId": "node/8715823269"
+  },
+  {
+    "state": "Georgia",
+    "city": "Atlanta",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 33.9283,
+    "longitude": -84.355,
+    "source": 2,
+    "sourceId": "way/337411076"
+  },
+  {
+    "state": "Georgia",
+    "city": "Atlanta",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 33.8018,
+    "longitude": -84.4125,
+    "source": 2,
+    "sourceId": "node/1259091114"
+  },
+  {
+    "state": "Georgia",
+    "city": "Atlanta",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 33.8625,
+    "longitude": -84.288,
+    "source": 2,
+    "sourceId": "node/11076852240"
+  },
+  {
+    "state": "Georgia",
+    "city": "Atlanta",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 33.806,
+    "longitude": -84.3666,
+    "source": 2,
+    "sourceId": "node/5351986221"
+  },
+  {
+    "state": "Georgia",
+    "city": "Atlanta",
+    "name": "Stop and Shop Supermarket",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 33.7009,
+    "longitude": -84.4565,
+    "source": 3,
+    "sourceId": "cd8121ee-605f-49b9-a35f-e6a904fb3de1"
+  },
+  {
+    "state": "Hawaii",
+    "city": "Honolulu",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 21.3186,
+    "longitude": -157.8712,
+    "source": 2,
+    "sourceId": "way/113186886"
+  },
+  {
+    "state": "Hawaii",
+    "city": "Honolulu",
+    "name": "Foodland Farms",
+    "chain": "Foodland",
+    "latitude": 21.2922,
+    "longitude": -157.8468,
+    "source": 2,
+    "sourceId": "node/4906969312"
+  },
+  {
+    "state": "Hawaii",
+    "city": "Honolulu",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 21.3017,
+    "longitude": -157.8421,
+    "source": 2,
+    "sourceId": "node/1427599933"
+  },
+  {
+    "state": "Hawaii",
+    "city": "Honolulu",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 21.2925,
+    "longitude": -157.8423,
+    "source": 2,
+    "sourceId": "node/5280696796"
+  },
+  {
+    "state": "Hawaii",
+    "city": "Honolulu",
+    "name": "Walmart",
+    "chain": "Walmart",
+    "latitude": 21.2948,
+    "longitude": -157.8432,
+    "source": 2,
+    "sourceId": "node/1475451307"
+  },
+  {
+    "state": "Hawaii",
+    "city": "Honolulu",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 21.2775,
+    "longitude": -157.7864,
+    "source": 2,
+    "sourceId": "node/1654165524"
+  },
+  {
+    "state": "Idaho",
+    "city": "Boise",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 43.5451,
+    "longitude": -116.3137,
+    "source": 2,
+    "sourceId": "node/2095412614"
+  },
+  {
+    "state": "Idaho",
+    "city": "Boise",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 43.5851,
+    "longitude": -116.2767,
+    "source": 2,
+    "sourceId": "way/664895668"
+  },
+  {
+    "state": "Idaho",
+    "city": "Boise",
+    "name": "Fred Meyer",
+    "chain": "Fred Meyer",
+    "latitude": 43.568,
+    "longitude": -116.1875,
+    "source": 2,
+    "sourceId": "way/234821522"
+  },
+  {
+    "state": "Idaho",
+    "city": "Boise",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 43.6612,
+    "longitude": -116.3517,
+    "source": 2,
+    "sourceId": "way/321577948"
+  },
+  {
+    "state": "Idaho",
+    "city": "Boise",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 43.6131,
+    "longitude": -116.2038,
+    "source": 2,
+    "sourceId": "way/306783526"
+  },
+  {
+    "state": "Idaho",
+    "city": "Boise",
+    "name": "Walmart Neighborhood Market",
+    "chain": "Walmart",
+    "latitude": 43.6344,
+    "longitude": -116.2761,
+    "source": 2,
+    "sourceId": "way/558399690"
+  },
+  {
+    "state": "Illinois",
+    "city": "Chicago",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 41.895,
+    "longitude": -87.6289,
+    "source": 2,
+    "sourceId": "node/14210375681"
+  },
+  {
+    "state": "Illinois",
+    "city": "Chicago",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 41.8621,
+    "longitude": -87.6678,
+    "source": 2,
+    "sourceId": "way/210256168"
+  },
+  {
+    "state": "Illinois",
+    "city": "Chicago",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 41.9538,
+    "longitude": -87.7465,
+    "source": 2,
+    "sourceId": "node/12035679448"
+  },
+  {
+    "state": "Illinois",
+    "city": "Chicago",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 41.9499,
+    "longitude": -87.6751,
+    "source": 2,
+    "sourceId": "node/12229012041"
+  },
+  {
+    "state": "Illinois",
+    "city": "Chicago",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 41.9117,
+    "longitude": -87.7429,
+    "source": 2,
+    "sourceId": "way/162391556"
+  },
+  {
+    "state": "Illinois",
+    "city": "Chicago",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 41.8682,
+    "longitude": -87.6388,
+    "source": 2,
+    "sourceId": "node/1679535999"
+  },
+  {
+    "state": "Indiana",
+    "city": "Indianapolis",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 39.773,
+    "longitude": -85.9908,
+    "source": 2,
+    "sourceId": "node/4995494571"
+  },
+  {
+    "state": "Indiana",
+    "city": "Indianapolis",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 39.9142,
+    "longitude": -86.0616,
+    "source": 2,
+    "sourceId": "way/191192142"
+  },
+  {
+    "state": "Indiana",
+    "city": "Indianapolis",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 39.7995,
+    "longitude": -86.2615,
+    "source": 2,
+    "sourceId": "node/10241355764"
+  },
+  {
+    "state": "Indiana",
+    "city": "Indianapolis",
+    "name": "Meijer",
+    "chain": "Meijer",
+    "latitude": 39.9257,
+    "longitude": -86.0205,
+    "source": 2,
+    "sourceId": "way/180069968"
+  },
+  {
+    "state": "Indiana",
+    "city": "Indianapolis",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 39.7892,
+    "longitude": -86.0838,
+    "source": 2,
+    "sourceId": "way/1033621876"
+  },
+  {
+    "state": "Indiana",
+    "city": "Indianapolis",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 39.8269,
+    "longitude": -86.239,
+    "source": 2,
+    "sourceId": "node/3649699025"
+  },
+  {
+    "state": "Iowa",
+    "city": "West Des Moines",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 41.5583,
+    "longitude": -93.7925,
+    "source": 2,
+    "sourceId": "way/251868557"
+  },
+  {
+    "state": "Iowa",
+    "city": "West Des Moines",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 41.5624,
+    "longitude": -93.8058,
+    "source": 2,
+    "sourceId": "way/88616520"
+  },
+  {
+    "state": "Iowa",
+    "city": "West Des Moines",
+    "name": "Hy-Vee",
+    "chain": "Hy-Vee",
+    "latitude": 41.571,
+    "longitude": -93.7296,
+    "source": 2,
+    "sourceId": "way/321566788"
+  },
+  {
+    "state": "Iowa",
+    "city": "West Des Moines",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 41.5997,
+    "longitude": -93.7533,
+    "source": 2,
+    "sourceId": "way/38460533"
+  },
+  {
+    "state": "Iowa",
+    "city": "West Des Moines",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 41.5621,
+    "longitude": -93.7939,
+    "source": 2,
+    "sourceId": "node/3036238699"
+  },
+  {
+    "state": "Iowa",
+    "city": "West Des Moines",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 41.5584,
+    "longitude": -93.7976,
+    "source": 2,
+    "sourceId": "way/88704525"
+  },
+  {
+    "state": "Kansas",
+    "city": "Overland Park",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 38.9114,
+    "longitude": -94.6656,
+    "source": 2,
+    "sourceId": "node/14345569601"
+  },
+  {
+    "state": "Kansas",
+    "city": "Overland Park",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 38.9064,
+    "longitude": -94.6705,
+    "source": 2,
+    "sourceId": "way/123959779"
+  },
+  {
+    "state": "Kansas",
+    "city": "Overland Park",
+    "name": "Hy-Vee",
+    "chain": "Hy-Vee",
+    "latitude": 38.8853,
+    "longitude": -94.6886,
+    "source": 2,
+    "sourceId": "way/196251401"
+  },
+  {
+    "state": "Kansas",
+    "city": "Overland Park",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 38.8822,
+    "longitude": -94.6655,
+    "source": 2,
+    "sourceId": "node/2786419071"
+  },
+  {
+    "state": "Kansas",
+    "city": "Overland Park",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 38.9076,
+    "longitude": -94.675,
+    "source": 2,
+    "sourceId": "way/195233536"
+  },
+  {
+    "state": "Kansas",
+    "city": "Overland Park",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 38.9147,
+    "longitude": -94.6639,
+    "source": 2,
+    "sourceId": "way/318992068"
+  },
+  {
+    "state": "Kentucky",
+    "city": "Lexington",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 37.9851,
+    "longitude": -84.5285,
+    "source": 2,
+    "sourceId": "way/306939015"
+  },
+  {
+    "state": "Kentucky",
+    "city": "Lexington",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 38.0241,
+    "longitude": -84.4102,
+    "source": 2,
+    "sourceId": "way/242726649"
+  },
+  {
+    "state": "Kentucky",
+    "city": "Lexington",
+    "name": "FoodLand",
+    "chain": "Foodland",
+    "latitude": 38.0491,
+    "longitude": -84.5279,
+    "source": 2,
+    "sourceId": "node/3788014349"
+  },
+  {
+    "state": "Kentucky",
+    "city": "Lexington",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 37.9791,
+    "longitude": -84.55,
+    "source": 2,
+    "sourceId": "node/2496135615"
+  },
+  {
+    "state": "Kentucky",
+    "city": "Lexington",
+    "name": "Meijer",
+    "chain": "Meijer",
+    "latitude": 37.9963,
+    "longitude": -84.5312,
+    "source": 2,
+    "sourceId": "way/161003180"
+  },
+  {
+    "state": "Kentucky",
+    "city": "Lexington",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 38.094,
+    "longitude": -84.5107,
+    "source": 2,
+    "sourceId": "way/1370996457"
+  },
+  {
+    "state": "Louisiana",
+    "city": "Baton Rouge",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 30.4344,
+    "longitude": -91.0064,
+    "source": 2,
+    "sourceId": "way/1223119716"
+  },
+  {
+    "state": "Louisiana",
+    "city": "Baton Rouge",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 30.3556,
+    "longitude": -91.1113,
+    "source": 2,
+    "sourceId": "node/11073516255"
+  },
+  {
+    "state": "Louisiana",
+    "city": "Baton Rouge",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 30.4196,
+    "longitude": -91.0751,
+    "source": 2,
+    "sourceId": "way/545729001"
+  },
+  {
+    "state": "Louisiana",
+    "city": "Baton Rouge",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 30.4141,
+    "longitude": -91.1387,
+    "source": 2,
+    "sourceId": "node/11300150447"
+  },
+  {
+    "state": "Louisiana",
+    "city": "Baton Rouge",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 30.4409,
+    "longitude": -91.0218,
+    "source": 2,
+    "sourceId": "node/7810746236"
+  },
+  {
+    "state": "Louisiana",
+    "city": "Baton Rouge",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 30.4227,
+    "longitude": -91.1535,
+    "source": 2,
+    "sourceId": "node/5922272299"
+  },
+  {
+    "state": "Maine",
+    "city": "Portland",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 43.6523,
+    "longitude": -70.2803,
+    "source": 2,
+    "sourceId": "node/3788439192"
+  },
+  {
+    "state": "Maine",
+    "city": "Portland",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 43.6618,
+    "longitude": -70.2645,
+    "source": 2,
+    "sourceId": "way/310602067"
+  },
+  {
+    "state": "Maine",
+    "city": "Portland",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 43.6635,
+    "longitude": -70.2585,
+    "source": 2,
+    "sourceId": "way/221648827"
+  },
+  {
+    "state": "Maine",
+    "city": "Auburn",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 44.1241,
+    "longitude": -70.223,
+    "source": 2,
+    "sourceId": "node/12035679421"
+  },
+  {
+    "state": "Maine",
+    "city": "Auburn",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 44.1178,
+    "longitude": -70.2383,
+    "source": 2,
+    "sourceId": "way/360417755"
+  },
+  {
+    "state": "Maine",
+    "city": "Augusta",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 44.3121,
+    "longitude": -69.8056,
+    "source": 2,
+    "sourceId": "way/220187203"
+  },
+  {
+    "state": "Maryland",
+    "city": "Baltimore",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 39.3377,
+    "longitude": -76.5507,
+    "source": 2,
+    "sourceId": "node/7277192622"
+  },
+  {
+    "state": "Maryland",
+    "city": "Baltimore",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 39.2807,
+    "longitude": -76.5792,
+    "source": 2,
+    "sourceId": "node/13042419764"
+  },
+  {
+    "state": "Maryland",
+    "city": "Baltimore",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 39.3073,
+    "longitude": -76.6285,
+    "source": 2,
+    "sourceId": "node/2493965971"
+  },
+  {
+    "state": "Maryland",
+    "city": "Baltimore",
+    "name": "ShopRite",
+    "chain": "ShopRite",
+    "latitude": 39.3301,
+    "longitude": -76.6957,
+    "source": 2,
+    "sourceId": "way/358572569"
+  },
+  {
+    "state": "Maryland",
+    "city": "Baltimore",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 39.2782,
+    "longitude": -76.5638,
+    "source": 2,
+    "sourceId": "way/948344223"
+  },
+  {
+    "state": "Maryland",
+    "city": "Baltimore",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 39.2748,
+    "longitude": -76.5665,
+    "source": 2,
+    "sourceId": "way/230982022"
+  },
+  {
+    "state": "Massachusetts",
+    "city": "Hadley",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 42.3597,
+    "longitude": -72.5536,
+    "source": 2,
+    "sourceId": "way/213385036"
+  },
+  {
+    "state": "Massachusetts",
+    "city": "Hadley",
+    "name": "Stop \u0026 Shop",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 42.3661,
+    "longitude": -72.5383,
+    "source": 2,
+    "sourceId": "way/233947654"
+  },
+  {
+    "state": "Massachusetts",
+    "city": "Hadley",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 42.3573,
+    "longitude": -72.5463,
+    "source": 2,
+    "sourceId": "node/3325845063"
+  },
+  {
+    "state": "Massachusetts",
+    "city": "Hadley",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 42.3578,
+    "longitude": -72.5493,
+    "source": 2,
+    "sourceId": "way/213384670"
+  },
+  {
+    "state": "Massachusetts",
+    "city": "Hadley",
+    "name": "Walmart",
+    "chain": "Walmart",
+    "latitude": 42.3546,
+    "longitude": -72.5523,
+    "source": 2,
+    "sourceId": "way/633665055"
+  },
+  {
+    "state": "Massachusetts",
+    "city": "Hadley",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 42.3531,
+    "longitude": -72.5555,
+    "source": 2,
+    "sourceId": "node/599362166"
+  },
+  {
+    "state": "Michigan",
+    "city": "Ann Arbor",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 42.2854,
+    "longitude": -83.7788,
+    "source": 2,
+    "sourceId": "way/404248478"
+  },
+  {
+    "state": "Michigan",
+    "city": "Ann Arbor",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 42.2301,
+    "longitude": -83.7437,
+    "source": 2,
+    "sourceId": "way/225950129"
+  },
+  {
+    "state": "Michigan",
+    "city": "Ann Arbor",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 42.3045,
+    "longitude": -83.7089,
+    "source": 2,
+    "sourceId": "node/2352859060"
+  },
+  {
+    "state": "Michigan",
+    "city": "Ann Arbor",
+    "name": "Meijer",
+    "chain": "Meijer",
+    "latitude": 42.2879,
+    "longitude": -83.8423,
+    "source": 2,
+    "sourceId": "node/8441897416"
+  },
+  {
+    "state": "Michigan",
+    "city": "Ann Arbor",
+    "name": "Target Grocery",
+    "chain": "Target",
+    "latitude": 42.2795,
+    "longitude": -83.7405,
+    "source": 2,
+    "sourceId": "node/13298659861"
+  },
+  {
+    "state": "Michigan",
+    "city": "Ann Arbor",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 42.2584,
+    "longitude": -83.7129,
+    "source": 2,
+    "sourceId": "node/2040508139"
+  },
+  {
+    "state": "Minnesota",
+    "city": "Maple Grove",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 45.1298,
+    "longitude": -93.482,
+    "source": 2,
+    "sourceId": "way/759882783"
+  },
+  {
+    "state": "Minnesota",
+    "city": "Maple Grove",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 45.0933,
+    "longitude": -93.4239,
+    "source": 2,
+    "sourceId": "way/52054334"
+  },
+  {
+    "state": "Minnesota",
+    "city": "Maple Grove",
+    "name": "Hy-Vee",
+    "chain": "Hy-Vee",
+    "latitude": 45.0825,
+    "longitude": -93.518,
+    "source": 2,
+    "sourceId": "way/733946349"
+  },
+  {
+    "state": "Minnesota",
+    "city": "Maple Grove",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 45.1366,
+    "longitude": -93.4749,
+    "source": 2,
+    "sourceId": "way/268531223"
+  },
+  {
+    "state": "Minnesota",
+    "city": "Maple Grove",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 45.0921,
+    "longitude": -93.4341,
+    "source": 2,
+    "sourceId": "node/790706885"
+  },
+  {
+    "state": "Minnesota",
+    "city": "Maple Grove",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 45.1261,
+    "longitude": -93.4943,
+    "source": 2,
+    "sourceId": "way/312981996"
+  },
+  {
+    "state": "Mississippi",
+    "city": "Jackson",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 32.3638,
+    "longitude": -90.1478,
+    "source": 2,
+    "sourceId": "way/1235470225"
+  },
+  {
+    "state": "Mississippi",
+    "city": "Jackson",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 32.328,
+    "longitude": -90.1934,
+    "source": 2,
+    "sourceId": "way/785927928"
+  },
+  {
+    "state": "Mississippi",
+    "city": "Jackson",
+    "name": "Stop \u0026 Shop",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 32.3856,
+    "longitude": -90.1709,
+    "source": 3,
+    "sourceId": "99832717-229d-446a-8b82-ab7561300af0"
+  },
+  {
+    "state": "Mississippi",
+    "city": "Jackson",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 32.3988,
+    "longitude": -90.1481,
+    "source": 2,
+    "sourceId": "node/12035679401"
+  },
+  {
+    "state": "Mississippi",
+    "city": "Jackson",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 32.288,
+    "longitude": -90.2685,
+    "source": 2,
+    "sourceId": "way/832261421"
+  },
+  {
+    "state": "Mississippi",
+    "city": "Jackson",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 32.3546,
+    "longitude": -90.1496,
+    "source": 2,
+    "sourceId": "way/368111643"
+  },
+  {
+    "state": "Missouri",
+    "city": "Kansas City",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 39.1842,
+    "longitude": -94.5743,
+    "source": 2,
+    "sourceId": "node/12312502296"
+  },
+  {
+    "state": "Missouri",
+    "city": "Kansas City",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 39.255,
+    "longitude": -94.5985,
+    "source": 2,
+    "sourceId": "way/503913860"
+  },
+  {
+    "state": "Missouri",
+    "city": "Kansas City",
+    "name": "Hy-Vee",
+    "chain": "Hy-Vee",
+    "latitude": 39.2451,
+    "longitude": -94.6457,
+    "source": 2,
+    "sourceId": "way/195135012"
+  },
+  {
+    "state": "Missouri",
+    "city": "Kansas City",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 38.9644,
+    "longitude": -94.5003,
+    "source": 2,
+    "sourceId": "node/1809248634"
+  },
+  {
+    "state": "Missouri",
+    "city": "Kansas City",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 39.2099,
+    "longitude": -94.6503,
+    "source": 2,
+    "sourceId": "way/361355818"
+  },
+  {
+    "state": "Missouri",
+    "city": "Kansas City",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 38.8795,
+    "longitude": -94.607,
+    "source": 2,
+    "sourceId": "node/2554872577"
+  },
+  {
+    "state": "Montana",
+    "city": "Bozeman",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 45.6769,
+    "longitude": -111.0652,
+    "source": 2,
+    "sourceId": "node/317650617"
+  },
+  {
+    "state": "Montana",
+    "city": "Bozeman",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 45.7135,
+    "longitude": -111.0708,
+    "source": 2,
+    "sourceId": "way/238143104"
+  },
+  {
+    "state": "Montana",
+    "city": "Bozeman",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 45.6802,
+    "longitude": -111.0604,
+    "source": 2,
+    "sourceId": "way/308819850"
+  },
+  {
+    "state": "Montana",
+    "city": "Bozeman",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 45.7111,
+    "longitude": -111.0713,
+    "source": 2,
+    "sourceId": "way/306069803"
+  },
+  {
+    "state": "Montana",
+    "city": "Bozeman",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 45.6945,
+    "longitude": -111.0421,
+    "source": 2,
+    "sourceId": "way/305439929"
+  },
+  {
+    "state": "Montana",
+    "city": "Bozeman",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 45.6718,
+    "longitude": -111.0786,
+    "source": 2,
+    "sourceId": "node/10211316200"
+  },
+  {
+    "state": "Nebraska",
+    "city": "Lincoln",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 40.8142,
+    "longitude": -96.6065,
+    "source": 2,
+    "sourceId": "way/422899206"
+  },
+  {
+    "state": "Nebraska",
+    "city": "Lincoln",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 40.7397,
+    "longitude": -96.6976,
+    "source": 2,
+    "sourceId": "way/1013986969"
+  },
+  {
+    "state": "Nebraska",
+    "city": "Lincoln",
+    "name": "Hy-Vee",
+    "chain": "Hy-Vee",
+    "latitude": 40.7676,
+    "longitude": -96.6225,
+    "source": 2,
+    "sourceId": "way/1024367865"
+  },
+  {
+    "state": "Nebraska",
+    "city": "Lincoln",
+    "name": "Stop \u0027N Shop",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 40.7561,
+    "longitude": -96.6987,
+    "source": 2,
+    "sourceId": "way/209110597"
+  },
+  {
+    "state": "Nebraska",
+    "city": "Lincoln",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 40.7281,
+    "longitude": -96.666,
+    "source": 2,
+    "sourceId": "way/197341437"
+  },
+  {
+    "state": "Nebraska",
+    "city": "Lincoln",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 40.7424,
+    "longitude": -96.6748,
+    "source": 2,
+    "sourceId": "node/2643086367"
+  },
+  {
+    "state": "Nevada",
+    "city": "Henderson",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 36.0016,
+    "longitude": -115.1043,
+    "source": 2,
+    "sourceId": "node/14485738001"
+  },
+  {
+    "state": "Nevada",
+    "city": "Henderson",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 36.0417,
+    "longitude": -114.9812,
+    "source": 2,
+    "sourceId": "way/1060155727"
+  },
+  {
+    "state": "Nevada",
+    "city": "Henderson",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 36.0698,
+    "longitude": -115.038,
+    "source": 2,
+    "sourceId": "way/548911968"
+  },
+  {
+    "state": "Nevada",
+    "city": "Henderson",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 36.0611,
+    "longitude": -115.0439,
+    "source": 2,
+    "sourceId": "way/575783618"
+  },
+  {
+    "state": "Nevada",
+    "city": "Henderson",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 36.0043,
+    "longitude": -115.0849,
+    "source": 2,
+    "sourceId": "way/550927909"
+  },
+  {
+    "state": "Nevada",
+    "city": "Henderson",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 36.0028,
+    "longitude": -115.0858,
+    "source": 2,
+    "sourceId": "way/162932218"
+  },
+  {
+    "state": "New Hampshire",
+    "city": "Nashua",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 42.7772,
+    "longitude": -71.4982,
+    "source": 2,
+    "sourceId": "way/573784846"
+  },
+  {
+    "state": "New Hampshire",
+    "city": "Nashua",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 42.7028,
+    "longitude": -71.4425,
+    "source": 2,
+    "sourceId": "way/42692832"
+  },
+  {
+    "state": "New Hampshire",
+    "city": "Nashua",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 42.7029,
+    "longitude": -71.4372,
+    "source": 2,
+    "sourceId": "way/148445710"
+  },
+  {
+    "state": "New Hampshire",
+    "city": "Nashua",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 42.7081,
+    "longitude": -71.4384,
+    "source": 2,
+    "sourceId": "way/159265407"
+  },
+  {
+    "state": "New Hampshire",
+    "city": "Nashua",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 42.7065,
+    "longitude": -71.44,
+    "source": 2,
+    "sourceId": "way/127887216"
+  },
+  {
+    "state": "New Hampshire",
+    "city": "Salem",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 42.7418,
+    "longitude": -71.1971,
+    "source": 2,
+    "sourceId": "way/162321499"
+  },
+  {
+    "state": "New Jersey",
+    "city": "Cherry Hill",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 39.9404,
+    "longitude": -75.0185,
+    "source": 2,
+    "sourceId": "node/8888890236"
+  },
+  {
+    "state": "New Jersey",
+    "city": "Cherry Hill",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 39.9278,
+    "longitude": -75.0401,
+    "source": 2,
+    "sourceId": "node/8057570368"
+  },
+  {
+    "state": "New Jersey",
+    "city": "Cherry Hill",
+    "name": "ShopRite",
+    "chain": "ShopRite",
+    "latitude": 39.9292,
+    "longitude": -75.0427,
+    "source": 2,
+    "sourceId": "node/4424370489"
+  },
+  {
+    "state": "New Jersey",
+    "city": "Cherry Hill",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 39.9344,
+    "longitude": -75.0253,
+    "source": 2,
+    "sourceId": "node/658928791"
+  },
+  {
+    "state": "New Jersey",
+    "city": "Cherry Hill",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 39.9291,
+    "longitude": -75.0331,
+    "source": 2,
+    "sourceId": "way/845140245"
+  },
+  {
+    "state": "New Jersey",
+    "city": "Cherry Hill",
+    "name": "Walmart",
+    "chain": "Walmart",
+    "latitude": 39.9386,
+    "longitude": -75.0447,
+    "source": 2,
+    "sourceId": "way/51531441"
+  },
+  {
+    "state": "New Mexico",
+    "city": "Albuquerque",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 35.2006,
+    "longitude": -106.6505,
+    "source": 2,
+    "sourceId": "node/10270744853"
+  },
+  {
+    "state": "New Mexico",
+    "city": "Albuquerque",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 35.1363,
+    "longitude": -106.6136,
+    "source": 2,
+    "sourceId": "way/133104769"
+  },
+  {
+    "state": "New Mexico",
+    "city": "Albuquerque",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 35.0868,
+    "longitude": -106.5878,
+    "source": 2,
+    "sourceId": "node/1825907840"
+  },
+  {
+    "state": "New Mexico",
+    "city": "Albuquerque",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 35.1862,
+    "longitude": -106.6644,
+    "source": 2,
+    "sourceId": "node/10277071211"
+  },
+  {
+    "state": "New Mexico",
+    "city": "Albuquerque",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 35.1752,
+    "longitude": -106.5428,
+    "source": 2,
+    "sourceId": "node/2926450069"
+  },
+  {
+    "state": "New Mexico",
+    "city": "Albuquerque",
+    "name": "Walmart Neighborhood Market",
+    "chain": "Walmart",
+    "latitude": 35.1805,
+    "longitude": -106.6898,
+    "source": 2,
+    "sourceId": "node/3999888898"
+  },
+  {
+    "state": "New York",
+    "city": "Brooklyn",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 40.6307,
+    "longitude": -73.9458,
+    "source": 2,
+    "sourceId": "node/2565225767"
+  },
+  {
+    "state": "New York",
+    "city": "Brooklyn",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 40.6557,
+    "longitude": -74.0092,
+    "source": 2,
+    "sourceId": "way/682001529"
+  },
+  {
+    "state": "New York",
+    "city": "Brooklyn",
+    "name": "ShopRite",
+    "chain": "ShopRite",
+    "latitude": 40.6549,
+    "longitude": -73.8688,
+    "source": 2,
+    "sourceId": "node/4136515327"
+  },
+  {
+    "state": "New York",
+    "city": "Brooklyn",
+    "name": "Stop \u0026 Shop",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 40.684,
+    "longitude": -73.9757,
+    "source": 2,
+    "sourceId": "node/6021696473"
+  },
+  {
+    "state": "New York",
+    "city": "Brooklyn",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 40.6504,
+    "longitude": -73.9598,
+    "source": 2,
+    "sourceId": "node/10934810708"
+  },
+  {
+    "state": "New York",
+    "city": "Brooklyn",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 40.7181,
+    "longitude": -73.9644,
+    "source": 2,
+    "sourceId": "node/10277279088"
+  },
+  {
+    "state": "North Carolina",
+    "city": "Charlotte",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 35.3173,
+    "longitude": -80.7392,
+    "source": 2,
+    "sourceId": "node/13025457455"
+  },
+  {
+    "state": "North Carolina",
+    "city": "Charlotte",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 35.1611,
+    "longitude": -80.8849,
+    "source": 2,
+    "sourceId": "way/432919247"
+  },
+  {
+    "state": "North Carolina",
+    "city": "Charlotte",
+    "name": "Food Lion",
+    "chain": "Food Lion",
+    "latitude": 35.1922,
+    "longitude": -80.797,
+    "source": 2,
+    "sourceId": "node/3302698302"
+  },
+  {
+    "state": "North Carolina",
+    "city": "Charlotte",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 35.2066,
+    "longitude": -80.8623,
+    "source": 2,
+    "sourceId": "node/7813652128"
+  },
+  {
+    "state": "North Carolina",
+    "city": "Charlotte",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 35.3017,
+    "longitude": -80.8009,
+    "source": 2,
+    "sourceId": "node/6530620102"
+  },
+  {
+    "state": "North Carolina",
+    "city": "Charlotte",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 35.252,
+    "longitude": -80.8083,
+    "source": 2,
+    "sourceId": "node/13002602458"
+  },
+  {
+    "state": "North Dakota",
+    "city": "Fargo",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 46.8055,
+    "longitude": -96.8439,
+    "source": 2,
+    "sourceId": "way/1192172056"
+  },
+  {
+    "state": "North Dakota",
+    "city": "Fargo",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 46.8601,
+    "longitude": -96.8524,
+    "source": 2,
+    "sourceId": "way/244156995"
+  },
+  {
+    "state": "North Dakota",
+    "city": "Fargo",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 46.8015,
+    "longitude": -96.8421,
+    "source": 2,
+    "sourceId": "way/185152618"
+  },
+  {
+    "state": "North Dakota",
+    "city": "Bismarck",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 46.865,
+    "longitude": -100.7695,
+    "source": 2,
+    "sourceId": "way/1053367671"
+  },
+  {
+    "state": "North Dakota",
+    "city": "Bismarck",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 46.7998,
+    "longitude": -100.7834,
+    "source": 2,
+    "sourceId": "node/4676510417"
+  },
+  {
+    "state": "North Dakota",
+    "city": "Bismarck",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 46.7916,
+    "longitude": -100.7501,
+    "source": 2,
+    "sourceId": "way/368645441"
+  },
+  {
+    "state": "Ohio",
+    "city": "Columbus",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 40.0742,
+    "longitude": -83.0197,
+    "source": 2,
+    "sourceId": "node/11655003767"
+  },
+  {
+    "state": "Ohio",
+    "city": "Columbus",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 40.1509,
+    "longitude": -82.9775,
+    "source": 2,
+    "sourceId": "way/334110000"
+  },
+  {
+    "state": "Ohio",
+    "city": "Columbus",
+    "name": "Giant Eagle",
+    "chain": "Giant Eagle",
+    "latitude": 40.064,
+    "longitude": -83.0959,
+    "source": 2,
+    "sourceId": "way/370809278"
+  },
+  {
+    "state": "Ohio",
+    "city": "Columbus",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 39.9845,
+    "longitude": -82.8162,
+    "source": 2,
+    "sourceId": "node/1278852075"
+  },
+  {
+    "state": "Ohio",
+    "city": "Columbus",
+    "name": "Meijer",
+    "chain": "Meijer",
+    "latitude": 40.0926,
+    "longitude": -83.0942,
+    "source": 2,
+    "sourceId": "way/426920069"
+  },
+  {
+    "state": "Ohio",
+    "city": "Columbus",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 40.062,
+    "longitude": -82.9857,
+    "source": 2,
+    "sourceId": "node/6910214399"
+  },
+  {
+    "state": "Oklahoma",
+    "city": "Tulsa",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 36.0763,
+    "longitude": -95.8851,
+    "source": 2,
+    "sourceId": "node/4784578383"
+  },
+  {
+    "state": "Oklahoma",
+    "city": "Tulsa",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 36.0149,
+    "longitude": -95.8895,
+    "source": 2,
+    "sourceId": "relation/19658173"
+  },
+  {
+    "state": "Oklahoma",
+    "city": "Tulsa",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 36.1778,
+    "longitude": -95.9589,
+    "source": 2,
+    "sourceId": "node/11765319205"
+  },
+  {
+    "state": "Oklahoma",
+    "city": "Tulsa",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 36.103,
+    "longitude": -95.9388,
+    "source": 2,
+    "sourceId": "way/537840504"
+  },
+  {
+    "state": "Oklahoma",
+    "city": "Tulsa",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 36.1376,
+    "longitude": -95.92,
+    "source": 2,
+    "sourceId": "way/427021043"
+  },
+  {
+    "state": "Oklahoma",
+    "city": "Tulsa",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 36.1095,
+    "longitude": -95.976,
+    "source": 2,
+    "sourceId": "way/683462323"
+  },
+  {
+    "state": "Oregon",
+    "city": "Eugene",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 44.1005,
+    "longitude": -123.1284,
+    "source": 2,
+    "sourceId": "node/3165728720"
+  },
+  {
+    "state": "Oregon",
+    "city": "Eugene",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 44.0887,
+    "longitude": -123.0658,
+    "source": 2,
+    "sourceId": "way/655161413"
+  },
+  {
+    "state": "Oregon",
+    "city": "Eugene",
+    "name": "Fred Meyer",
+    "chain": "Fred Meyer",
+    "latitude": 44.0495,
+    "longitude": -123.143,
+    "source": 2,
+    "sourceId": "way/216879483"
+  },
+  {
+    "state": "Oregon",
+    "city": "Eugene",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 44.0779,
+    "longitude": -123.0704,
+    "source": 2,
+    "sourceId": "node/2262313564"
+  },
+  {
+    "state": "Oregon",
+    "city": "Eugene",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 44.049,
+    "longitude": -123.1715,
+    "source": 2,
+    "sourceId": "way/360982331"
+  },
+  {
+    "state": "Oregon",
+    "city": "Eugene",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 44.0662,
+    "longitude": -123.0752,
+    "source": 2,
+    "sourceId": "node/2249287679"
+  },
+  {
+    "state": "Pennsylvania",
+    "city": "Philadelphia",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 40.1066,
+    "longitude": -75.0012,
+    "source": 2,
+    "sourceId": "node/11663473092"
+  },
+  {
+    "state": "Pennsylvania",
+    "city": "Philadelphia",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 40.0292,
+    "longitude": -75.1188,
+    "source": 2,
+    "sourceId": "node/6612604593"
+  },
+  {
+    "state": "Pennsylvania",
+    "city": "Philadelphia",
+    "name": "ShopRite",
+    "chain": "ShopRite",
+    "latitude": 40.0315,
+    "longitude": -75.0512,
+    "source": 2,
+    "sourceId": "node/11216937416"
+  },
+  {
+    "state": "Pennsylvania",
+    "city": "Philadelphia",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 40.0483,
+    "longitude": -75.0567,
+    "source": 2,
+    "sourceId": "node/12249187596"
+  },
+  {
+    "state": "Pennsylvania",
+    "city": "Philadelphia",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 39.9518,
+    "longitude": -75.1721,
+    "source": 2,
+    "sourceId": "node/6242919985"
+  },
+  {
+    "state": "Pennsylvania",
+    "city": "Philadelphia",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 39.9542,
+    "longitude": -75.1761,
+    "source": 2,
+    "sourceId": "node/2123741534"
+  },
+  {
+    "state": "Rhode Island",
+    "city": "Providence",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 41.8364,
+    "longitude": -71.4289,
+    "source": 2,
+    "sourceId": "node/1748962200"
+  },
+  {
+    "state": "Rhode Island",
+    "city": "Providence",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 41.7884,
+    "longitude": -71.4331,
+    "source": 2,
+    "sourceId": "node/6433975136"
+  },
+  {
+    "state": "Rhode Island",
+    "city": "Providence",
+    "name": "Stop \u0026 Shop",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 41.8324,
+    "longitude": -71.4669,
+    "source": 2,
+    "sourceId": "node/1753863987"
+  },
+  {
+    "state": "Rhode Island",
+    "city": "Providence",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 41.8182,
+    "longitude": -71.4004,
+    "source": 2,
+    "sourceId": "way/1117399789"
+  },
+  {
+    "state": "Rhode Island",
+    "city": "Providence",
+    "name": "Walmart",
+    "chain": "Walmart",
+    "latitude": 41.8455,
+    "longitude": -71.416,
+    "source": 2,
+    "sourceId": "way/164257215"
+  },
+  {
+    "state": "Rhode Island",
+    "city": "Providence",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 41.8374,
+    "longitude": -71.4085,
+    "source": 2,
+    "sourceId": "node/3072372529"
+  },
+  {
+    "state": "South Carolina",
+    "city": "Columbia",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 34.1405,
+    "longitude": -80.9431,
+    "source": 2,
+    "sourceId": "way/507681614"
+  },
+  {
+    "state": "South Carolina",
+    "city": "Columbia",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 34.0711,
+    "longitude": -81.1392,
+    "source": 2,
+    "sourceId": "way/641334044"
+  },
+  {
+    "state": "South Carolina",
+    "city": "Columbia",
+    "name": "Food Lion",
+    "chain": "Food Lion",
+    "latitude": 34.1601,
+    "longitude": -80.9087,
+    "source": 2,
+    "sourceId": "node/2807791299"
+  },
+  {
+    "state": "South Carolina",
+    "city": "Columbia",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 34.1151,
+    "longitude": -80.8823,
+    "source": 2,
+    "sourceId": "node/9319655249"
+  },
+  {
+    "state": "South Carolina",
+    "city": "Columbia",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 34.0979,
+    "longitude": -81.221,
+    "source": 2,
+    "sourceId": "node/11578840169"
+  },
+  {
+    "state": "South Carolina",
+    "city": "Columbia",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 33.9813,
+    "longitude": -80.969,
+    "source": 2,
+    "sourceId": "way/260565207"
+  },
+  {
+    "state": "South Dakota",
+    "city": "Sioux Falls",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 43.52,
+    "longitude": -96.7704,
+    "source": 2,
+    "sourceId": "node/8689267090"
+  },
+  {
+    "state": "South Dakota",
+    "city": "Sioux Falls",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 43.5121,
+    "longitude": -96.7395,
+    "source": 2,
+    "sourceId": "way/494570640"
+  },
+  {
+    "state": "South Dakota",
+    "city": "Sioux Falls",
+    "name": "Hy-Vee",
+    "chain": "Hy-Vee",
+    "latitude": 43.5274,
+    "longitude": -96.7896,
+    "source": 2,
+    "sourceId": "node/2272237460"
+  },
+  {
+    "state": "South Dakota",
+    "city": "Sioux Falls",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 43.5121,
+    "longitude": -96.7687,
+    "source": 2,
+    "sourceId": "node/1325835518"
+  },
+  {
+    "state": "South Dakota",
+    "city": "Sioux Falls",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 43.5169,
+    "longitude": -96.7735,
+    "source": 2,
+    "sourceId": "way/305037381"
+  },
+  {
+    "state": "South Dakota",
+    "city": "Watertown",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 44.891,
+    "longitude": -97.0694,
+    "source": 2,
+    "sourceId": "way/1253115125"
+  },
+  {
+    "state": "Tennessee",
+    "city": "Nashville",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 36.1833,
+    "longitude": -86.7474,
+    "source": 2,
+    "sourceId": "node/7143831086"
+  },
+  {
+    "state": "Tennessee",
+    "city": "Nashville",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 36.1396,
+    "longitude": -86.8861,
+    "source": 2,
+    "sourceId": "way/423682823"
+  },
+  {
+    "state": "Tennessee",
+    "city": "Nashville",
+    "name": "Food Lion",
+    "chain": "Food Lion",
+    "latitude": 36.1505,
+    "longitude": -86.6272,
+    "source": 2,
+    "sourceId": "node/1945354462"
+  },
+  {
+    "state": "Tennessee",
+    "city": "Nashville",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 36.1199,
+    "longitude": -86.7773,
+    "source": 2,
+    "sourceId": "node/11651005424"
+  },
+  {
+    "state": "Tennessee",
+    "city": "Nashville",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 36.1709,
+    "longitude": -86.6839,
+    "source": 2,
+    "sourceId": "node/5311163314"
+  },
+  {
+    "state": "Tennessee",
+    "city": "Nashville",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 36.1522,
+    "longitude": -86.8537,
+    "source": 2,
+    "sourceId": "node/4796284004"
+  },
+  {
+    "state": "Texas",
+    "city": "Fort Worth",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 32.7639,
+    "longitude": -97.4852,
+    "source": 2,
+    "sourceId": "node/8645449797"
+  },
+  {
+    "state": "Texas",
+    "city": "Fort Worth",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 32.6979,
+    "longitude": -97.3692,
+    "source": 2,
+    "sourceId": "node/2690509561"
+  },
+  {
+    "state": "Texas",
+    "city": "Fort Worth",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 32.6779,
+    "longitude": -97.4085,
+    "source": 2,
+    "sourceId": "way/152376471"
+  },
+  {
+    "state": "Texas",
+    "city": "Fort Worth",
+    "name": "H-E-B",
+    "chain": "H-E-B",
+    "latitude": 32.916,
+    "longitude": -97.308,
+    "source": 2,
+    "sourceId": "way/1339594595"
+  },
+  {
+    "state": "Texas",
+    "city": "Fort Worth",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 32.6514,
+    "longitude": -97.3666,
+    "source": 2,
+    "sourceId": "node/4952638672"
+  },
+  {
+    "state": "Texas",
+    "city": "Fort Worth",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 32.6835,
+    "longitude": -97.3941,
+    "source": 2,
+    "sourceId": "way/264209515"
+  },
+  {
+    "state": "Utah",
+    "city": "Salt Lake City",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 40.7315,
+    "longitude": -111.9009,
+    "source": 2,
+    "sourceId": "way/613170434"
+  },
+  {
+    "state": "Utah",
+    "city": "Salt Lake City",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 40.7646,
+    "longitude": -111.8727,
+    "source": 2,
+    "sourceId": "node/9776995101"
+  },
+  {
+    "state": "Utah",
+    "city": "Salt Lake City",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 40.7223,
+    "longitude": -111.8561,
+    "source": 2,
+    "sourceId": "node/2332670439"
+  },
+  {
+    "state": "Utah",
+    "city": "Salt Lake City",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 40.7598,
+    "longitude": -111.8726,
+    "source": 2,
+    "sourceId": "node/2140773396"
+  },
+  {
+    "state": "Utah",
+    "city": "Salt Lake City",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 40.7199,
+    "longitude": -111.8132,
+    "source": 2,
+    "sourceId": "way/36025823"
+  },
+  {
+    "state": "Utah",
+    "city": "Salt Lake City",
+    "name": "Whole Foods Market",
+    "chain": "Whole Foods Market",
+    "latitude": 40.7237,
+    "longitude": -111.859,
+    "source": 2,
+    "sourceId": "way/139054377"
+  },
+  {
+    "state": "Vermont",
+    "city": "Bennington",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 42.8954,
+    "longitude": -73.2009,
+    "source": 2,
+    "sourceId": "way/948917088"
+  },
+  {
+    "state": "Vermont",
+    "city": "Bennington",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 42.8973,
+    "longitude": -73.2124,
+    "source": 2,
+    "sourceId": "way/146991060"
+  },
+  {
+    "state": "Vermont",
+    "city": "Rutland",
+    "name": "ALDI",
+    "chain": "ALDI",
+    "latitude": 43.5902,
+    "longitude": -72.9697,
+    "source": 2,
+    "sourceId": "way/629798959"
+  },
+  {
+    "state": "Vermont",
+    "city": "Rutland",
+    "name": "Walmart",
+    "chain": "Walmart",
+    "latitude": 43.6054,
+    "longitude": -72.9806,
+    "source": 2,
+    "sourceId": "way/143932159"
+  },
+  {
+    "state": "Vermont",
+    "city": "South Burlington",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 44.466,
+    "longitude": -73.1824,
+    "source": 2,
+    "sourceId": "node/5980019905"
+  },
+  {
+    "state": "Vermont",
+    "city": "South Burlington",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 44.4638,
+    "longitude": -73.1804,
+    "source": 2,
+    "sourceId": "way/574906280"
+  },
+  {
+    "state": "Virginia",
+    "city": "Richmond",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 37.5962,
+    "longitude": -77.513,
+    "source": 2,
+    "sourceId": "node/6158006187"
+  },
+  {
+    "state": "Virginia",
+    "city": "Richmond",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 37.5146,
+    "longitude": -77.6052,
+    "source": 2,
+    "sourceId": "way/231978583"
+  },
+  {
+    "state": "Virginia",
+    "city": "Richmond",
+    "name": "Food Lion",
+    "chain": "Food Lion",
+    "latitude": 37.4745,
+    "longitude": -77.5992,
+    "source": 2,
+    "sourceId": "node/2002710743"
+  },
+  {
+    "state": "Virginia",
+    "city": "Richmond",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 37.5802,
+    "longitude": -77.4992,
+    "source": 2,
+    "sourceId": "node/3023695318"
+  },
+  {
+    "state": "Virginia",
+    "city": "Richmond",
+    "name": "Publix",
+    "chain": "Publix",
+    "latitude": 37.591,
+    "longitude": -77.5327,
+    "source": 2,
+    "sourceId": "node/6648727364"
+  },
+  {
+    "state": "Virginia",
+    "city": "Richmond",
+    "name": "Save-A-Lot",
+    "chain": "Save-A-Lot",
+    "latitude": 37.5793,
+    "longitude": -77.3962,
+    "source": 2,
+    "sourceId": "node/3103202851"
+  },
+  {
+    "state": "Washington",
+    "city": "Seattle",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 47.6425,
+    "longitude": -122.3979,
+    "source": 2,
+    "sourceId": "way/38655613"
+  },
+  {
+    "state": "Washington",
+    "city": "Seattle",
+    "name": "Costco",
+    "chain": "Costco",
+    "latitude": 47.5654,
+    "longitude": -122.3304,
+    "source": 2,
+    "sourceId": "way/86579915"
+  },
+  {
+    "state": "Washington",
+    "city": "Seattle",
+    "name": "Fred Meyer",
+    "chain": "Fred Meyer",
+    "latitude": 47.6919,
+    "longitude": -122.3591,
+    "source": 2,
+    "sourceId": "way/30529027"
+  },
+  {
+    "state": "Washington",
+    "city": "Seattle",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 47.6642,
+    "longitude": -122.314,
+    "source": 2,
+    "sourceId": "node/11689059689"
+  },
+  {
+    "state": "Washington",
+    "city": "Seattle",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 47.7235,
+    "longitude": -122.343,
+    "source": 2,
+    "sourceId": "way/400494144"
+  },
+  {
+    "state": "Washington",
+    "city": "Seattle",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 47.7092,
+    "longitude": -122.3252,
+    "source": 2,
+    "sourceId": "node/1735391029"
+  },
+  {
+    "state": "West Virginia",
+    "city": "Morgantown",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 39.6287,
+    "longitude": -79.9319,
+    "source": 2,
+    "sourceId": "way/1204055835"
+  },
+  {
+    "state": "West Virginia",
+    "city": "Morgantown",
+    "name": "Giant Eagle",
+    "chain": "Giant Eagle",
+    "latitude": 39.6079,
+    "longitude": -79.9621,
+    "source": 2,
+    "sourceId": "node/9325251675"
+  },
+  {
+    "state": "West Virginia",
+    "city": "Morgantown",
+    "name": "Kroger",
+    "chain": "Kroger",
+    "latitude": 39.6509,
+    "longitude": -79.9414,
+    "source": 2,
+    "sourceId": "node/677133836"
+  },
+  {
+    "state": "West Virginia",
+    "city": "Morgantown",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 39.6494,
+    "longitude": -80.0002,
+    "source": 2,
+    "sourceId": "way/120255885"
+  },
+  {
+    "state": "West Virginia",
+    "city": "Morgantown",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 39.6458,
+    "longitude": -79.9985,
+    "source": 2,
+    "sourceId": "way/120256155"
+  },
+  {
+    "state": "West Virginia",
+    "city": "Beckley",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 37.8089,
+    "longitude": -81.1833,
+    "source": 2,
+    "sourceId": "node/12968136514"
+  },
+  {
+    "state": "Wisconsin",
+    "city": "Madison",
+    "name": "Aldi",
+    "chain": "ALDI",
+    "latitude": 43.12,
+    "longitude": -89.3167,
+    "source": 2,
+    "sourceId": "way/107261581"
+  },
+  {
+    "state": "Wisconsin",
+    "city": "Madison",
+    "name": "Hy-Vee",
+    "chain": "Hy-Vee",
+    "latitude": 43.118,
+    "longitude": -89.3185,
+    "source": 2,
+    "sourceId": "node/956781814"
+  },
+  {
+    "state": "Wisconsin",
+    "city": "Madison",
+    "name": "Stop N Shop",
+    "chain": "Stop \u0026 Shop",
+    "latitude": 43.078,
+    "longitude": -89.3821,
+    "source": 2,
+    "sourceId": "way/334084385"
+  },
+  {
+    "state": "Wisconsin",
+    "city": "Madison",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 43.0624,
+    "longitude": -89.5246,
+    "source": 2,
+    "sourceId": "node/544488758"
+  },
+  {
+    "state": "Wisconsin",
+    "city": "Madison",
+    "name": "Trader Joe\u0027s",
+    "chain": "Trader Joe\u0027s",
+    "latitude": 43.0649,
+    "longitude": -89.4175,
+    "source": 2,
+    "sourceId": "node/761533799"
+  },
+  {
+    "state": "Wisconsin",
+    "city": "Madison",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 43.1109,
+    "longitude": -89.3127,
+    "source": 2,
+    "sourceId": "way/107253266"
+  },
+  {
+    "state": "Wyoming",
+    "city": "Cheyenne",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 41.1727,
+    "longitude": -104.8299,
+    "source": 2,
+    "sourceId": "way/232365842"
+  },
+  {
+    "state": "Wyoming",
+    "city": "Cheyenne",
+    "name": "Safeway",
+    "chain": "Safeway",
+    "latitude": 41.111,
+    "longitude": -104.8027,
+    "source": 2,
+    "sourceId": "way/129477525"
+  },
+  {
+    "state": "Wyoming",
+    "city": "Cheyenne",
+    "name": "Sprouts Farmers Market",
+    "chain": "Sprouts Farmers Market",
+    "latitude": 41.1666,
+    "longitude": -104.8004,
+    "source": 2,
+    "sourceId": "way/232362864"
+  },
+  {
+    "state": "Wyoming",
+    "city": "Cheyenne",
+    "name": "Target",
+    "chain": "Target",
+    "latitude": 41.1621,
+    "longitude": -104.8001,
+    "source": 2,
+    "sourceId": "way/232363404"
+  },
+  {
+    "state": "Wyoming",
+    "city": "Cheyenne",
+    "name": "Walmart Supercenter",
+    "chain": "Walmart",
+    "latitude": 41.1641,
+    "longitude": -104.7911,
+    "source": 2,
+    "sourceId": "way/230204427"
+  },
+  {
+    "state": "Wyoming",
+    "city": "Casper",
+    "name": "Albertsons",
+    "chain": "Albertsons",
+    "latitude": 42.835,
+    "longitude": -106.3389,
+    "source": 2,
+    "sourceId": "way/665948844"
+  }
+]

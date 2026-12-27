@@ -1,0 +1,39 @@
+[
+  {
+    "file": "labels/ee-voimix-margarine-400g.jpg",
+    "gtin": "6438207011873",
+    "name_raw": "VÄHEND.RASVASISALD. MARGARIIN",
+    "name_en": "Reduced-fat margarine",
+    "brand": "Voimix",
+    "quantity": 400, "unit": "g",
+    "price": 2.30, "currency": "EUR",
+    "unit_price_label": 5.75, "unit_price_basis": "kg",
+    "country": "EE",
+    "notes": "The barcode prefix 643 is Finland's GS1 prefix; the store is in Estonia."
+  },
+  {
+    "file": "labels/ee-linnu-talu-eggs-6.jpg",
+    "gtin": "4740489001544",
+    "name_raw": "VABAPIDAMISE KANAMUNAD",
+    "name_en": "Free-range chicken eggs",
+    "brand": "Linnu Talu",
+    "quantity": 6, "unit": "piece", "grade": "M",
+    "price": 2.60, "currency": "EUR",
+    "unit_price_label": 0.43, "unit_price_basis": "piece",
+    "country": "EE",
+    "notes": "The size is printed '6TK / M' (6 pieces, size M). The unit price uses a decimal comma: '0,43'."
+  },
+  {
+    "file": "labels/ee-heinz-mustard-240g.jpg",
+    "gtin": "0000050457403",
+    "name_raw": "SINEP MAHEDAMIATSELINE",
+    "name_clean": "Sinep mahedamaitseline",
+    "name_en": "Mild mustard",
+    "brand": "Heinz",
+    "quantity": 240, "unit": "g",
+    "price": 3.50, "currency": "EUR",
+    "unit_price_label": 14.58, "unit_price_basis": "kg",
+    "country": "EE",
+    "notes": "The label has a typo for 'mahedamaitseline'. The barcode looks like the 8-digit EAN 50457403 padded with zeros."
+  }
+]

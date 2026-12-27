@@ -1,0 +1,6446 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Price Scout API",
+    "description": "REST API of the crowdsourced grocery price tracker.",
+    "termsOfService": "https://www.nullref.cc",
+    "contact": {
+      "name": "Nullref",
+      "url": "https://www.nullref.cc",
+      "email": "support@nullref.cc"
+    },
+    "license": {
+      "name": "License",
+      "url": "https://www.nullref.cc"
+    },
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/auth/device": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Registers a device, or signs it in when its secret matches, and returns a token",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/DeviceSignInModel"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DeviceTokenModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/capture/{captureId}": {
+      "delete": {
+        "tags": [
+          "Capture"
+        ],
+        "summary": "Discards a capture that has not been recorded, with its photo",
+        "parameters": [
+          {
+            "name": "captureId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorMessageResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "summary": "Gets one of the caller's captures",
+        "parameters": [
+          {
+            "name": "captureId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CaptureModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Capture"
+        ],
+        "summary": "Corrects a capture that needs review and queues it again",
+        "parameters": [
+          {
+            "name": "captureId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/CaptureUpdateModel"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CaptureModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorMessageResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/capture": {
+      "get": {
+        "tags": [
+          "Capture"
+        ],
+        "summary": "Lists the caller's captures, newest first",
+        "parameters": [
+          {
+            "name": "Status",
+            "in": "query",
+            "schema": {
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/CaptureStatusConstants"
+                }
+              ]
+            }
+          },
+          {
+            "name": "PageNumber",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          },
+          {
+            "name": "Order",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string"
+            }
+          },
+          {
+            "name": "Search",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CaptureModelPaginatedResponseModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "summary": "Uploads a capture: a shelf-label photo, a scanned barcode with typed values, or both",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "required": [
+                  "clientCaptureId",
+                  "observedAt",
+                  "storeId",
+                  "utcOffsetMinutes"
+                ],
+                "type": "object",
+                "properties": {
+                  "clientCaptureId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Client Capture Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "storeId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Store Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "observedAt": {
+                    "type": "string",
+                    "example": "2018-01-09T14:04:06Z",
+                    "displayName": "Observed At",
+                    "description": "",
+                    "allowSort": false,
+                    "specialType": "LocalDateTime"
+                  },
+                  "utcOffsetMinutes": {
+                    "type": "integer",
+                    "format": "int32",
+                    "displayName": "Utc Offset Minutes",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "scannedBarcode": {
+                    "type": "string",
+                    "displayName": "Scanned Barcode",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "productBarcode": {
+                    "type": "string",
+                    "displayName": "Product Barcode",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "price": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Price",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "currencyCode": {
+                    "type": "string",
+                    "displayName": "Currency Code",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "priceType": {
+                    "allOf": [
+                      {
+                        "$ref": "#/components/schemas/PriceTypeConstants"
+                      }
+                    ],
+                    "displayName": "Price Type",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "name": {
+                    "type": "string",
+                    "displayName": "Name",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "brand": {
+                    "type": "string",
+                    "displayName": "Brand",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "quantity": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Quantity",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "unit": {
+                    "allOf": [
+                      {
+                        "$ref": "#/components/schemas/UnitConstants"
+                      }
+                    ],
+                    "displayName": "Unit",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "depositAmount": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Deposit Amount",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "unitPriceLabel": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Unit Price Label",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "detectedBarcodes": {
+                    "type": "string",
+                    "displayName": "Detected Barcodes",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "uploadMode": {
+                    "type": "string",
+                    "displayName": "Upload Mode",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "autoVerify": {
+                    "type": "boolean",
+                    "displayName": "Auto Verify",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "photo": {
+                    "type": "string",
+                    "format": "binary",
+                    "displayName": "Photo",
+                    "description": "",
+                    "allowSort": false
+                  }
+                }
+              },
+              "encoding": {
+                "clientCaptureId": {
+                  "style": "form"
+                },
+                "storeId": {
+                  "style": "form"
+                },
+                "observedAt": {
+                  "style": "form"
+                },
+                "utcOffsetMinutes": {
+                  "style": "form"
+                },
+                "scannedBarcode": {
+                  "style": "form"
+                },
+                "productBarcode": {
+                  "style": "form"
+                },
+                "price": {
+                  "style": "form"
+                },
+                "currencyCode": {
+                  "style": "form"
+                },
+                "priceType": {
+                  "style": "form"
+                },
+                "name": {
+                  "style": "form"
+                },
+                "brand": {
+                  "style": "form"
+                },
+                "quantity": {
+                  "style": "form"
+                },
+                "unit": {
+                  "style": "form"
+                },
+                "depositAmount": {
+                  "style": "form"
+                },
+                "unitPriceLabel": {
+                  "style": "form"
+                },
+                "detectedBarcodes": {
+                  "style": "form"
+                },
+                "uploadMode": {
+                  "style": "form"
+                },
+                "autoVerify": {
+                  "style": "form"
+                },
+                "photo": {
+                  "style": "form"
+                }
+              }
+            },
+            "application/json": {
+              "schema": {
+                "required": [
+                  "clientCaptureId",
+                  "observedAt",
+                  "storeId",
+                  "utcOffsetMinutes"
+                ],
+                "type": "object",
+                "properties": {
+                  "clientCaptureId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Client Capture Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "storeId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Store Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "observedAt": {
+                    "type": "string",
+                    "example": "2018-01-09T14:04:06Z",
+                    "displayName": "Observed At",
+                    "description": "",
+                    "allowSort": false,
+                    "specialType": "LocalDateTime"
+                  },
+                  "utcOffsetMinutes": {
+                    "type": "integer",
+                    "format": "int32",
+                    "displayName": "Utc Offset Minutes",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "scannedBarcode": {
+                    "type": "string",
+                    "displayName": "Scanned Barcode",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "productBarcode": {
+                    "type": "string",
+                    "displayName": "Product Barcode",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "price": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Price",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "currencyCode": {
+                    "type": "string",
+                    "displayName": "Currency Code",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "priceType": {
+                    "allOf": [
+                      {
+                        "$ref": "#/components/schemas/PriceTypeConstants"
+                      }
+                    ],
+                    "displayName": "Price Type",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "name": {
+                    "type": "string",
+                    "displayName": "Name",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "brand": {
+                    "type": "string",
+                    "displayName": "Brand",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "quantity": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Quantity",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "unit": {
+                    "allOf": [
+                      {
+                        "$ref": "#/components/schemas/UnitConstants"
+                      }
+                    ],
+                    "displayName": "Unit",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "depositAmount": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Deposit Amount",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "unitPriceLabel": {
+                    "type": "number",
+                    "format": "decimal",
+                    "displayName": "Unit Price Label",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "detectedBarcodes": {
+                    "type": "string",
+                    "displayName": "Detected Barcodes",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "uploadMode": {
+                    "type": "string",
+                    "displayName": "Upload Mode",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "autoVerify": {
+                    "type": "boolean",
+                    "displayName": "Auto Verify",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "photo": {
+                    "type": "string",
+                    "format": "binary",
+                    "displayName": "Photo",
+                    "description": "",
+                    "allowSort": false
+                  }
+                }
+              },
+              "encoding": {
+                "clientCaptureId": {
+                  "style": "form"
+                },
+                "storeId": {
+                  "style": "form"
+                },
+                "observedAt": {
+                  "style": "form"
+                },
+                "utcOffsetMinutes": {
+                  "style": "form"
+                },
+                "scannedBarcode": {
+                  "style": "form"
+                },
+                "productBarcode": {
+                  "style": "form"
+                },
+                "price": {
+                  "style": "form"
+                },
+                "currencyCode": {
+                  "style": "form"
+                },
+                "priceType": {
+                  "style": "form"
+                },
+                "name": {
+                  "style": "form"
+                },
+                "brand": {
+                  "style": "form"
+                },
+                "quantity": {
+                  "style": "form"
+                },
+                "unit": {
+                  "style": "form"
+                },
+                "depositAmount": {
+                  "style": "form"
+                },
+                "unitPriceLabel": {
+                  "style": "form"
+                },
+                "detectedBarcodes": {
+                  "style": "form"
+                },
+                "uploadMode": {
+                  "style": "form"
+                },
+                "autoVerify": {
+                  "style": "form"
+                },
+                "photo": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CaptureModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/capture/shelf": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "summary": "Reads a photo of a shelf: one waiting capture per readable price tag",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "required": [
+                  "clientRequestId",
+                  "observedAt",
+                  "photo",
+                  "storeId",
+                  "utcOffsetMinutes"
+                ],
+                "type": "object",
+                "properties": {
+                  "clientRequestId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Client Request Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "storeId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Store Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "observedAt": {
+                    "type": "string",
+                    "example": "2018-01-09T14:04:06Z",
+                    "displayName": "Observed At",
+                    "description": "",
+                    "allowSort": false,
+                    "specialType": "LocalDateTime"
+                  },
+                  "utcOffsetMinutes": {
+                    "type": "integer",
+                    "format": "int32",
+                    "displayName": "Utc Offset Minutes",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "photo": {
+                    "type": "string",
+                    "format": "binary",
+                    "displayName": "Photo",
+                    "description": "",
+                    "allowSort": false
+                  }
+                }
+              },
+              "encoding": {
+                "clientRequestId": {
+                  "style": "form"
+                },
+                "storeId": {
+                  "style": "form"
+                },
+                "observedAt": {
+                  "style": "form"
+                },
+                "utcOffsetMinutes": {
+                  "style": "form"
+                },
+                "photo": {
+                  "style": "form"
+                }
+              }
+            },
+            "application/json": {
+              "schema": {
+                "required": [
+                  "clientRequestId",
+                  "observedAt",
+                  "photo",
+                  "storeId",
+                  "utcOffsetMinutes"
+                ],
+                "type": "object",
+                "properties": {
+                  "clientRequestId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Client Request Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "storeId": {
+                    "type": "string",
+                    "format": "uuid",
+                    "displayName": "Store Id",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "observedAt": {
+                    "type": "string",
+                    "example": "2018-01-09T14:04:06Z",
+                    "displayName": "Observed At",
+                    "description": "",
+                    "allowSort": false,
+                    "specialType": "LocalDateTime"
+                  },
+                  "utcOffsetMinutes": {
+                    "type": "integer",
+                    "format": "int32",
+                    "displayName": "Utc Offset Minutes",
+                    "description": "",
+                    "allowSort": false
+                  },
+                  "photo": {
+                    "type": "string",
+                    "format": "binary",
+                    "displayName": "Photo",
+                    "description": "",
+                    "allowSort": false
+                  }
+                }
+              },
+              "encoding": {
+                "clientRequestId": {
+                  "style": "form"
+                },
+                "storeId": {
+                  "style": "form"
+                },
+                "observedAt": {
+                  "style": "form"
+                },
+                "utcOffsetMinutes": {
+                  "style": "form"
+                },
+                "photo": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ShelfResultModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/capture/code-bridge": {
+      "post": {
+        "tags": [
+          "Capture"
+        ],
+        "summary": "Reports the UPC the phone read on the shop's page for a code on a captured tag",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/CodeBridgeReportModel"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CodeBridgeModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/catalog/product": {
+      "get": {
+        "tags": [
+          "Catalog"
+        ],
+        "summary": "Pages through the products for the phone's catalog, oldest change first",
+        "parameters": [
+          {
+            "name": "After",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "displayName": "After",
+              "description": "",
+              "allowSort": false
+            }
+          },
+          {
+            "name": "Limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "displayName": "Limit",
+              "description": "",
+              "allowSort": false
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogProductModelCatalogPageModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/catalog/shelf-code": {
+      "get": {
+        "tags": [
+          "Catalog"
+        ],
+        "summary": "Pages through the shelf codes for the phone's catalog, oldest change first",
+        "parameters": [
+          {
+            "name": "After",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "displayName": "After",
+              "description": "",
+              "allowSort": false
+            }
+          },
+          {
+            "name": "Limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "displayName": "Limit",
+              "description": "",
+              "allowSort": false
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogShelfCodeModelCatalogPageModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/catalog/code-bridge": {
+      "get": {
+        "tags": [
+          "Catalog"
+        ],
+        "summary": "Pages through the shop codes tied to UPCs, oldest change first",
+        "parameters": [
+          {
+            "name": "After",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "displayName": "After",
+              "description": "",
+              "allowSort": false
+            }
+          },
+          {
+            "name": "Limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "displayName": "Limit",
+              "description": "",
+              "allowSort": false
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CodeBridgeModelCatalogPageModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/product": {
+      "get": {
+        "tags": [
+          "Product"
+        ],
+        "summary": "Searches products by name, brand or barcode",
+        "parameters": [
+          {
+            "name": "PageNumber",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          },
+          {
+            "name": "Order",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string"
+            }
+          },
+          {
+            "name": "Search",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductModelPaginatedResponseModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/product/lookup/{code}": {
+      "get": {
+        "tags": [
+          "Product"
+        ],
+        "summary": "Looks up a product by its barcode, or with a storeId also by a shelf code in that store's scope. Finding nothing is inError with no item, not a 404",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "storeId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProductModelResultModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/product/{productId}/price-trend": {
+      "get": {
+        "tags": [
+          "Product"
+        ],
+        "summary": "Monthly median regular unit prices of a product, per country and currency",
+        "parameters": [
+          {
+            "name": "productId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "CountryCode",
+            "in": "query",
+            "schema": {
+              "maxLength": 2,
+              "type": "string",
+              "displayName": "Country Code",
+              "description": "",
+              "allowSort": false
+            }
+          },
+          {
+            "name": "Region",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string",
+              "displayName": "Region",
+              "description": "",
+              "allowSort": false
+            }
+          },
+          {
+            "name": "Area",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string",
+              "displayName": "Area",
+              "description": "",
+              "allowSort": false
+            }
+          },
+          {
+            "name": "City",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string",
+              "displayName": "City",
+              "description": "",
+              "allowSort": false
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PriceTrendModelListItemsModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/product/{productId}/price-summary": {
+      "get": {
+        "tags": [
+          "Product"
+        ],
+        "summary": "What a product costs now per country and currency, with its range and the median in each state or region",
+        "parameters": [
+          {
+            "name": "productId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PriceSummaryCountryModelListItemsModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profile": {
+      "delete": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "Removes the caller's account and everything recorded under it",
+        "responses": {
+          "204": {
+            "description": "No Content"
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorMessageResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "The caller's sign-up date and capture counts",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfileModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profile/price-change": {
+      "get": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "How prices have changed for the products the caller has sent",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PriceChangeListModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profile/change-id": {
+      "post": {
+        "tags": [
+          "Profile"
+        ],
+        "summary": "Answers 204 when the caller may take a new ID (a new account), and 429 when this one is under a day old",
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/scan-session": {
+      "get": {
+        "tags": [
+          "ScanSession"
+        ],
+        "summary": "Lists the caller's visits to stores, newest first",
+        "parameters": [
+          {
+            "name": "PageNumber",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          },
+          {
+            "name": "Order",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string"
+            }
+          },
+          {
+            "name": "Search",
+            "in": "query",
+            "schema": {
+              "maxLength": 100,
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScanSessionModelPaginatedResponseModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/store/nearby": {
+      "post": {
+        "tags": [
+          "Store"
+        ],
+        "summary": "Lists the stores within 100 metres of a position, nearest first",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/NearbyStoreQueryModel"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NearbyStoreModelListItemsModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/store": {
+      "post": {
+        "tags": [
+          "Store"
+        ],
+        "summary": "Adds a store; a store with the same name within 75 metres is returned instead",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/StoreCreateModel"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StoreModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/message": {
+      "get": {
+        "tags": [
+          "SupportMessage"
+        ],
+        "summary": "The caller's conversation with the administrator, oldest first",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SupportMessageListModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "SupportMessage"
+        ],
+        "summary": "Sends the administrator a message; 429 after 10 in 24 hours",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/SupportMessageCreateModel"
+                  }
+                ]
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SupportMessageModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/message/read": {
+      "post": {
+        "tags": [
+          "SupportMessage"
+        ],
+        "summary": "Marks the administrator's replies as opened",
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorMessageResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/trends/overview": {
+      "get": {
+        "tags": [
+          "Trends"
+        ],
+        "summary": "Price index, biggest movers, smaller packs, store chains and sales, added up over everyone's prices",
+        "parameters": [
+          {
+            "name": "CountryCode",
+            "in": "query",
+            "schema": {
+              "maxLength": 2,
+              "type": "string",
+              "displayName": "Country Code",
+              "description": "",
+              "allowSort": false
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrendsOverviewModelResultModel"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UnprocessableEntityResponseModel"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidationResponseModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CaptureModel": {
+        "required": [
+          "barcodesMatch",
+          "captureId",
+          "clientCaptureId",
+          "fieldChecks",
+          "nameEnIsMachine",
+          "observedAt",
+          "reviewReasons",
+          "status",
+          "storeCountryCode",
+          "storeId",
+          "storeName",
+          "suggestions",
+          "tagBarcodeIsProductCode"
+        ],
+        "type": "object",
+        "properties": {
+          "captureId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Capture Id",
+            "description": "",
+            "allowSort": true
+          },
+          "clientCaptureId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Client Capture Id",
+            "description": "",
+            "allowSort": false
+          },
+          "photoClientCaptureId": {
+            "type": "string",
+            "format": "uuid",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Photo Client Capture Id",
+            "description": "",
+            "allowSort": false
+          },
+          "photoBox": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/TagPositionModel"
+              }
+            ],
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Photo Box",
+            "description": "",
+            "allowSort": false
+          },
+          "status": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CaptureStatusConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Status",
+            "description": "",
+            "allowSort": false
+          },
+          "storeId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Store Id",
+            "description": "",
+            "allowSort": false
+          },
+          "storeName": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Store Name",
+            "description": "",
+            "allowSort": false
+          },
+          "observedAt": {
+            "type": "string",
+            "readOnly": true,
+            "example": "2018-01-09T14:04:06Z",
+            "displayName": "Observed At",
+            "description": "",
+            "allowSort": true,
+            "specialType": "LocalDateTime"
+          },
+          "scannedBarcode": {
+            "maxLength": 64,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Scanned Barcode",
+            "description": "",
+            "allowSort": false
+          },
+          "productBarcode": {
+            "maxLength": 64,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Product Barcode",
+            "description": "",
+            "allowSort": false
+          },
+          "productGtin": {
+            "maxLength": 14,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Product Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "storeCountryCode": {
+            "maxLength": 2,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Store Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "tagBarcodeIsProductCode": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Tag Barcode Is Product Code",
+            "description": "",
+            "allowSort": false
+          },
+          "tagBarcodeSource": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Tag Barcode Source",
+            "description": "",
+            "allowSort": false
+          },
+          "productBarcodeSource": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Product Barcode Source",
+            "description": "",
+            "allowSort": false
+          },
+          "barcodesMatch": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Barcodes Match",
+            "description": "",
+            "allowSort": false
+          },
+          "tagBarcodeEvidence": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Tag Barcode Evidence",
+            "description": "",
+            "allowSort": false
+          },
+          "tag": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CaptureTagModel"
+              }
+            ],
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Tag",
+            "description": "",
+            "allowSort": false
+          },
+          "suggestions": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProductSuggestionModel"
+            },
+            "readOnly": true,
+            "displayName": "Suggestions",
+            "description": "",
+            "allowSort": false
+          },
+          "price": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Price",
+            "description": "",
+            "allowSort": false
+          },
+          "depositAmount": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Deposit Amount",
+            "description": "",
+            "allowSort": false
+          },
+          "currencyCode": {
+            "maxLength": 3,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Currency Code",
+            "description": "",
+            "allowSort": false
+          },
+          "priceType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PriceTypeConstants"
+              }
+            ],
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Price Type",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "nameEn": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name En",
+            "description": "",
+            "allowSort": false
+          },
+          "nameEnIsMachine": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Name En Is Machine",
+            "description": "",
+            "allowSort": false
+          },
+          "nameLanguage": {
+            "maxLength": 2,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name Language",
+            "description": "",
+            "allowSort": false
+          },
+          "brand": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Brand",
+            "description": "",
+            "allowSort": false
+          },
+          "quantity": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Quantity",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "unitPriceLabel": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Unit Price Label",
+            "description": "",
+            "allowSort": false
+          },
+          "reviewReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "readOnly": true,
+            "displayName": "Review Reasons",
+            "description": "",
+            "allowSort": false
+          },
+          "fieldChecks": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            },
+            "readOnly": true,
+            "displayName": "Field Checks",
+            "description": "",
+            "allowSort": false
+          },
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": false
+          },
+          "verifiedAutomatically": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Verified Automatically",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CaptureModelPaginatedResponseModel": {
+        "required": [
+          "isLastPage",
+          "items",
+          "noCount",
+          "noCountLookAhead",
+          "pageNumber",
+          "pageSize",
+          "sortableFields",
+          "totalItems",
+          "totalPages"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CaptureModel"
+            }
+          },
+          "search": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "order": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageNumber": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalPages": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "sortableFields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "noCount": {
+            "type": "boolean"
+          },
+          "noCountLookAhead": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isLastPage": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CaptureStatusConstants": {
+        "enum": [
+          "Unknown",
+          "Pending",
+          "Accepted",
+          "NeedsReview",
+          "Rejected",
+          "AwaitingVerification"
+        ],
+        "type": "string"
+      },
+      "CaptureTagModel": {
+        "type": "object",
+        "properties": {
+          "candidateGtin": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Candidate Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "priceBadge": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Price Badge",
+            "description": "",
+            "allowSort": false
+          },
+          "savings": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Savings",
+            "description": "",
+            "allowSort": false
+          },
+          "validFrom": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Valid From",
+            "description": "",
+            "allowSort": false
+          },
+          "validUntil": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Valid Until",
+            "description": "",
+            "allowSort": false
+          },
+          "validUntilDate": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Valid Until Date",
+            "description": "",
+            "allowSort": false
+          },
+          "dealQuantity": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Deal Quantity",
+            "description": "",
+            "allowSort": false
+          },
+          "dealTotal": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Deal Total",
+            "description": "",
+            "allowSort": false
+          },
+          "regularPrice": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Regular Price",
+            "description": "",
+            "allowSort": false
+          },
+          "priceDate": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Price Date",
+            "description": "",
+            "allowSort": false
+          },
+          "rawSize": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Raw Size",
+            "description": "",
+            "allowSort": false
+          },
+          "shelfCodes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Shelf Codes",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CaptureUpdateModel": {
+        "type": "object",
+        "properties": {
+          "scannedBarcode": {
+            "maxLength": 64,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Scanned Barcode",
+            "description": "",
+            "allowSort": false
+          },
+          "productBarcode": {
+            "maxLength": 64,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Product Barcode",
+            "description": "",
+            "allowSort": false
+          },
+          "price": {
+            "maximum": 999999999,
+            "minimum": 0,
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "displayName": "Price",
+            "description": "",
+            "allowSort": false
+          },
+          "depositAmount": {
+            "maximum": 999999999,
+            "minimum": 0,
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "displayName": "Deposit Amount",
+            "description": "",
+            "allowSort": false
+          },
+          "currencyCode": {
+            "maxLength": 3,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Currency Code",
+            "description": "",
+            "allowSort": false
+          },
+          "priceType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PriceTypeConstants"
+              }
+            ],
+            "nullable": true,
+            "displayName": "Price Type",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "nameEn": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Name En",
+            "description": "",
+            "allowSort": false
+          },
+          "brand": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Brand",
+            "description": "",
+            "allowSort": false
+          },
+          "quantity": {
+            "maximum": 999999999,
+            "minimum": 0,
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "displayName": "Quantity",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "nullable": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "unitPriceLabel": {
+            "maximum": 999999999,
+            "minimum": 0,
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "displayName": "Unit Price Label",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CatalogProductModel": {
+        "required": [
+          "gtin",
+          "name",
+          "productId",
+          "quantity",
+          "unit"
+        ],
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": false
+          },
+          "gtin": {
+            "maxLength": 14,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "nameEn": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name En",
+            "description": "",
+            "allowSort": false
+          },
+          "brand": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Brand",
+            "description": "",
+            "allowSort": false
+          },
+          "quantity": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Quantity",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "grade": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Grade",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CatalogProductModelCatalogPageModel": {
+        "required": [
+          "hasMore",
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CatalogProductModel"
+            },
+            "readOnly": true,
+            "displayName": "Items",
+            "description": "",
+            "allowSort": false
+          },
+          "cursor": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Cursor",
+            "description": "",
+            "allowSort": false
+          },
+          "hasMore": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Has More",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CatalogShelfCodeModel": {
+        "required": [
+          "code",
+          "gtin",
+          "productId",
+          "scopeKey"
+        ],
+        "type": "object",
+        "properties": {
+          "code": {
+            "maxLength": 64,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Code",
+            "description": "",
+            "allowSort": false
+          },
+          "scopeKey": {
+            "maxLength": 150,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Scope Key",
+            "description": "",
+            "allowSort": false
+          },
+          "gtin": {
+            "maxLength": 14,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CatalogShelfCodeModelCatalogPageModel": {
+        "required": [
+          "hasMore",
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CatalogShelfCodeModel"
+            },
+            "readOnly": true,
+            "displayName": "Items",
+            "description": "",
+            "allowSort": false
+          },
+          "cursor": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Cursor",
+            "description": "",
+            "allowSort": false
+          },
+          "hasMore": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Has More",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ChainPriceModel": {
+        "type": "object",
+        "properties": {
+          "chain": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Chain",
+            "description": "",
+            "allowSort": false
+          },
+          "differencePercent": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Difference Percent",
+            "description": "",
+            "allowSort": false
+          },
+          "productCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Product Count",
+            "description": "",
+            "allowSort": false
+          },
+          "storeCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Store Count",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CodeBridgeModel": {
+        "required": [
+          "code",
+          "fetchedAt",
+          "scopeKey",
+          "source"
+        ],
+        "type": "object",
+        "properties": {
+          "scopeKey": {
+            "maxLength": 150,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Scope Key",
+            "description": "",
+            "allowSort": false
+          },
+          "code": {
+            "maxLength": 20,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Code",
+            "description": "",
+            "allowSort": false
+          },
+          "gtin": {
+            "maxLength": 14,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "source": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CodeBridgeSourceConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Source",
+            "description": "",
+            "allowSort": false
+          },
+          "fetchedAt": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "displayName": "Fetched At",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CodeBridgeModelCatalogPageModel": {
+        "required": [
+          "hasMore",
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CodeBridgeModel"
+            },
+            "readOnly": true,
+            "displayName": "Items",
+            "description": "",
+            "allowSort": false
+          },
+          "cursor": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Cursor",
+            "description": "",
+            "allowSort": false
+          },
+          "hasMore": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Has More",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CodeBridgeReportModel": {
+        "required": [
+          "clientCaptureId",
+          "code",
+          "evidence",
+          "storeId"
+        ],
+        "type": "object",
+        "properties": {
+          "clientCaptureId": {
+            "type": "string",
+            "format": "uuid",
+            "displayName": "Client Capture Id",
+            "description": "",
+            "allowSort": false
+          },
+          "storeId": {
+            "type": "string",
+            "format": "uuid",
+            "displayName": "Store Id",
+            "description": "",
+            "allowSort": false
+          },
+          "code": {
+            "maxLength": 20,
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Code",
+            "description": "",
+            "allowSort": false
+          },
+          "gtin": {
+            "maxLength": 14,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "evidence": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Evidence",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "CodeBridgeSourceConstants": {
+        "enum": [
+          "Unknown",
+          "PackageScan",
+          "WalmartPage",
+          "TargetPage"
+        ],
+        "type": "string"
+      },
+      "DeviceSignInModel": {
+        "required": [
+          "deviceId",
+          "deviceSecret"
+        ],
+        "type": "object",
+        "properties": {
+          "deviceId": {
+            "type": "string",
+            "format": "uuid",
+            "displayName": "Device Id",
+            "description": "",
+            "allowSort": false
+          },
+          "deviceSecret": {
+            "maxLength": 200,
+            "minLength": 16,
+            "type": "string",
+            "displayName": "Device Secret",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "DeviceTokenModel": {
+        "required": [
+          "contributorId",
+          "expiresAt",
+          "token"
+        ],
+        "type": "object",
+        "properties": {
+          "token": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Token",
+            "description": "",
+            "allowSort": false
+          },
+          "contributorId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Contributor Id",
+            "description": "",
+            "allowSort": false
+          },
+          "expiresAt": {
+            "type": "string",
+            "readOnly": true,
+            "example": "2018-01-09T14:04:06Z",
+            "displayName": "Expires At",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDateTime"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ErrorMessageResponseModel": {
+        "required": [
+          "errorMessage",
+          "status",
+          "title",
+          "traceId",
+          "type"
+        ],
+        "type": "object",
+        "properties": {
+          "title": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Title",
+            "description": "",
+            "allowSort": false
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "displayName": "Status",
+            "description": "",
+            "allowSort": false
+          },
+          "type": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Type",
+            "description": "",
+            "allowSort": false
+          },
+          "traceId": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Trace Id",
+            "description": "",
+            "allowSort": false
+          },
+          "code": {
+            "type": "string",
+            "nullable": true,
+            "displayName": "Code",
+            "description": "",
+            "allowSort": false
+          },
+          "errorMessage": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Error Message",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "FieldErrorModel": {
+        "required": [
+          "errorNumber",
+          "message"
+        ],
+        "type": "object",
+        "properties": {
+          "message": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Message",
+            "description": "",
+            "allowSort": false
+          },
+          "errorNumber": {
+            "type": "integer",
+            "format": "int32",
+            "displayName": "Error Number",
+            "description": "",
+            "allowSort": false
+          },
+          "attributeType": {
+            "maxLength": 2000,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Attribute Type",
+            "description": "",
+            "allowSort": false
+          },
+          "attributeId": {
+            "type": "string",
+            "format": "uuid",
+            "nullable": true,
+            "displayName": "Attribute Id",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "IndexPointModel": {
+        "type": "object",
+        "properties": {
+          "month": {
+            "type": "string",
+            "format": "date",
+            "readOnly": true,
+            "example": "2018-01-09",
+            "displayName": "Month",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDate"
+          },
+          "value": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Value",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "MoverModel": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "englishName": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "English Name",
+            "description": "",
+            "allowSort": false
+          },
+          "brand": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Brand",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "changePercent": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Change Percent",
+            "description": "",
+            "allowSort": false
+          },
+          "unitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Unit Price",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "NearbyStoreModel": {
+        "required": [
+          "city",
+          "countryCode",
+          "distanceMetres",
+          "name",
+          "scanCount",
+          "shelfCodeScope",
+          "storeId",
+          "tagBarcodeIsProductCode"
+        ],
+        "type": "object",
+        "properties": {
+          "storeId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Store Id",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "chain": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Chain",
+            "description": "",
+            "allowSort": false
+          },
+          "city": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "City",
+            "description": "",
+            "allowSort": false
+          },
+          "address": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Address",
+            "description": "",
+            "allowSort": false
+          },
+          "postalCode": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Postal Code",
+            "description": "",
+            "allowSort": false
+          },
+          "state": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "State",
+            "description": "",
+            "allowSort": false
+          },
+          "region": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Region",
+            "description": "",
+            "allowSort": false
+          },
+          "countryCode": {
+            "maxLength": 2,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "shelfCodeScope": {
+            "maxLength": 150,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Shelf Code Scope",
+            "description": "",
+            "allowSort": false
+          },
+          "tagBarcodeIsProductCode": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Tag Barcode Is Product Code",
+            "description": "",
+            "allowSort": false
+          },
+          "codeLookupScope": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Code Lookup Scope",
+            "description": "",
+            "allowSort": false
+          },
+          "scanCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Scan Count",
+            "description": "",
+            "allowSort": false
+          },
+          "distanceMetres": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true,
+            "displayName": "Distance Metres",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "NearbyStoreModelListItemsModel": {
+        "required": [
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/NearbyStoreModel"
+            }
+          },
+          "search": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "order": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "NearbyStoreQueryModel": {
+        "type": "object",
+        "properties": {
+          "latitude": {
+            "maximum": 90,
+            "minimum": -90,
+            "type": "number",
+            "format": "double",
+            "nullable": true,
+            "displayName": "Latitude",
+            "description": "",
+            "allowSort": false
+          },
+          "longitude": {
+            "maximum": 180,
+            "minimum": -180,
+            "type": "number",
+            "format": "double",
+            "nullable": true,
+            "displayName": "Longitude",
+            "description": "",
+            "allowSort": false
+          },
+          "radiusMetres": {
+            "maximum": 50000,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32",
+            "nullable": true,
+            "displayName": "Radius Metres",
+            "description": "",
+            "allowSort": false
+          },
+          "search": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Search",
+            "description": "",
+            "allowSort": false
+          },
+          "mostScannedFirst": {
+            "type": "boolean",
+            "displayName": "Most Scanned First",
+            "description": "",
+            "allowSort": false
+          },
+          "anywhere": {
+            "type": "boolean",
+            "displayName": "Anywhere",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceChangeListModel": {
+        "required": [
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PriceChangeModel"
+            },
+            "readOnly": true,
+            "displayName": "Items",
+            "description": "",
+            "allowSort": false
+          },
+          "medianChangePercent": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Median Change Percent",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceChangeModel": {
+        "required": [
+          "changePercent",
+          "countryCode",
+          "currencyCode",
+          "firstMonth",
+          "firstPackSize",
+          "firstUnitPrice",
+          "latestMonth",
+          "latestPackSize",
+          "latestUnitPrice",
+          "name",
+          "productId",
+          "unit"
+        ],
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "countryCode": {
+            "maxLength": 2,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "currencyCode": {
+            "maxLength": 3,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Currency Code",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "firstMonth": {
+            "type": "string",
+            "format": "date",
+            "readOnly": true,
+            "example": "2018-01-09",
+            "displayName": "First Month",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDate"
+          },
+          "firstUnitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "First Unit Price",
+            "description": "",
+            "allowSort": false
+          },
+          "firstPackSize": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "First Pack Size",
+            "description": "",
+            "allowSort": false
+          },
+          "latestMonth": {
+            "type": "string",
+            "format": "date",
+            "readOnly": true,
+            "example": "2018-01-09",
+            "displayName": "Latest Month",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDate"
+          },
+          "latestUnitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Latest Unit Price",
+            "description": "",
+            "allowSort": false
+          },
+          "latestPackSize": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Latest Pack Size",
+            "description": "",
+            "allowSort": false
+          },
+          "changePercent": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Change Percent",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceIndexModel": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Category",
+            "description": "",
+            "allowSort": false
+          },
+          "changePercent": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Change Percent",
+            "description": "",
+            "allowSort": false
+          },
+          "monthsCompared": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Months Compared",
+            "description": "",
+            "allowSort": false
+          },
+          "points": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/IndexPointModel"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Points",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceSummaryAreaModel": {
+        "required": [
+          "area",
+          "medianUnitPrice",
+          "observationCount",
+          "storeCount"
+        ],
+        "type": "object",
+        "properties": {
+          "area": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Area",
+            "description": "",
+            "allowSort": false
+          },
+          "observationCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Observation Count",
+            "description": "",
+            "allowSort": false
+          },
+          "storeCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Store Count",
+            "description": "",
+            "allowSort": false
+          },
+          "medianUnitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Median Unit Price",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceSummaryCountryModel": {
+        "required": [
+          "areas",
+          "countryCode",
+          "currencyCode",
+          "highestPrice",
+          "highestUnitPrice",
+          "latestObservedAt",
+          "latestPrice",
+          "lowestPrice",
+          "lowestUnitPrice",
+          "medianPrice",
+          "medianUnitPrice",
+          "observationCount",
+          "storeCount",
+          "unit"
+        ],
+        "type": "object",
+        "properties": {
+          "countryCode": {
+            "maxLength": 2,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "currencyCode": {
+            "maxLength": 3,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Currency Code",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "latestObservedAt": {
+            "type": "string",
+            "readOnly": true,
+            "example": "2018-01-09T14:04:06Z",
+            "displayName": "Latest Observed At",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDateTime"
+          },
+          "observationCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Observation Count",
+            "description": "",
+            "allowSort": false
+          },
+          "storeCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Store Count",
+            "description": "",
+            "allowSort": false
+          },
+          "medianUnitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Median Unit Price",
+            "description": "",
+            "allowSort": false
+          },
+          "lowestUnitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Lowest Unit Price",
+            "description": "",
+            "allowSort": false
+          },
+          "highestUnitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Highest Unit Price",
+            "description": "",
+            "allowSort": false
+          },
+          "medianPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Median Price",
+            "description": "",
+            "allowSort": false
+          },
+          "lowestPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Lowest Price",
+            "description": "",
+            "allowSort": false
+          },
+          "highestPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Highest Price",
+            "description": "",
+            "allowSort": false
+          },
+          "latestPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Latest Price",
+            "description": "",
+            "allowSort": false
+          },
+          "areas": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PriceSummaryAreaModel"
+            },
+            "readOnly": true,
+            "displayName": "Areas",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceSummaryCountryModelListItemsModel": {
+        "required": [
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PriceSummaryCountryModel"
+            }
+          },
+          "search": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "order": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceTrendModel": {
+        "required": [
+          "countryCode",
+          "currencyCode",
+          "medianUnitPrice",
+          "month",
+          "observationCount",
+          "packSize",
+          "unit"
+        ],
+        "type": "object",
+        "properties": {
+          "month": {
+            "type": "string",
+            "format": "date",
+            "readOnly": true,
+            "example": "2018-01-09",
+            "displayName": "Month",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDate"
+          },
+          "countryCode": {
+            "maxLength": 2,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "currencyCode": {
+            "maxLength": 3,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Currency Code",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "medianUnitPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Median Unit Price",
+            "description": "",
+            "allowSort": false
+          },
+          "packSize": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Pack Size",
+            "description": "",
+            "allowSort": false
+          },
+          "observationCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Observation Count",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceTrendModelListItemsModel": {
+        "required": [
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PriceTrendModel"
+            }
+          },
+          "search": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "order": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PriceTypeConstants": {
+        "enum": [
+          "Unknown",
+          "Regular",
+          "Promotion",
+          "Loyalty"
+        ],
+        "type": "string"
+      },
+      "ProductModel": {
+        "required": [
+          "gtin",
+          "name",
+          "productId",
+          "quantity",
+          "unit"
+        ],
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": true
+          },
+          "gtin": {
+            "maxLength": 14,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": true
+          },
+          "nameEn": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name En",
+            "description": "",
+            "allowSort": false
+          },
+          "nameLanguage": {
+            "maxLength": 2,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name Language",
+            "description": "",
+            "allowSort": false
+          },
+          "brand": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Brand",
+            "description": "",
+            "allowSort": false
+          },
+          "quantity": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Quantity",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductModelPaginatedResponseModel": {
+        "required": [
+          "isLastPage",
+          "items",
+          "noCount",
+          "noCountLookAhead",
+          "pageNumber",
+          "pageSize",
+          "sortableFields",
+          "totalItems",
+          "totalPages"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProductModel"
+            }
+          },
+          "search": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "order": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageNumber": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalPages": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "sortableFields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "noCount": {
+            "type": "boolean"
+          },
+          "noCountLookAhead": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isLastPage": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductModelResultModel": {
+        "required": [
+          "inError"
+        ],
+        "type": "object",
+        "properties": {
+          "inError": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "In Error",
+            "description": "",
+            "allowSort": false
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Error Message",
+            "description": "",
+            "allowSort": false
+          },
+          "item": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ProductModel"
+              }
+            ],
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Item",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProductSuggestionModel": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": false
+          },
+          "gtin": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Gtin",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "brand": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Brand",
+            "description": "",
+            "allowSort": false
+          },
+          "quantity": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Quantity",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProfileModel": {
+        "required": [
+          "acceptedCount",
+          "captureCount",
+          "contributorId",
+          "needsReviewCount",
+          "pendingCount",
+          "productCount",
+          "scanningMinutes",
+          "scansThisWeek",
+          "sessionCount",
+          "sessionScanCount",
+          "signedUpAt",
+          "storeCount",
+          "weekStreak"
+        ],
+        "type": "object",
+        "properties": {
+          "contributorId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Contributor Id",
+            "description": "",
+            "allowSort": false
+          },
+          "signedUpAt": {
+            "type": "string",
+            "readOnly": true,
+            "example": "2018-01-09T14:04:06Z",
+            "displayName": "Signed Up At",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDateTime"
+          },
+          "captureCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Capture Count",
+            "description": "",
+            "allowSort": false
+          },
+          "acceptedCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Accepted Count",
+            "description": "",
+            "allowSort": false
+          },
+          "needsReviewCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Needs Review Count",
+            "description": "",
+            "allowSort": false
+          },
+          "pendingCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Pending Count",
+            "description": "",
+            "allowSort": false
+          },
+          "productCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Product Count",
+            "description": "",
+            "allowSort": false
+          },
+          "storeCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Store Count",
+            "description": "",
+            "allowSort": false
+          },
+          "sessionCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Session Count",
+            "description": "",
+            "allowSort": false
+          },
+          "sessionScanCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Session Scan Count",
+            "description": "",
+            "allowSort": false
+          },
+          "scanningMinutes": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Scanning Minutes",
+            "description": "",
+            "allowSort": false
+          },
+          "scansThisWeek": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Scans This Week",
+            "description": "",
+            "allowSort": false
+          },
+          "weekStreak": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Week Streak",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "SaleShareModel": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Category",
+            "description": "",
+            "allowSort": false
+          },
+          "percent": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Percent",
+            "description": "",
+            "allowSort": false
+          },
+          "priceCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Price Count",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ScanSessionModel": {
+        "required": [
+          "endedAt",
+          "scanCount",
+          "scanSessionId",
+          "startedAt",
+          "storeId",
+          "storeName"
+        ],
+        "type": "object",
+        "properties": {
+          "scanSessionId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Scan Session Id",
+            "description": "",
+            "allowSort": false
+          },
+          "storeId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Store Id",
+            "description": "",
+            "allowSort": false
+          },
+          "storeName": {
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Store Name",
+            "description": "",
+            "allowSort": false
+          },
+          "startedAt": {
+            "type": "string",
+            "readOnly": true,
+            "example": "2018-01-09T14:04:06Z",
+            "displayName": "Started At",
+            "description": "",
+            "allowSort": true,
+            "specialType": "LocalDateTime"
+          },
+          "endedAt": {
+            "type": "string",
+            "readOnly": true,
+            "example": "2018-01-09T14:04:06Z",
+            "displayName": "Ended At",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDateTime"
+          },
+          "scanCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Scan Count",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ScanSessionModelPaginatedResponseModel": {
+        "required": [
+          "isLastPage",
+          "items",
+          "noCount",
+          "noCountLookAhead",
+          "pageNumber",
+          "pageSize",
+          "sortableFields",
+          "totalItems",
+          "totalPages"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ScanSessionModel"
+            }
+          },
+          "search": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "order": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageNumber": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalPages": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "sortableFields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "noCount": {
+            "type": "boolean"
+          },
+          "noCountLookAhead": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isLastPage": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ShelfItemModel": {
+        "required": [
+          "capture"
+        ],
+        "type": "object",
+        "properties": {
+          "capture": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CaptureModel"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Capture",
+            "description": "",
+            "allowSort": false
+          },
+          "tagImage": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Tag Image",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ShelfResultModel": {
+        "required": [
+          "items"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ShelfItemModel"
+            },
+            "readOnly": true,
+            "displayName": "Items",
+            "description": "",
+            "allowSort": false
+          },
+          "skippedUnreadable": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Skipped Unreadable",
+            "description": "",
+            "allowSort": false
+          },
+          "skippedOverLimit": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Skipped Over Limit",
+            "description": "",
+            "allowSort": false
+          },
+          "tagLimit": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Tag Limit",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ShrunkProductModel": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Product Id",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "englishName": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "English Name",
+            "description": "",
+            "allowSort": false
+          },
+          "brand": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Brand",
+            "description": "",
+            "allowSort": false
+          },
+          "unit": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/UnitConstants"
+              }
+            ],
+            "readOnly": true,
+            "displayName": "Unit",
+            "description": "",
+            "allowSort": false
+          },
+          "oldSize": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Old Size",
+            "description": "",
+            "allowSort": false
+          },
+          "newSize": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "New Size",
+            "description": "",
+            "allowSort": false
+          },
+          "oldPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Old Price",
+            "description": "",
+            "allowSort": false
+          },
+          "newPrice": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "New Price",
+            "description": "",
+            "allowSort": false
+          },
+          "unitPriceChangePercent": {
+            "type": "number",
+            "format": "decimal",
+            "readOnly": true,
+            "displayName": "Unit Price Change Percent",
+            "description": "",
+            "allowSort": false
+          },
+          "storeCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Store Count",
+            "description": "",
+            "allowSort": false
+          },
+          "priceCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Price Count",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "StoreCreateModel": {
+        "required": [
+          "city",
+          "countryCode",
+          "latitude",
+          "longitude",
+          "name"
+        ],
+        "type": "object",
+        "properties": {
+          "name": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "chain": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Chain",
+            "description": "",
+            "allowSort": false
+          },
+          "latitude": {
+            "maximum": 90,
+            "minimum": -90,
+            "type": "number",
+            "format": "double",
+            "displayName": "Latitude",
+            "description": "",
+            "allowSort": false
+          },
+          "longitude": {
+            "maximum": 180,
+            "minimum": -180,
+            "type": "number",
+            "format": "double",
+            "displayName": "Longitude",
+            "description": "",
+            "allowSort": false
+          },
+          "countryCode": {
+            "maxLength": 2,
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "state": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "displayName": "State",
+            "description": "",
+            "allowSort": false
+          },
+          "region": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "displayName": "Region",
+            "description": "",
+            "allowSort": false
+          },
+          "city": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string",
+            "displayName": "City",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "StoreModel": {
+        "required": [
+          "city",
+          "countryCode",
+          "latitude",
+          "longitude",
+          "name",
+          "shelfCodeScope",
+          "storeId",
+          "tagBarcodeIsProductCode"
+        ],
+        "type": "object",
+        "properties": {
+          "storeId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Store Id",
+            "description": "",
+            "allowSort": false
+          },
+          "name": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Name",
+            "description": "",
+            "allowSort": false
+          },
+          "chain": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Chain",
+            "description": "",
+            "allowSort": false
+          },
+          "latitude": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true,
+            "displayName": "Latitude",
+            "description": "",
+            "allowSort": false
+          },
+          "longitude": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true,
+            "displayName": "Longitude",
+            "description": "",
+            "allowSort": false
+          },
+          "countryCode": {
+            "maxLength": 2,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "shelfCodeScope": {
+            "maxLength": 150,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Shelf Code Scope",
+            "description": "",
+            "allowSort": false
+          },
+          "tagBarcodeIsProductCode": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Tag Barcode Is Product Code",
+            "description": "",
+            "allowSort": false
+          },
+          "codeLookupScope": {
+            "maxLength": 150,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Code Lookup Scope",
+            "description": "",
+            "allowSort": false
+          },
+          "state": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "State",
+            "description": "",
+            "allowSort": false
+          },
+          "region": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Region",
+            "description": "",
+            "allowSort": false
+          },
+          "city": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "City",
+            "description": "",
+            "allowSort": false
+          },
+          "address": {
+            "maxLength": 200,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Address",
+            "description": "",
+            "allowSort": false
+          },
+          "postalCode": {
+            "maxLength": 20,
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Postal Code",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "SupportMessageCreateModel": {
+        "required": [
+          "body"
+        ],
+        "type": "object",
+        "properties": {
+          "body": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Body",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "SupportMessageListModel": {
+        "required": [
+          "items",
+          "unreadCount"
+        ],
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SupportMessageModel"
+            },
+            "readOnly": true,
+            "displayName": "Items",
+            "description": "",
+            "allowSort": false
+          },
+          "unreadCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Unread Count",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "SupportMessageModel": {
+        "required": [
+          "body",
+          "fromAdmin",
+          "isRead",
+          "messageId",
+          "sentAt"
+        ],
+        "type": "object",
+        "properties": {
+          "messageId": {
+            "type": "string",
+            "format": "uuid",
+            "readOnly": true,
+            "displayName": "Message Id",
+            "description": "",
+            "allowSort": false
+          },
+          "fromAdmin": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "From Admin",
+            "description": "",
+            "allowSort": false
+          },
+          "body": {
+            "minLength": 1,
+            "type": "string",
+            "readOnly": true,
+            "displayName": "Body",
+            "description": "",
+            "allowSort": false
+          },
+          "sentAt": {
+            "type": "string",
+            "readOnly": true,
+            "example": "2018-01-09T14:04:06Z",
+            "displayName": "Sent At",
+            "description": "",
+            "allowSort": false,
+            "specialType": "LocalDateTime"
+          },
+          "isRead": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "Is Read",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "TagPositionModel": {
+        "required": [
+          "height",
+          "width",
+          "x",
+          "y"
+        ],
+        "type": "object",
+        "properties": {
+          "x": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true,
+            "displayName": "X",
+            "description": "",
+            "allowSort": false
+          },
+          "y": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true,
+            "displayName": "Y",
+            "description": "",
+            "allowSort": false
+          },
+          "width": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true,
+            "displayName": "Width",
+            "description": "",
+            "allowSort": false
+          },
+          "height": {
+            "type": "number",
+            "format": "double",
+            "readOnly": true,
+            "displayName": "Height",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "TrendsOverviewModel": {
+        "type": "object",
+        "properties": {
+          "countryCode": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Country Code",
+            "description": "",
+            "allowSort": false
+          },
+          "currencyCode": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Currency Code",
+            "description": "",
+            "allowSort": false
+          },
+          "countries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Countries",
+            "description": "",
+            "allowSort": false
+          },
+          "priceCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Price Count",
+            "description": "",
+            "allowSort": false
+          },
+          "productCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Product Count",
+            "description": "",
+            "allowSort": false
+          },
+          "storeCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Store Count",
+            "description": "",
+            "allowSort": false
+          },
+          "index": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PriceIndexModel"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Index",
+            "description": "",
+            "allowSort": false
+          },
+          "risers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MoverModel"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Risers",
+            "description": "",
+            "allowSort": false
+          },
+          "fallers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MoverModel"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Fallers",
+            "description": "",
+            "allowSort": false
+          },
+          "shrunkCount": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true,
+            "displayName": "Shrunk Count",
+            "description": "",
+            "allowSort": false
+          },
+          "shrunk": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ShrunkProductModel"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Shrunk",
+            "description": "",
+            "allowSort": false
+          },
+          "chains": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChainPriceModel"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Chains",
+            "description": "",
+            "allowSort": false
+          },
+          "sales": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SaleShareModel"
+            },
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Sales",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "TrendsOverviewModelResultModel": {
+        "required": [
+          "inError"
+        ],
+        "type": "object",
+        "properties": {
+          "inError": {
+            "type": "boolean",
+            "readOnly": true,
+            "displayName": "In Error",
+            "description": "",
+            "allowSort": false
+          },
+          "errorMessage": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Error Message",
+            "description": "",
+            "allowSort": false
+          },
+          "item": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/TrendsOverviewModel"
+              }
+            ],
+            "nullable": true,
+            "readOnly": true,
+            "displayName": "Item",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "UnitConstants": {
+        "enum": [
+          "Unknown",
+          "Gram",
+          "Kilogram",
+          "Millilitre",
+          "Litre",
+          "Piece"
+        ],
+        "type": "string"
+      },
+      "UnprocessableEntityResponseModel": {
+        "required": [
+          "errors",
+          "status",
+          "title",
+          "traceId",
+          "type"
+        ],
+        "type": "object",
+        "properties": {
+          "title": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Title",
+            "description": "",
+            "allowSort": false
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "displayName": "Status",
+            "description": "",
+            "allowSort": false
+          },
+          "type": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Type",
+            "description": "",
+            "allowSort": false
+          },
+          "traceId": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Trace Id",
+            "description": "",
+            "allowSort": false
+          },
+          "code": {
+            "type": "string",
+            "nullable": true,
+            "displayName": "Code",
+            "description": "",
+            "allowSort": false
+          },
+          "errors": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/FieldErrorModel"
+              }
+            },
+            "displayName": "Errors",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "ValidationResponseModel": {
+        "required": [
+          "status",
+          "title",
+          "traceId",
+          "type"
+        ],
+        "type": "object",
+        "properties": {
+          "title": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Title",
+            "description": "",
+            "allowSort": false
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "displayName": "Status",
+            "description": "",
+            "allowSort": false
+          },
+          "type": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Type",
+            "description": "",
+            "allowSort": false
+          },
+          "traceId": {
+            "minLength": 1,
+            "type": "string",
+            "displayName": "Trace Id",
+            "description": "",
+            "allowSort": false
+          },
+          "code": {
+            "type": "string",
+            "nullable": true,
+            "displayName": "Code",
+            "description": "",
+            "allowSort": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "oauth2": {
+        "type": "apiKey",
+        "description": "Please enter into field the word 'Bearer' following by space and JWT",
+        "name": "Authorization",
+        "in": "header"
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2": [ ]
+    }
+  ]
+}

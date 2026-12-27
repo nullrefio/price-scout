@@ -1,0 +1,6 @@
+{
+  "$schema": "./node_modules/ng-openapi-gen/ng-openapi-gen-schema.json",
+  "output": "src/app/api",
+  "skipJsonSuffix": true,
+  "input": "http://localhost:47362/api/swagger/v1/swagger.json"
+}

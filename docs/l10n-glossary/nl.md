@@ -1,0 +1,14 @@
+- Price tag: prijskaartje
+- Shelf code: schapcode
+- Product barcode: productbarcode
+- Check (the prices): controleren (prijzen controleren)
+- Verify: bevestigen
+- Accept all: Alles accepteren (accepted: geaccepteerd)
+- Deposit: statiegeld
+- Store: winkel
+- Take photo: Foto maken
+- History: Geschiedenis
+- History/Sent: Geschiedenis / Verzonden (Sent captures: Verzonden opnames)
+- Upload: Uploaden (noun: upload)
+- Price: Prijs
+- Size: Inhoud

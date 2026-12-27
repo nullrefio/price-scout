@@ -1,0 +1,14 @@
+- Price tag: hinnasilt
+- Shelf code: riiulikood
+- Product barcode: toote triipkood
+- Check (the prices): Kontrolli (hinnad)
+- Verify: Kinnita
+- Accept all: Kinnita kõik
+- Deposit: pant
+- Store: pood
+- Take photo: Pildista
+- History: Ajalugu
+- History/Sent: Ajalugu / Saadetud
+- Upload: Saada
+- Price: Hind
+- Size: Suurus

@@ -1,0 +1,124 @@
+<h1>Catalog and data quality</h1>
+<p class="subtitle">What the platform knows today, all time.</p>
+
+@if (catalog.hasValue()) {
+  @let c = catalog.value();
+  <h2>Products</h2>
+  <section class="grid grid-tiles" aria-label="Products">
+    <app-stat-tile label="Products" [value]="count(c.products.total)" />
+    <app-stat-tile
+      label="Without any price"
+      [value]="count(c.products.withoutPrice)"
+      [note]="share(c.products.withoutPrice, c.products.total) + ' of products'"
+    />
+    <app-stat-tile
+      label="Without a brand"
+      [value]="count(c.products.withoutBrand)"
+      [note]="share(c.products.withoutBrand, c.products.total) + ' of products'"
+    />
+    <app-stat-tile
+      label="Without an English name"
+      [value]="count(c.products.withoutEnglishName)"
+      [note]="share(c.products.withoutEnglishName, c.products.total) + ' of products'"
+    />
+    <app-stat-tile
+      label="With a grade"
+      [value]="count(c.products.withGrade)"
+      [note]="share(c.products.withGrade, c.products.total) + ' of products'"
+    />
+    <app-stat-tile
+      label="English name by machine"
+      [value]="count(c.products.machineTranslatedNames)"
+      [note]="share(c.products.machineTranslatedNames, c.products.total) + ' of products'"
+    />
+    <app-stat-tile label="Captures with a stored photo" [value]="count(c.capturesWithPhoto)" />
+  </section>
+  <h2>Shelf codes</h2>
+  <section class="grid grid-tiles" aria-label="Shelf codes">
+    <app-stat-tile label="Shelf codes linked" [value]="count(c.shelfCodes.total)" />
+    <app-stat-tile label="Chain-wide" [value]="count(c.shelfCodes.chainScoped)" />
+    <app-stat-tile label="One store only" [value]="count(c.shelfCodes.storeScoped)" />
+    <app-stat-tile label="Link confirmations" [value]="count(c.shelfCodes.confirmations)" />
+    <app-stat-tile
+      label="Confirmed only once"
+      [value]="count(c.shelfCodes.confirmedOnce)"
+      [note]="share(c.shelfCodes.confirmedOnce, c.shelfCodes.total) + ' of links'"
+    />
+  </section>
+  <h2>Stores</h2>
+  <section class="grid grid-tiles" aria-label="Stores">
+    <app-stat-tile label="Stores" [value]="count(c.stores.total)" />
+    <app-stat-tile label="Without any price" [value]="count(c.stores.withoutPrice)" />
+    <app-stat-tile label="Without coordinates" [value]="count(c.stores.withoutCoordinates)" />
+    <app-stat-tile label="Without a region" [value]="count(c.stores.withoutRegion)" />
+    <app-stat-tile label="Without a chain" [value]="count(c.stores.withoutChain)" />
+    <app-stat-tile
+      label="Without a street address"
+      [value]="count(c.stores.withoutAddress)"
+      [note]="share(c.stores.withoutAddress, c.stores.total) + ' of stores'"
+    />
+    <app-stat-tile
+      label="Without a postcode"
+      [value]="count(c.stores.withoutPostalCode)"
+      [note]="share(c.stores.withoutPostalCode, c.stores.total) + ' of stores'"
+    />
+    <app-stat-tile
+      label="Stores scanned in"
+      [value]="count(c.stores.scanned)"
+      [note]="count(c.stores.scans) + ' scans in all'"
+    />
+    <app-stat-tile label="Matched to a map source" [value]="count(c.stores.sourceMatches)" />
+  </section>
+  <h2>Code lookup</h2>
+  <section class="grid grid-tiles" aria-label="Code lookup">
+    <app-stat-tile
+      label="Shelf code to barcode bridges"
+      [value]="count(c.codeLookup.bridges)"
+      [note]="count(c.codeLookup.bridgesWithGtin) + ' resolved to a barcode'"
+    />
+    <app-stat-tile
+      label="Chains with tag evidence"
+      [value]="count(c.codeLookup.evidenceScopes)"
+      [note]="count(c.codeLookup.trustedScopes) + ' trusted'"
+    />
+    <app-stat-tile
+      label="Tag barcode matches"
+      [value]="count(c.codeLookup.evidenceMatches)"
+      [note]="count(c.codeLookup.evidenceMismatches) + ' mismatches'"
+    />
+  </section>
+  <section class="grid grid-halves">
+    <app-bar-list
+      heading="Stores by source"
+      [items]="bySource()"
+      [showShare]="true"
+      emptyText="No stores yet."
+    />
+    <app-bar-list
+      heading="Stores by country"
+      [items]="byCountry()"
+      [showShare]="true"
+      emptyText="No stores yet."
+    />
+    <app-bar-list
+      heading="Products by unit"
+      [items]="byUnit()"
+      [showShare]="true"
+      emptyText="No products yet."
+    />
+    <app-bar-list
+      heading="Products by original language"
+      [items]="byLanguage()"
+      [showShare]="true"
+      emptyText="No products yet."
+    />
+    <app-bar-list
+      heading="Bridges by source"
+      [items]="bridgesBySource()"
+      [showShare]="true"
+      emptyText="No bridges yet."
+    />
+  </section>
+} @else {
+  <app-load-state [error]="catalog.error()" (retry)="catalog.reload()" />
+}

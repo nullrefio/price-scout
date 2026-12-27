@@ -1,0 +1,14 @@
+- Price tag: цінник
+- Shelf code: код із цінника
+- Product barcode: штрихкод товару
+- Check (the prices): перевірити (ціни)
+- Verify: підтвердити
+- Accept all: прийняти всі
+- Deposit: застава (за тару)
+- Store: магазин
+- Take photo: зняти фото
+- History: історія
+- History/Sent: надіслане
+- Upload: надіслати
+- Price: ціна
+- Size: фасування

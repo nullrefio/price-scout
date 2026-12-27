@@ -1,0 +1,14 @@
+- Price tag: Preisschild
+- Shelf code: Regalcode
+- Product barcode: Produktbarcode
+- Check (the prices): prüfen (Preise prüfen)
+- Verify: bestätigen
+- Accept all: Alle übernehmen (accepted: übernommen)
+- Deposit: Pfand
+- Store: Geschäft
+- Take photo: Foto machen
+- History: Verlauf
+- History/Sent: Verlauf / Gesendet (Sent captures: Gesendete Aufnahmen)
+- Upload: Hochladen (noun: Upload)
+- Price: Preis
+- Size: Größe

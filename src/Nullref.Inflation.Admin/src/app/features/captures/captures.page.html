@@ -1,0 +1,46 @@
+<h1>Latest captures</h1>
+<p class="subtitle">
+  The 100 most recent scans, newest first, whatever the period. Times are UTC. Sizes are bytes in
+  thousands: the phone's upload, what the server kept after stripping and resizing, and the image
+  the model received. A shelf photo counts as one photo, on its first capture. Only OpenRouter
+  reports a cost.
+</p>
+
+@if (captures.hasValue()) {
+  @let c = captures.value();
+  @if (c.count === 0) {
+    <p class="notice" role="status">No captures yet.</p>
+  }
+  <section class="grid grid-tiles" aria-label="Totals over the listed captures">
+    <app-stat-tile
+      label="Captures"
+      [value]="count(c.count)"
+      [note]="count(c.contributors) + ' users'"
+    />
+    <app-stat-tile label="Photos" [value]="count(c.photos)" />
+    <app-stat-tile
+      label="Uploaded"
+      [value]="bytes(c.uploadedBytes)"
+      [note]="c.photos ? bytes(c.uploadedBytes / c.photos) + ' per photo' : ''"
+    />
+    <app-stat-tile
+      label="Stored on server"
+      [value]="bytes(c.storedBytes)"
+      [note]="c.photos ? bytes(c.storedBytes / c.photos) + ' per photo' : ''"
+    />
+    <app-stat-tile
+      label="Model calls"
+      [value]="count(c.aiCalls)"
+      [note]="count(c.callsWithCost) + ' priced'"
+    />
+    <app-stat-tile label="Reported cost" [value]="usd(c.reportedCostUsd)" />
+  </section>
+  <app-data-table
+    heading="Captures"
+    [columns]="columns"
+    [rows]="rows()"
+    emptyText="No captures yet."
+  />
+} @else {
+  <app-load-state [error]="captures.error()" (retry)="captures.reload()" />
+}

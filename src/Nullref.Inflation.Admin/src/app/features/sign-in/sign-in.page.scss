@@ -1,0 +1,19 @@
+:host {
+  display: block;
+  padding: 10vh 1rem;
+}
+
+main {
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+form {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.error {
+  color: var(--color-down);
+  margin: 0;
+}

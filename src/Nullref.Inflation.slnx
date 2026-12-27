@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="nuget.config" />
+  </Folder>
+  <Project Path="Nullref.Inflation.AdminApi.Tests/Nullref.Inflation.AdminApi.Tests.csproj" />
+  <Project Path="Nullref.Inflation.AdminApi/Nullref.Inflation.AdminApi.csproj" />
+  <Project Path="Nullref.Inflation.AdminServices/Nullref.Inflation.AdminServices.csproj" />
+  <Project Path="Nullref.Inflation.DataStorage.Migrations/Nullref.Inflation.DataStorage.Migrations.csproj" />
+  <Project Path="Nullref.Inflation.DataStorage.Services.Core.Tests/Nullref.Inflation.DataStorage.Services.Core.Tests.csproj" />
+  <Project Path="Nullref.Inflation.DataStorage.Services.Core/Nullref.Inflation.DataStorage.Services.Core.csproj" />
+  <Project Path="Nullref.Inflation.DataStorage/Nullref.Inflation.DataStorage.csproj" />
+  <Project Path="Nullref.Inflation.Domain.Types/Nullref.Inflation.Domain.Types.csproj" />
+  <Project Path="Nullref.Inflation.Infrastructure.Tests/Nullref.Inflation.Infrastructure.Tests.csproj" />
+  <Project Path="Nullref.Inflation.Infrastructure/Nullref.Inflation.Infrastructure.csproj" />
+  <Project Path="Nullref.Inflation.MockData.TestHarness/Nullref.Inflation.MockData.TestHarness.csproj" />
+  <Project Path="Nullref.Inflation.MockData.Tests/Nullref.Inflation.MockData.Tests.csproj" />
+  <Project Path="Nullref.Inflation.MockData/Nullref.Inflation.MockData.csproj" />
+  <Project Path="Nullref.Inflation.RestApi.Tests/Nullref.Inflation.RestApi.Tests.csproj" />
+  <Project Path="Nullref.Inflation.RestApi/Nullref.Inflation.RestApi.csproj" />
+  <Project Path="Nullref.Inflation.StoreImport.Tests/Nullref.Inflation.StoreImport.Tests.csproj" />
+  <Project Path="Nullref.Inflation.StoreImport/Nullref.Inflation.StoreImport.csproj" />
+</Solution>

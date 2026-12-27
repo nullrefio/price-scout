@@ -1,0 +1,14 @@
+- Price tag: ετικέτα τιμής
+- Shelf code: κωδικός ραφιού
+- Product barcode: barcode προϊόντος
+- Check (the prices): Έλεγχος (τιμών)
+- Verify: Επιβεβαίωση
+- Accept all: Αποδοχή όλων
+- Deposit: εγγύηση
+- Store: κατάστημα
+- Take photo: Λήψη φωτό
+- History: Ιστορικό
+- History/Sent: Ιστορικό / Απεσταλμένες
+- Upload: Αποστολή
+- Price: Τιμή
+- Size: Μέγεθος

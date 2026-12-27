@@ -1,0 +1,13 @@
+- Price tag: cenovka
+- Shelf code: kód z cenovky
+- Product barcode: čárový kód výrobku (short: kód výrobku)
+- Check (the prices): zkontrolovat (ceny)
+- Verify: potvrdit
+- Accept all: přijmout vše
+- Deposit: záloha
+- Store: obchod
+- Scan: naskenovat / skenovat
+- History: historie
+- Upload: odeslat, nahrát
+- Price: cena
+- Size: velikost

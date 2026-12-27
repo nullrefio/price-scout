@@ -1,0 +1,85 @@
+<div class="head">
+  <div>
+    <h2>{{ heading() }}</h2>
+    <p class="readout" aria-live="polite">{{ readout() }} · per {{ unit() }}, UTC</p>
+  </div>
+  <button
+    type="button"
+    class="btn small"
+    [attr.aria-pressed]="showTable()"
+    (click)="showTable.set(!showTable())"
+  >
+    Table
+  </button>
+</div>
+@if (series().length > 1) {
+  <ul class="legend">
+    @for (item of series(); track item.label) {
+      <li>
+        <span class="key" [style.background]="'var(' + item.color + ')'"></span>{{ item.label }}
+      </li>
+    }
+  </ul>
+}
+@if (total() === 0) {
+  <p class="empty">Nothing in this period.</p>
+} @else if (showTable()) {
+  <div class="table-scroll scroll">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Period</th>
+          @for (item of series(); track item.label) {
+            <th scope="col" class="numeric">{{ item.label }}</th>
+          }
+        </tr>
+      </thead>
+      <tbody>
+        @for (bucket of buckets(); track bucket.date) {
+          <tr>
+            <th scope="row">{{ period(bucket) }}</th>
+            @for (value of bucket.values; track $index) {
+              <td class="numeric">{{ format(value) }}</td>
+            }
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+} @else {
+  <div class="plot">
+    <div class="ticks" aria-hidden="true">
+      @for (tick of ticks(); track $index) {
+        <span>{{ format(tick) }}</span>
+      }
+    </div>
+    <!-- One tab stop: the arrow keys move along the columns. -->
+    <div
+      class="columns"
+      role="application"
+      tabindex="0"
+      [attr.aria-label]="heading() + '. Use the left and right arrow keys to read each column.'"
+      (keydown)="move($event)"
+      (mouseleave)="active.set(null)"
+      (blur)="active.set(null)"
+    >
+      @for (bucket of buckets(); track bucket.date; let i = $index) {
+        <div class="slot" [class.active]="active() === i" (mouseenter)="active.set(i)">
+          @for (value of bucket.values; track $index; let s = $index) {
+            @if (value > 0) {
+              <div
+                class="segment"
+                [style.height.%]="height(value)"
+                [style.background]="'var(' + series()[s].color + ')'"
+              ></div>
+            }
+          }
+        </div>
+      }
+    </div>
+  </div>
+  <div class="dates" aria-hidden="true">
+    <span>{{ date(buckets()[0].date) }}</span>
+    <span>{{ date(buckets()[buckets().length - 1].end) }}</span>
+  </div>
+}

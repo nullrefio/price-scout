@@ -1,0 +1,81 @@
+<h1>Messages</h1>
+<p class="subtitle">
+  What people wrote from the app's profile, and your replies. The app looks for a reply when it
+  starts and once an hour while it is open. People are known only by their device id. Times are UTC.
+</p>
+
+@if (conversations.hasValue()) {
+  @if (rows().length === 0) {
+    <p class="notice" role="status">No messages yet.</p>
+  } @else {
+    <div class="layout">
+      <section class="card inbox" aria-label="Conversations">
+        <ul>
+          @for (c of rows(); track c.contributorId) {
+            <li>
+              <button
+                type="button"
+                class="row"
+                [attr.aria-pressed]="selected() === c.contributorId"
+                (click)="open(c)"
+              >
+                <span class="who">
+                  {{ shortId(c) }}
+                  @if (c.unreadCount > 0) {
+                    <span class="badge">{{ c.unreadCount }} new</span>
+                  } @else if (c.awaitingReply) {
+                    <span class="badge">no reply</span>
+                  }
+                </span>
+                <span class="when">{{ time(c.lastAt) }}</span>
+                <span class="preview">{{ c.lastBody }}</span>
+              </button>
+            </li>
+          }
+        </ul>
+      </section>
+
+      <section class="card thread" aria-label="Conversation">
+        @if (!selected()) {
+          <p class="empty">Choose a conversation.</p>
+        } @else if (thread.hasValue()) {
+          <ol>
+            @for (m of items(); track m.messageId) {
+              <li [class.admin]="m.fromAdmin">
+                <div class="meta">
+                  {{ m.fromAdmin ? 'You' : 'User' }} · {{ time(m.sentAt) }}
+                  @if (m.fromAdmin && !m.isRead) {
+                    · not opened yet
+                  }
+                </div>
+                <p class="body">{{ m.body }}</p>
+              </li>
+            }
+          </ol>
+          <form (submit)="send($event)">
+            <label for="reply" class="visually-hidden">Reply</label>
+            <textarea
+              id="reply"
+              class="field"
+              rows="4"
+              maxlength="2000"
+              placeholder="Write a reply"
+              [value]="reply()"
+              (input)="reply.set($any($event.target).value)"
+            ></textarea>
+            @if (error(); as message) {
+              <p class="error" role="alert">{{ message }}</p>
+            }
+            <button type="submit" class="btn btn-primary" [disabled]="busy() || !reply().trim()">
+              {{ busy() ? 'Sending…' : 'Send reply' }}
+            </button>
+          </form>
+        } @else {
+          <app-load-state [error]="thread.error()" (retry)="thread.reload()" />
+        }
+      </section>
+    </div>
+  }
+} @else {
+  <app-load-state [error]="conversations.error()" (retry)="conversations.reload()" />
+}

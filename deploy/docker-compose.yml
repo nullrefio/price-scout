@@ -1,0 +1,69 @@
+# A small, safe starting point: PostgreSQL, the API and a web server that gets its own HTTPS certificate.
+# It lives in ~/inflation on the server, next to the .env file. deploy.ps1 uploads and runs it.
+name: inflation
+
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?missing from .env}
+    # No "ports:" on purpose: only the other containers can reach the database.
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -h 127.0.0.1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # Not started by "up": deploy.ps1 runs it once per deploy. It creates the database and applies pending changes.
+  migrate:
+    image: inflation-migrate:latest
+    profiles: [tools]
+    build:
+      context: ./migrations
+      dockerfile: ../Dockerfile.migrations
+    environment:
+      ConnectionStrings__Default: Host=postgres;Database=inflation;Username=postgres;Password=${POSTGRES_PASSWORD}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  api:
+    image: inflation-api:latest
+    build:
+      context: ./api
+      dockerfile: ../Dockerfile.api
+    restart: unless-stopped
+    # Secrets come from .env on the server, never from files in this repository.
+    environment:
+      Urls: http://+:8080
+      ConnectionStrings__Default: Host=postgres;Database=inflation;Username=postgres;Password=${POSTGRES_PASSWORD}
+      Jwt__SigningKey: ${JWT_SIGNING_KEY:?missing from .env}
+      Anthropic__ApiKey: ${ANTHROPIC_API_KEY:-}
+      PhotoStorage__RootPath: /data/photos
+    volumes:
+      - photos:/data/photos
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?missing from .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  pgdata:
+  photos:
+  caddy_data:
+  caddy_config:

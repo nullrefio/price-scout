@@ -1,0 +1,14 @@
+- Price tag: cenu zīme
+- Shelf code: plaukta kods
+- Product barcode: preces svītrkods
+- Check (the prices): Pārbaudīt (cenas)
+- Verify: Apstiprināt
+- Accept all: Apstiprināt visas
+- Deposit: depozīts
+- Store: veikals
+- Take photo: Fotografēt
+- History: Vēsture
+- History/Sent: Vēsture / Nosūtītie
+- Upload: Nosūtīt
+- Price: Cena
+- Size: Izmērs

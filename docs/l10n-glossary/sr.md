@@ -1,0 +1,13 @@
+- Price tag: cenovnik
+- Shelf code: barkod na cenovniku
+- Product barcode: barkod proizvoda
+- Check (the prices): proveriti (cene)
+- Verify: potvrditi
+- Accept all: prihvati sve
+- Deposit: kaucija
+- Store: prodavnica (step strip: radnja, shorter)
+- Scan: skenirati
+- History: istorija
+- Upload: slanje
+- Price: cena
+- Size: veličina

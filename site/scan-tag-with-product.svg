@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Photograph the shelf tag and the product together</title>
+<desc id="d">A phone photographs a shelf tag and the ketchup bottle above it, with the bottle's barcode and the tag both in the frame.</desc>
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#17211c"/><stop offset="1" stop-color="#0d1411"/></radialGradient>
+<linearGradient id="bot" x1="0" x2="1"><stop offset="0" stop-color="#c8281f"/><stop offset=".35" stop-color="#e5412f"/><stop offset="1" stop-color="#a81d17"/></linearGradient>
+<linearGradient id="skin" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f2b98d"/><stop offset="1" stop-color="#d98f63"/></linearGradient>
+<clipPath id="scr"><rect x="-105" y="-205" width="210" height="410" rx="22"/></clipPath>
+<clipPath id="shelfclip"><rect x="40" y="40" width="660" height="780" rx="24"/></clipPath>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<g clip-path="url(#shelfclip)" transform="translate(-20 -10)"><g id="scene">
+<rect x="0" y="0" width="760" height="900" fill="#1a2a22"/>
+<rect x="0" y="560" width="760" height="80" fill="#14201a"/>
+<g opacity=".5"><rect x="40" y="380" width="120" height="260" rx="20" fill="#2a3d33"/><rect x="600" y="400" width="110" height="240" rx="20" fill="#2a3d33"/></g>
+<ellipse cx="380" cy="642" rx="170" ry="12" fill="#000" opacity=".4"/>
+<g transform="translate(36 32) scale(.8)">
+<g stroke="#2a0a08" stroke-width="6" stroke-linejoin="round">
+<rect x="395" y="70" width="70" height="60" rx="10" fill="#f4f1e8"/>
+<rect x="388" y="120" width="84" height="26" rx="8" fill="#f4f1e8"/>
+<path d="M398 146 H462 V215 C462 250 552 262 552 330 V760 H308 V330 C308 262 398 250 398 215 Z" fill="url(#bot)"/>
+</g>
+<path d="M330 330 V740" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".25"/>
+<rect x="308" y="372" width="244" height="330" fill="#f7f0dc" stroke="#2a0a08" stroke-width="6"/>
+<text x="430" y="438" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="46" fill="#b3231a">Ketchup</text>
+<path d="M340 456 H520" stroke="#b3231a" stroke-width="4"/>
+<rect x="340" y="474" width="180" height="176" rx="8" fill="#fff" stroke="#111" stroke-width="3"/>
+<rect x="352.0" y="490" width="6.8" height="122" fill="#111"/><rect x="365.5" y="490" width="6.8" height="122" fill="#111"/><rect x="374.6" y="490" width="2.3" height="122" fill="#111"/><rect x="383.6" y="490" width="2.3" height="122" fill="#111"/><rect x="388.1" y="490" width="6.8" height="122" fill="#111"/><rect x="399.4" y="490" width="2.3" height="122" fill="#111"/><rect x="403.9" y="490" width="2.3" height="122" fill="#111"/><rect x="412.9" y="490" width="6.8" height="122" fill="#111"/><rect x="421.9" y="490" width="2.3" height="122" fill="#111"/><rect x="426.4" y="490" width="2.3" height="122" fill="#111"/><rect x="430.9" y="490" width="2.3" height="122" fill="#111"/><rect x="435.5" y="490" width="2.3" height="122" fill="#111"/><rect x="444.5" y="490" width="4.5" height="122" fill="#111"/><rect x="455.7" y="490" width="2.3" height="122" fill="#111"/><rect x="460.3" y="490" width="4.5" height="122" fill="#111"/><rect x="471.5" y="490" width="2.3" height="122" fill="#111"/><rect x="476.0" y="490" width="6.8" height="122" fill="#111"/><rect x="487.3" y="490" width="6.8" height="122" fill="#111"/><rect x="496.3" y="490" width="4.5" height="122" fill="#111"/><rect x="505.4" y="490" width="2.3" height="122" fill="#111"/><rect x="512.1" y="490" width="2.3" height="122" fill="#111"/>
+<text x="430" y="636" text-anchor="middle" font-family="Courier New, monospace" font-weight="700" font-size="17" fill="#111">0 12345 67890 5</text>
+</g>
+<!-- shelf -->
+<rect x="0" y="640" width="760" height="14" fill="#3a4d43"/>
+<rect x="0" y="654" width="760" height="170" fill="#25332c"/>
+<rect x="0" y="654" width="760" height="6" fill="#0d1411" opacity=".5"/>
+<!-- tag -->
+<g transform="translate(205 676)">
+<rect width="350" height="124" rx="8" fill="#fffbe8" stroke="#111" stroke-width="3"/>
+<rect width="350" height="26" rx="8" fill="#f5b73d"/><rect y="14" width="350" height="12" fill="#f5b73d"/>
+<text x="14" y="19" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#111">KETCHUP 14 OZ</text>
+<text x="14" y="86" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="48" fill="#111">$3.49</text>
+<g transform="translate(180 40)"><rect x="-6" y="-6" width="162" height="76" fill="#fff"/><rect x="0.0" y="0" width="3.1" height="52" fill="#111"/><rect x="12.5" y="0" width="3.1" height="52" fill="#111"/><rect x="21.9" y="0" width="9.4" height="52" fill="#111"/><rect x="34.4" y="0" width="3.1" height="52" fill="#111"/><rect x="40.6" y="0" width="3.1" height="52" fill="#111"/><rect x="46.9" y="0" width="3.1" height="52" fill="#111"/><rect x="59.4" y="0" width="9.4" height="52" fill="#111"/><rect x="78.1" y="0" width="9.4" height="52" fill="#111"/><rect x="90.6" y="0" width="3.1" height="52" fill="#111"/><rect x="100.0" y="0" width="6.2" height="52" fill="#111"/><rect x="109.4" y="0" width="6.2" height="52" fill="#111"/><rect x="121.9" y="0" width="3.1" height="52" fill="#111"/><rect x="134.4" y="0" width="3.1" height="52" fill="#111"/><rect x="140.6" y="0" width="3.1" height="52" fill="#111"/><text x="75" y="68" text-anchor="middle" font-family="Courier New, monospace" font-weight="700" font-size="12" fill="#111">0 12345 67890 5</text></g>
+</g>
+</g></g>
+<rect x="40" y="40" width="660" height="780" rx="24" fill="none" stroke="#25332c" stroke-width="4" transform="translate(-20 -10)"/>
+<!-- amber frame -->
+<g fill="none" stroke="#f5b73d" stroke-width="9" stroke-linecap="round" transform="translate(-20 -10)">
+<path d="M160 120 V80 H200"/><path d="M590 80 H630 V120"/><path d="M160 760 V800 H200"/><path d="M630 760 V800 H590"/></g>
+<!-- numbered callouts -->
+<g font-family="Arial, sans-serif" font-weight="800" font-size="30" text-anchor="middle">
+<g transform="translate(214 370)"><circle r="26" fill="#f5b73d" stroke="#0d1411" stroke-width="4"/><text y="11" fill="#0d1411">1</text></g>
+<g transform="translate(158 700)"><circle r="26" fill="#f5b73d" stroke="#0d1411" stroke-width="4"/><text y="11" fill="#0d1411">2</text></g>
+</g>
+<!-- beams -->
+<g stroke="#f5b73d" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round" opacity=".9">
+<path d="M810 250 L612 70"/><path d="M830 600 L612 790"/></g>
+<!-- phone + hand -->
+<g transform="translate(940 430) rotate(-6)">
+<g stroke="#5a2e18" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="url(#skin)">
+<path d="M-100 150 H100 L140 560 H-140 Z"/></g>
+<rect x="-117" y="-217" width="234" height="434" rx="34" fill="#0b0f0d" stroke="#f5b73d" stroke-width="6"/>
+<g clip-path="url(#scr)">
+<rect x="-105" y="-205" width="210" height="410" fill="#1a2a22"/>
+<g transform="translate(-91 -178) scale(.48) translate(-190 -60)"><g clip-path="none"><g id="scene">
+<rect x="0" y="0" width="760" height="900" fill="#1a2a22"/>
+<rect x="0" y="560" width="760" height="80" fill="#14201a"/>
+<g opacity=".5"><rect x="40" y="380" width="120" height="260" rx="20" fill="#2a3d33"/><rect x="600" y="400" width="110" height="240" rx="20" fill="#2a3d33"/></g>
+<ellipse cx="380" cy="642" rx="170" ry="12" fill="#000" opacity=".4"/>
+<g transform="translate(36 32) scale(.8)">
+<g stroke="#2a0a08" stroke-width="6" stroke-linejoin="round">
+<rect x="395" y="70" width="70" height="60" rx="10" fill="#f4f1e8"/>
+<rect x="388" y="120" width="84" height="26" rx="8" fill="#f4f1e8"/>
+<path d="M398 146 H462 V215 C462 250 552 262 552 330 V760 H308 V330 C308 262 398 250 398 215 Z" fill="url(#bot)"/>
+</g>
+<path d="M330 330 V740" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".25"/>
+<rect x="308" y="372" width="244" height="330" fill="#f7f0dc" stroke="#2a0a08" stroke-width="6"/>
+<text x="430" y="438" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="46" fill="#b3231a">Ketchup</text>
+<path d="M340 456 H520" stroke="#b3231a" stroke-width="4"/>
+<rect x="340" y="474" width="180" height="176" rx="8" fill="#fff" stroke="#111" stroke-width="3"/>
+<rect x="352.0" y="490" width="6.8" height="122" fill="#111"/><rect x="365.5" y="490" width="6.8" height="122" fill="#111"/><rect x="374.6" y="490" width="2.3" height="122" fill="#111"/><rect x="383.6" y="490" width="2.3" height="122" fill="#111"/><rect x="388.1" y="490" width="6.8" height="122" fill="#111"/><rect x="399.4" y="490" width="2.3" height="122" fill="#111"/><rect x="403.9" y="490" width="2.3" height="122" fill="#111"/><rect x="412.9" y="490" width="6.8" height="122" fill="#111"/><rect x="421.9" y="490" width="2.3" height="122" fill="#111"/><rect x="426.4" y="490" width="2.3" height="122" fill="#111"/><rect x="430.9" y="490" width="2.3" height="122" fill="#111"/><rect x="435.5" y="490" width="2.3" height="122" fill="#111"/><rect x="444.5" y="490" width="4.5" height="122" fill="#111"/><rect x="455.7" y="490" width="2.3" height="122" fill="#111"/><rect x="460.3" y="490" width="4.5" height="122" fill="#111"/><rect x="471.5" y="490" width="2.3" height="122" fill="#111"/><rect x="476.0" y="490" width="6.8" height="122" fill="#111"/><rect x="487.3" y="490" width="6.8" height="122" fill="#111"/><rect x="496.3" y="490" width="4.5" height="122" fill="#111"/><rect x="505.4" y="490" width="2.3" height="122" fill="#111"/><rect x="512.1" y="490" width="2.3" height="122" fill="#111"/>
+<text x="430" y="636" text-anchor="middle" font-family="Courier New, monospace" font-weight="700" font-size="17" fill="#111">0 12345 67890 5</text>
+</g>
+<!-- shelf -->
+<rect x="0" y="640" width="760" height="14" fill="#3a4d43"/>
+<rect x="0" y="654" width="760" height="170" fill="#25332c"/>
+<rect x="0" y="654" width="760" height="6" fill="#0d1411" opacity=".5"/>
+<!-- tag -->
+<g transform="translate(205 676)">
+<rect width="350" height="124" rx="8" fill="#fffbe8" stroke="#111" stroke-width="3"/>
+<rect width="350" height="26" rx="8" fill="#f5b73d"/><rect y="14" width="350" height="12" fill="#f5b73d"/>
+<text x="14" y="19" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#111">KETCHUP 14 OZ</text>
+<text x="14" y="86" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="48" fill="#111">$3.49</text>
+<g transform="translate(180 40)"><rect x="-6" y="-6" width="162" height="76" fill="#fff"/><rect x="0.0" y="0" width="3.1" height="52" fill="#111"/><rect x="12.5" y="0" width="3.1" height="52" fill="#111"/><rect x="21.9" y="0" width="9.4" height="52" fill="#111"/><rect x="34.4" y="0" width="3.1" height="52" fill="#111"/><rect x="40.6" y="0" width="3.1" height="52" fill="#111"/><rect x="46.9" y="0" width="3.1" height="52" fill="#111"/><rect x="59.4" y="0" width="9.4" height="52" fill="#111"/><rect x="78.1" y="0" width="9.4" height="52" fill="#111"/><rect x="90.6" y="0" width="3.1" height="52" fill="#111"/><rect x="100.0" y="0" width="6.2" height="52" fill="#111"/><rect x="109.4" y="0" width="6.2" height="52" fill="#111"/><rect x="121.9" y="0" width="3.1" height="52" fill="#111"/><rect x="134.4" y="0" width="3.1" height="52" fill="#111"/><rect x="140.6" y="0" width="3.1" height="52" fill="#111"/><text x="75" y="68" text-anchor="middle" font-family="Courier New, monospace" font-weight="700" font-size="12" fill="#111">0 12345 67890 5</text></g>
+</g>
+</g></g></g>
+<rect x="-105" y="-205" width="210" height="40" fill="#0b0f0d" opacity=".75"/>
+<text x="0" y="-178" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#eef3ee">Tag + product</text>
+</g>
+<circle cx="0" cy="185" r="0"/>
+<g stroke="#5a2e18" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="url(#skin)">
+<rect x="-132" y="120" width="40" height="96" rx="20"/>
+<rect x="92" y="150" width="40" height="86" rx="20"/></g>
+</g>
+<g transform="translate(1040 120)"><circle r="44" fill="#f5b73d" stroke="#0d1411" stroke-width="5"/>
+<path d="M-20 2 L-6 18 L22 -14" fill="none" stroke="#0d1411" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjOGM1NDQxYS1lMzliLTQ5MjQtYTlmNS0zZjFkMGE1NDk4ZDQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKW6ep01I1NH7wRoA9wJ3QkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2YjcxMmM5OS1iYmJhLTQ2Y2UtOGU3OS1lM2JjMTE5YjEzNDdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoHEDhfIaZr/KSQPyFF444UAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggbfMchREcihw31dSehaCzLZg5fUK8fU+HoBXcs0HqGimkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaICO3AGF6x6LvXcrH0btUSwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIF01lJ7lNjJlo4JmeGpZf/pc/Z4F96QLRJEC8D5aW0NrZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS/rZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM4YzU0NDFhLWUzOWItNDkyNC1hOWY1LTNmMWQwYTU0OThkNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMxZmVkZjAwLThjYTMtNDNkMy1hZmY4LTQxZGVmY2RiY2ExY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBt8xyFERyKHDfV1J6FoLMtmDl9Qrx9T4egFdyzQeoaKaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg/hMKM3m4dbR4kAfl8h/MSofX9hCL5I7/nbjA6jj7v02iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggdP1Ngk89HhVqcXBxgY1wbPna9d9VgmnAGZyk04XNJCZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMn5p9wQG9qhxSXZ+0+wyFwgkH1RMqEaOTNU288TAm/EKX4aQUIQKWpGbovPwYVBQzgHjqj+rQKNYZNNiEbtcpg=</c2pa:manifest></metadata></svg>
