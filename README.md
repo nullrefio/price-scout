@@ -3,6 +3,10 @@
 **A crowdsourced grocery price tracker.** People scan a barcode or photograph a shelf label in a store. Each scan becomes one price observation: product, price, currency, time and store. Over months and years the observations add up to price trends for a product, a town, a region and a country, so you can see inflation (and shrinkflation) in your own shop, not just in the national index.
 
 <p align="center">
+  <img src="docs/images/price-scout-overview.png" alt="Price Scout screens: finding the store, scanning price tags, price trends and shrinking pack sizes, with sample data" width="100%">
+</p>
+
+<p align="center">
   <img src="docs/images/app-products.png" alt="Products list with search" width="22%">
   <img src="docs/images/app-price-trend.png" alt="Typical price, price by region and trend for one product" width="22%">
 </p>
